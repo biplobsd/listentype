@@ -1,0 +1,15 @@
+*.keystore
+*.jks
+keystore.properties
+signing*
+*.apk
+*.aab
+*.apks
+/*.jar
+/*.onnx
+/*.bin
+/brand/
+build/
+.gradle/
+local.properties
+__pycache__/

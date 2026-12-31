@@ -1,0 +1,6032 @@
+{
+  "format": "listen-type-content",
+  "version": 1,
+  "sentences": [
+    "Could you repeat that, please?",
+    "Could you speak more slowly, please?",
+    "I'm sorry, I didn't catch that.",
+    "I come from a small town.",
+    "I'm currently studying at university.",
+    "I would like to apply for a scholarship.",
+    "I have been studying English for two years.",
+    "I'm interested in computer science.",
+    "My favourite subject is mathematics.",
+    "I usually wake up at six in the morning.",
+    "I go to university by bus.",
+    "It takes about twenty minutes to get there.",
+    "I live with my family in a small house.",
+    "I enjoy reading books and playing football.",
+    "I spend most of my free time reading.",
+    "We had a great time last weekend.",
+    "She has already finished her homework.",
+    "They are going to travel to Japan next month.",
+    "If I study hard, I will pass the exam.",
+    "If I had more time, I would learn another language.",
+    "I wish I had more free time.",
+    "He told me that he was very tired.",
+    "The more you practise, the better you become.",
+    "People who exercise regularly tend to live longer.",
+    "The report was written by a team of experts.",
+    "Prices have risen significantly since 2010.",
+    "Public transport is cheaper than driving.",
+    "This is the most popular option.",
+    "There used to be a library here.",
+    "I'm used to getting up early.",
+    "It is difficult to find a good job these days.",
+    "I'm looking forward to hearing from you.",
+    "Please send me the documents by email.",
+    "Excuse me, where can I buy a ticket?",
+    "How much does this cost?",
+    "What do you do in your free time?",
+    "Do you prefer living in a city or a village?",
+    "How often do you use the internet?",
+    "Why do you think that is?",
+    "Do you think this will change in the future?",
+    "What are the advantages of this?",
+    "Can you describe your hometown?",
+    "Do you enjoy learning new things?",
+    "Learning a new language takes time and practice.",
+    "I do not agree with that idea.",
+    "The station is near.",
+    "The station is very busy.",
+    "This information is useful.",
+    "I need more information.",
+    "The situation is getting better.",
+    "Education is important.",
+    "Pollution is a serious problem.",
+    "The population is growing.",
+    "The government can help.",
+    "The government protects the environment.",
+    "The environment needs protection.",
+    "Please make a payment.",
+    "The payment is due today.",
+    "My apartment is small.",
+    "There has been an improvement.",
+    "The distance is short.",
+    "There is no entrance fee.",
+    "Attendance is important.",
+    "The difference is clear.",
+    "I have some experience.",
+    "The evidence is strong.",
+    "The library has a reference section.",
+    "The course is available.",
+    "The room is comfortable.",
+    "The price is reasonable.",
+    "Water is valuable.",
+    "The accommodation is cheap.",
+    "I need accommodation.",
+    "The accommodation is near the campus.",
+    "I recommend this course.",
+    "The committee will meet tomorrow.",
+    "Fill in the application form.",
+    "My appointment is on Wednesday.",
+    "The address is correct.",
+    "The assignment is due in February.",
+    "The questionnaire is very short.",
+    "The applicant needs a referee.",
+    "Is the studio furnished?",
+    "The rent includes a basement garage.",
+    "The flat has a balcony and wardrobe.",
+    "There is no dishwasher or freezer.",
+    "The kettle and toaster are new.",
+    "Can I pay by instalment?",
+    "I'll send a cheque to your account.",
+    "Is there a student concession on admission?",
+    "Please keep the invoice and voucher.",
+    "The electrician can come on a weekday.",
+    "Our plumber is available on the ninth.",
+    "You can pay quarterly or annually.",
+    "The fare includes one suitcase.",
+    "The coach leaves from terminal two.",
+    "Do you have asthma or diabetes?",
+    "I need a dentist for this headache.",
+    "The buffet menu has a vegetable option.",
+    "I lost my wallet and spectacles.",
+    "She is wearing a yellow cotton jacket.",
+    "The fountain is beside the bakery.",
+    "Turn left at the crossroads.",
+    "The exit is beyond the lift.",
+    "Walk clockwise around the perimeter.",
+    "The mosque is on the northern side.",
+    "The warehouse is now a gymnasium.",
+    "Wait in the foyer near the escalator.",
+    "The organiser is looking for a sponsor.",
+    "The parade ends with fireworks.",
+    "This donation supports our voluntary activities.",
+    "The forecast warns of a thunderstorm.",
+    "You may see dolphins along the coastline.",
+    "The woodland path leads to a waterfall.",
+    "The reservoir is surrounded by meadow.",
+    "Check the syllabus for optional modules.",
+    "Undergraduate orientation starts on Monday.",
+    "My mentor read the thesis introduction.",
+    "Put that quotation in a footnote.",
+    "Can we get an extension on the coursework?",
+    "The abstract needs one more revision.",
+    "Our pilot survey had only one respondent.",
+    "I doubt the accuracy of this evaluation.",
+    "There may be bias in the sample.",
+    "We could investigate bird migration.",
+    "That topic is too broad to explore.",
+    "This source seems outdated.",
+    "Let's omit the appendix.",
+    "I assume the results are comparable.",
+    "The task was arduous but manageable.",
+    "Pollination is vital for many organisms.",
+    "Predators keep prey numbers stable.",
+    "Each molecule is used in photosynthesis.",
+    "Sediment carries minerals down the river.",
+    "Fertiliser and pesticide can degrade soil.",
+    "Irrigation allowed the settlement to flourish.",
+    "Excavation revealed a medieval artefact.",
+    "The dynasty ruled a vast empire.",
+    "Merchants used the telescope for navigation.",
+    "The pyramid stands on a massive foundation.",
+    "Water scarcity may trigger migration.",
+    "Sparse rainfall led to a shortage of crops.",
+    "The inventor was a true pioneer.",
+    "Craftsmen passed skills to their descendants.",
+    "Harvest the fruit, then crush and ferment it.",
+    "The mixture is heated to distil the liquid.",
+    "The findings challenge a prevalent assumption.",
+    "Critics dispute the motive behind the reform.",
+    "This may hinder or impede recovery.",
+    "The new method proved largely ineffective.",
+    "Others contend that the risk is negligible.",
+    "The data imply a potential association.",
+    "Researchers speculate about its origin.",
+    "The species was on the verge of extinction.",
+    "Such damage is not invariably permanent.",
+    "The obsolete system was eventually abandoned.",
+    "Robust evidence can substantiate the claim.",
+    "The policy failed to alleviate the problem.",
+    "These factors are distinct but not identical.",
+    "The study encompasses several generations.",
+    "Few scholars would refute this notion.",
+    "The diagram gives an overview of production.",
+    "Sales rocketed before a sudden slump.",
+    "The figure hovered at roughly one billion.",
+    "Prices dipped to a trough in June.",
+    "The trend was erratic rather than consistent.",
+    "The ratio showed a twofold increase.",
+    "Cars and buses comprise most journeys, respectively.",
+    "The projection predicts growth from now onwards.",
+    "The residential area replaced industrial land.",
+    "Shops were erected on the outskirts.",
+    "The centre was pedestrianised and refurbished.",
+    "Recreational facilities were built in the vicinity.",
+    "Undoubtedly, technology has transformed communication.",
+    "Nonetheless, privacy remains a serious concern.",
+    "Additionally, cybercrime is becoming ubiquitous.",
+    "Governments should enforce tougher penalties.",
+    "Rehabilitation may deter theft more than imprisonment.",
+    "Urbanisation often leads to overcrowding.",
+    "Poor sanitation can cause an epidemic.",
+    "Globalisation encourages multinational trade.",
+    "Subsidies could improve the affordability of housing.",
+    "Inequality and discrimination undermine society.",
+    "Schools should nurture numeracy in primary pupils.",
+    "Addiction to gadgets may worsen anxiety.",
+    "Conserving biodiversity protects the ecosystem.",
+    "Longevity affects retirement and taxation.",
+    "I would endorse this initiative.",
+    "I'm quite outgoing and sociable.",
+    "My brother is humble and considerate.",
+    "She's ambitious but sometimes stubborn.",
+    "I was thrilled and delighted.",
+    "My best friend is witty and talkative.",
+    "I try to be punctual and hardworking.",
+    "We rarely go downtown.",
+    "I prefer a suburban area with good amenities.",
+    "Hiking and sailing are my favourite activities.",
+    "I occasionally bake biscuits at home.",
+    "Marriage is a big celebration in our culture.",
+    "I find my workload fairly straightforward."
+  ],
+  "twins": {
+    "Could you repeat that, please?": "Could you repeat the question, please?",
+    "Could you speak more slowly, please?": "Could you speak a little louder, please?",
+    "I'm sorry, I didn't catch that.": "I'm sorry, I didn't understand the question.",
+    "I come from a small town.": "I live in a quiet neighbourhood.",
+    "I'm currently studying at university.": "I'm currently working as an engineer.",
+    "I would like to apply for a scholarship.": "I would like to study abroad next year.",
+    "I have been studying English for two years.": "I have been preparing for the test since March.",
+    "I'm interested in computer science.": "I'm interested in learning new languages.",
+    "My favourite subject is mathematics.": "My favourite season is winter.",
+    "I usually wake up at six in the morning.": "I usually go to bed around eleven.",
+    "I go to university by bus.": "I usually travel to work by train.",
+    "It takes about twenty minutes to get there.": "It takes about an hour by bus.",
+    "I live with my family in a small house.": "I live in a flat near the city centre.",
+    "I enjoy reading books and playing football.": "I enjoy listening to music while I study.",
+    "I spend most of my free time reading.": "I spend most weekends with my family.",
+    "We had a great time last weekend.": "We went to the beach last weekend.",
+    "She has already finished her homework.": "She has just started a new job.",
+    "They are going to travel to Japan next month.": "I'm going to take the test in May.",
+    "If I study hard, I will pass the exam.": "If it rains tomorrow, I will stay at home.",
+    "If I had more time, I would learn another language.": "If I were you, I would apply now.",
+    "I wish I had more free time.": "I wish I could speak English fluently.",
+    "He told me that he was very tired.": "She said that she had finished the report.",
+    "The more you practise, the better you become.": "The earlier you start, the easier it is.",
+    "People who exercise regularly tend to live longer.": "Students who read widely write better essays.",
+    "The report was written by a team of experts.": "The results were published last year.",
+    "Prices have risen significantly since 2010.": "The cost of living has risen significantly.",
+    "Public transport is cheaper than driving.": "Cycling is healthier than driving a car.",
+    "This is the most popular option.": "This is the least expensive option.",
+    "There used to be a library here.": "People used to write more letters.",
+    "I'm used to getting up early.": "I'm not used to the cold weather.",
+    "It is difficult to find a good job these days.": "It is important to develop good habits.",
+    "I'm looking forward to hearing from you.": "I'm looking forward to studying abroad.",
+    "Please send me the documents by email.": "Please submit your application before Friday.",
+    "Excuse me, where can I buy a ticket?": "Excuse me, what time does the class start?",
+    "How much does this cost?": "How long does the course take?",
+    "What do you do in your free time?": "What kind of music do you like?",
+    "Do you prefer living in a city or a village?": "Do you prefer studying alone or in a group?",
+    "How often do you use the internet?": "How often do you go shopping?",
+    "Why do you think that is?": "Why is this important?",
+    "Do you think this will change in the future?": "Do you think this is a good thing?",
+    "What are the advantages of this?": "What are the main causes of this?",
+    "Can you describe your hometown?": "Can you describe your daily routine?",
+    "Do you enjoy learning new things?": "Do you enjoy working in a team?",
+    "Learning a new language takes time and practice.": "Learning a new skill takes patience and practice.",
+    "I do not agree with that idea.": "I partly agree with that idea."
+  },
+  "ladder": [
+    [
+      "The study provides clear evidence.",
+      "This evidence supports our hypothesis."
+    ],
+    [
+      "The researchers analysed the empirical data.",
+      "We collect empirical data for analysis."
+    ],
+    [
+      "The initial experiment produced promising results.",
+      "Our subsequent experiments confirmed the theory."
+    ],
+    [
+      "There is a noticeable discrepancy in the findings.",
+      "We must verify the scientific validity of the data."
+    ],
+    [
+      "The methodology must be clear and rigorous.",
+      "Our team adopted a rigorous methodology."
+    ],
+    [
+      "Air pollution damages the natural environment.",
+      "The government should protect the natural environment."
+    ],
+    [
+      "Solar energy is a sustainable resource.",
+      "We need sustainable alternatives to fossil fuels."
+    ],
+    [
+      "Strict regulations reduce vehicle emissions.",
+      "Planting trees can mitigate carbon emissions."
+    ],
+    [
+      "Drought conditions deplete local water reserves.",
+      "Clean water becomes increasingly scarce during droughts."
+    ],
+    [
+      "Conservation projects protect endangered animal species.",
+      "Rainforests support an incredible diversity of species."
+    ],
+    [
+      "The graph shows a significant increase.",
+      "The number of students increased significantly."
+    ],
+    [
+      "Prices remained stable throughout the period.",
+      "The average income remained relatively stable."
+    ],
+    [
+      "Visitor numbers fluctuated during the year.",
+      "Sales figures fluctuated over five months."
+    ],
+    [
+      "There was a sharp decrease in demand.",
+      "Demand for housing declined gradually."
+    ],
+    [
+      "Overall, the figures indicate an upward trend.",
+      "The bar chart indicates a downward trend."
+    ],
+    [
+      "The majority of participants agreed with the proposal.",
+      "A small proportion of students chose this subject."
+    ],
+    [
+      "The figure reached its highest point in summer.",
+      "The lowest figure was recorded in winter."
+    ],
+    [
+      "Education provides better career opportunities.",
+      "Equal access to education is fundamental."
+    ],
+    [
+      "Public transport significantly reduces traffic congestion.",
+      "Traffic congestion is an inevitable urban problem."
+    ],
+    [
+      "The economic benefits outweigh the costs.",
+      "Advantages clearly outweigh the disadvantages."
+    ],
+    [
+      "Furthermore, regular exercise improves mental concentration.",
+      "Consequently, productivity increased across the team."
+    ],
+    [
+      "Although technology is useful, it can be distracting.",
+      "Nevertheless, online learning offers great flexibility."
+    ],
+    [
+      "From an environmental perspective, this decision is vital.",
+      "International scientists reached a broad consensus."
+    ]
+  ],
+  "ielts": [
+    [
+      "Write no more than two words for each answer.",
+      "Write one word only for each answer."
+    ],
+    [
+      "Write no more than two words and a number.",
+      "Write one word and a number for each answer."
+    ],
+    [
+      "You will hear a conversation between two students.",
+      "You will hear a talk about a local museum."
+    ],
+    [
+      "You now have thirty seconds to look at questions one to five.",
+      "Now listen and answer questions six to ten."
+    ],
+    [
+      "That is the end of section one.",
+      "Now turn to section two."
+    ],
+    [
+      "You now have ten minutes to transfer your answers.",
+      "Remember to check your spelling carefully."
+    ],
+    [
+      "Choose the correct letter, A, B or C.",
+      "Choose two letters from A to E."
+    ],
+    [
+      "Do the following statements agree with the information?",
+      "Choose true, false or not given."
+    ],
+    [
+      "Choose the correct heading for each paragraph.",
+      "Complete the summary using words from the passage."
+    ],
+    [
+      "You should spend about twenty minutes on this task.",
+      "You should spend about forty minutes on this task."
+    ],
+    [
+      "Write at least one hundred and fifty words.",
+      "Write at least two hundred and fifty words."
+    ],
+    [
+      "Summarise the information by selecting the main features.",
+      "Make comparisons where relevant."
+    ],
+    [
+      "Discuss both views and give your own opinion.",
+      "Give reasons for your answer and include examples."
+    ],
+    [
+      "To what extent do you agree or disagree?",
+      "What are the advantages and disadvantages of this?"
+    ],
+    [
+      "What are the causes of this problem?",
+      "What solutions can you suggest?"
+    ],
+    [
+      "Talk about the topic for one to two minutes.",
+      "You have one minute to prepare your answer."
+    ],
+    [
+      "Can you tell me your full name, please?",
+      "Can I see your identification, please?"
+    ],
+    [
+      "Let's talk about your hometown.",
+      "Now let's talk about your studies."
+    ],
+    [
+      "Now I'd like to ask you some more questions.",
+      "Thank you, that is the end of the test."
+    ],
+    [
+      "I'm going to give you a topic.",
+      "Here is some paper and a pencil."
+    ],
+    [
+      "Could you spell your surname, please?",
+      "Could you spell the street name, please?"
+    ],
+    [
+      "Is that spelt with one L or two?",
+      "Is that spelt with a C or a K?"
+    ],
+    [
+      "What is your date of birth?",
+      "What is your email address?"
+    ],
+    [
+      "Could I take your name and address?",
+      "Could I have your contact details, please?"
+    ],
+    [
+      "The course costs fifteen pounds.",
+      "The course costs fifty pounds."
+    ],
+    [
+      "The meeting is on the thirteenth of March.",
+      "The meeting is on the thirtieth of March."
+    ],
+    [
+      "Sorry, I meant Thursday, not Tuesday.",
+      "Actually, it starts on Tuesday, not Thursday."
+    ],
+    [
+      "The booking is for two adults and one child.",
+      "The booking is for three nights."
+    ],
+    [
+      "Please pay a deposit of twenty pounds.",
+      "The deposit is refundable."
+    ],
+    [
+      "You can pay by credit card or in cash.",
+      "We only accept payment by card."
+    ],
+    [
+      "The membership fee is forty pounds a year.",
+      "Members receive a ten percent discount."
+    ],
+    [
+      "Do you have any dietary requirements?",
+      "Do you have any special requirements?"
+    ],
+    [
+      "The tour starts at half past ten.",
+      "The tour finishes at quarter to one."
+    ],
+    [
+      "It's on Park Road, next to the bank.",
+      "It's on Station Street, opposite the library."
+    ],
+    [
+      "I'm calling about the advertisement in the newspaper.",
+      "I'm calling to enquire about the course."
+    ],
+    [
+      "The accommodation costs ninety pounds a week.",
+      "The room includes a shared kitchen."
+    ],
+    [
+      "Please bring your passport and student card.",
+      "You will receive a confirmation email."
+    ],
+    [
+      "I'd like to join the sports club.",
+      "I'd like to book a table for six."
+    ],
+    [
+      "Please include your address and telephone number.",
+      "We need your current address for the application."
+    ],
+    [
+      "A student ticket costs eight pounds fifty.",
+      "An adult ticket costs twelve pounds."
+    ],
+    [
+      "The museum is next to the post office.",
+      "The bank is opposite the post office."
+    ],
+    [
+      "Turn left at the traffic lights.",
+      "Turn right at the roundabout."
+    ],
+    [
+      "Go straight ahead and take the second turning.",
+      "Go past the cafe and turn left."
+    ],
+    [
+      "The cafe is on the ground floor.",
+      "The gym is on the first floor."
+    ],
+    [
+      "The car park is behind the main building.",
+      "The playground is in front of the school."
+    ],
+    [
+      "Tours run every day except Monday.",
+      "The shop is closed on public holidays."
+    ],
+    [
+      "Visitors are not allowed to take photographs.",
+      "Visitors must wear protective clothing."
+    ],
+    [
+      "Free parking is available for visitors.",
+      "Parking is limited, so please arrive early."
+    ],
+    [
+      "The new sports centre opens in September.",
+      "The new library will open next spring."
+    ],
+    [
+      "There are guided tours in several languages.",
+      "Audio guides are available at reception."
+    ],
+    [
+      "Tickets are cheaper if you book online.",
+      "Children under five go free."
+    ],
+    [
+      "The timetable is available at reception.",
+      "Please collect the updated timetable."
+    ],
+    [
+      "A cancellation fee applies to late changes.",
+      "You may receive a refund after a cancellation."
+    ],
+    [
+      "The museum is within walking distance.",
+      "The nearest station is within walking distance."
+    ],
+    [
+      "Please keep your receipt.",
+      "You will receive a receipt after payment."
+    ],
+    [
+      "I need to change my tutorial time.",
+      "I need to book a tutorial with my supervisor."
+    ],
+    [
+      "The assignment deadline is next Thursday.",
+      "Please discuss the assignment with your tutor."
+    ],
+    [
+      "I'm working on a group presentation.",
+      "We need to choose a research topic."
+    ],
+    [
+      "My main problem is managing my time.",
+      "My main problem is finding enough sources."
+    ],
+    [
+      "Have you read the handout on research methods?",
+      "Have you finished your literature review?"
+    ],
+    [
+      "I'm not sure how to structure my essay.",
+      "I'm not sure which method to use."
+    ],
+    [
+      "I think we should do a survey.",
+      "I think we should interview some students."
+    ],
+    [
+      "The results were better than we expected.",
+      "The results were not what we expected."
+    ],
+    [
+      "That's a good point, but I disagree.",
+      "I see what you mean, but I'm not convinced."
+    ],
+    [
+      "Maybe we could compare the two methods.",
+      "Maybe we could focus on one area."
+    ],
+    [
+      "The lecturer recommended reading the first chapter.",
+      "The tutor suggested using more recent sources."
+    ],
+    [
+      "I'll send you my draft by Friday.",
+      "I'll email you the final version tomorrow."
+    ],
+    [
+      "You need to reference your sources properly.",
+      "You need to include a bibliography."
+    ],
+    [
+      "She is writing her dissertation on climate change.",
+      "He is doing fieldwork in a rural area."
+    ],
+    [
+      "The experiment took longer than planned.",
+      "The data collection took three weeks."
+    ],
+    [
+      "You need to complete a questionnaire.",
+      "The questionnaire asks about your travel habits."
+    ],
+    [
+      "Today's lecture is about urban planning.",
+      "Today's seminar is about renewable energy."
+    ],
+    [
+      "The first stage is data collection.",
+      "The final stage is report writing."
+    ],
+    [
+      "There are three main reasons for this.",
+      "There are two main types of rock."
+    ],
+    [
+      "This process takes place over several years.",
+      "This process has three stages."
+    ],
+    [
+      "Scientists first noticed this in the nineteenth century.",
+      "Scientists first measured this effect in 1950."
+    ],
+    [
+      "As a result, the population declined rapidly.",
+      "As a result, prices rose sharply."
+    ],
+    [
+      "Let's look at the next slide.",
+      "Let's move on to the next point."
+    ],
+    [
+      "This is known as the greenhouse effect.",
+      "This is known as natural selection."
+    ],
+    [
+      "Researchers found a link between sleep and memory.",
+      "Researchers found no link between the two."
+    ],
+    [
+      "The study involved two hundred participants.",
+      "The study lasted six months."
+    ],
+    [
+      "The main benefit is lower energy costs.",
+      "The main drawback is the high initial cost."
+    ],
+    [
+      "Another factor is the cost of materials.",
+      "A key factor is public support."
+    ],
+    [
+      "To sum up, there are three key points.",
+      "To summarise, the results were positive."
+    ],
+    [
+      "I'll upload the slides after the lecture.",
+      "For further reading, see the reference list."
+    ],
+    [
+      "The writer suggests that the policy has failed.",
+      "The writer argues that more research is needed."
+    ],
+    [
+      "According to the passage, prices have risen.",
+      "According to the writer, the plan is unrealistic."
+    ],
+    [
+      "This view is not supported by the evidence.",
+      "There is no evidence to support this claim."
+    ],
+    [
+      "Some researchers disagree with this theory.",
+      "Many experts believe this approach is effective."
+    ],
+    [
+      "The main aim of the text is to inform.",
+      "The writer's main purpose is to persuade."
+    ],
+    [
+      "In paragraph three, the writer mentions a survey.",
+      "The final paragraph summarises the main argument."
+    ],
+    [
+      "The new findings contradict the earlier hypothesis.",
+      "His actions contradict his own words."
+    ],
+    [
+      "This led to a significant increase in costs.",
+      "This led to a sharp decline in sales."
+    ],
+    [
+      "A major cause of the problem is poverty.",
+      "A major effect of the change is stress."
+    ],
+    [
+      "It is widely believed that exercise reduces stress.",
+      "It is generally accepted that sleep is vital."
+    ],
+    [
+      "This is mainly due to a lack of funding.",
+      "This is partly due to climate change."
+    ],
+    [
+      "The author compares the two methods.",
+      "The author describes the process in detail."
+    ],
+    [
+      "However, not everyone agrees with this view.",
+      "However, this approach has its limitations."
+    ],
+    [
+      "In other words, costs have doubled.",
+      "In other words, it is a gradual process."
+    ],
+    [
+      "Researchers noticed a discrepancy in the survey results.",
+      "The auditor found a discrepancy in the two reports."
+    ],
+    [
+      "There is a strong correlation between exercise and health.",
+      "The study found a positive correlation."
+    ],
+    [
+      "The graph shows the changes over ten years.",
+      "The chart compares sales in four countries."
+    ],
+    [
+      "The table gives information about energy use.",
+      "The pie chart shows household spending."
+    ],
+    [
+      "The line graph illustrates the number of visitors.",
+      "The bar chart illustrates average monthly rainfall."
+    ],
+    [
+      "The population increased gradually over the period.",
+      "The number of visitors declined gradually."
+    ],
+    [
+      "Sales rose sharply from ten to forty percent.",
+      "Sales fell sharply between May and June."
+    ],
+    [
+      "The figure reached its highest point in June.",
+      "The lowest figure was recorded in January."
+    ],
+    [
+      "Prices remained stable throughout the period.",
+      "The rate remained unchanged for several years."
+    ],
+    [
+      "The figures fluctuated throughout the year.",
+      "Prices fluctuated between five and ten dollars."
+    ],
+    [
+      "There was a noticeable decline in demand.",
+      "There was a sharp increase in demand."
+    ],
+    [
+      "The number doubled over the next decade.",
+      "The number fell by half over the decade."
+    ],
+    [
+      "The proportion of older people is expected to increase.",
+      "A small proportion of students chose this subject."
+    ],
+    [
+      "The majority of participants agreed with the proposal.",
+      "The majority of households have internet access."
+    ],
+    [
+      "Approximately half of the students live nearby.",
+      "The journey takes approximately thirty minutes."
+    ],
+    [
+      "In contrast, the cost of housing continued to rise.",
+      "In contrast, the unemployment rate fell."
+    ],
+    [
+      "The two categories followed a similar pattern.",
+      "A similar pattern can be seen in both countries."
+    ],
+    [
+      "Overall, both groups experienced an upward trend.",
+      "Overall, the figures indicate a downward trend."
+    ],
+    [
+      "Car use was the most popular option.",
+      "Cycling was the least popular option."
+    ],
+    [
+      "Women spent more time studying than men.",
+      "Men earned slightly more than women."
+    ],
+    [
+      "Sales peaked at fifty thousand in July.",
+      "Sales hit a low point in February."
+    ],
+    [
+      "The figure rose from ten percent to thirty percent.",
+      "The figure dropped from sixty percent to forty percent."
+    ],
+    [
+      "Compared with women, men spent less time reading.",
+      "Compared with 2010, the figure was much higher."
+    ],
+    [
+      "First, the raw materials are collected.",
+      "Then, the materials are heated and mixed."
+    ],
+    [
+      "Finally, the product is packaged and sold.",
+      "After that, the water is filtered and stored."
+    ],
+    [
+      "A new road was built to the north.",
+      "The old school was replaced by a library."
+    ],
+    [
+      "The car park was converted into a park.",
+      "The village expanded significantly over the period."
+    ],
+    [
+      "Sales reached a plateau in March.",
+      "Prices began to stabilise in June."
+    ],
+    [
+      "It is often argued that technology isolates people.",
+      "Some people believe that children should learn at home."
+    ],
+    [
+      "This essay will discuss both views.",
+      "This essay will examine the causes and solutions."
+    ],
+    [
+      "In my opinion, the advantages outweigh the disadvantages.",
+      "In my view, this is a positive development."
+    ],
+    [
+      "On the one hand, it saves time.",
+      "On the other hand, it can be costly."
+    ],
+    [
+      "There are several reasons for this trend.",
+      "There are many ways to tackle this problem."
+    ],
+    [
+      "Firstly, it helps people find better jobs.",
+      "Secondly, it improves the quality of life."
+    ],
+    [
+      "For example, many students use online courses.",
+      "For instance, libraries provide free learning resources."
+    ],
+    [
+      "However, this approach also has disadvantages.",
+      "However, the advantages outweigh the disadvantages."
+    ],
+    [
+      "Therefore, schools should encourage regular exercise.",
+      "Therefore, governments should invest more in public transport."
+    ],
+    [
+      "As a result, many families struggle to afford housing.",
+      "Consequently, the demand for housing has increased."
+    ],
+    [
+      "Furthermore, this policy could reduce traffic congestion.",
+      "In addition, it could improve public health."
+    ],
+    [
+      "Moreover, it saves time and money.",
+      "Moreover, it reduces air pollution."
+    ],
+    [
+      "Although technology is useful, it can be distracting.",
+      "Although the task was difficult, she completed it."
+    ],
+    [
+      "Despite the cost, many people prefer private schools.",
+      "Despite these problems, the plan is worthwhile."
+    ],
+    [
+      "While some people prefer cities, others prefer villages.",
+      "Young people use apps, whereas older people make calls."
+    ],
+    [
+      "Governments should invest more in public transport.",
+      "Governments should do more to protect the environment."
+    ],
+    [
+      "Parents have a responsibility to support their children.",
+      "People should take responsibility for their actions."
+    ],
+    [
+      "This problem can be solved in several ways.",
+      "One possible solution is to raise taxes."
+    ],
+    [
+      "Another solution is to improve public transport.",
+      "A further solution is to educate young people."
+    ],
+    [
+      "In conclusion, I strongly agree with this statement.",
+      "In conclusion, both views have some merit."
+    ],
+    [
+      "To sum up, the benefits outweigh the risks.",
+      "To conclude, more action is needed."
+    ],
+    [
+      "Young people need to develop practical skills.",
+      "Employers value work experience and practical skills."
+    ],
+    [
+      "Many people struggle to balance work and study.",
+      "Many students struggle to find time for exercise."
+    ],
+    [
+      "Technology has changed the way we communicate.",
+      "Technology has changed the way we learn."
+    ],
+    [
+      "Air pollution is a major problem in urban areas.",
+      "Climate change is a serious global issue."
+    ],
+    [
+      "Public transport is more affordable than driving.",
+      "Affordable public transport benefits the community."
+    ],
+    [
+      "It is essential to maintain a healthy balance.",
+      "A balanced diet is essential for good health."
+    ],
+    [
+      "Education gives people better opportunities.",
+      "Everyone should have access to education."
+    ],
+    [
+      "Working abroad gives people valuable experience.",
+      "A good education can lead to a better job."
+    ],
+    [
+      "The population is ageing in many countries.",
+      "The number of students has increased significantly."
+    ],
+    [
+      "Governments should introduce stricter laws on pollution.",
+      "Companies should reduce their plastic packaging."
+    ],
+    [
+      "Children spend too much time on screens.",
+      "Children should spend more time outdoors."
+    ],
+    [
+      "Fast food is a major cause of obesity.",
+      "Regular exercise reduces the risk of disease."
+    ],
+    [
+      "Many people believe that money brings happiness.",
+      "Many people believe that experience matters more."
+    ],
+    [
+      "The government should invest more money in schools.",
+      "The government should provide free healthcare."
+    ],
+    [
+      "I have lived here for five years.",
+      "I have worked here for two years."
+    ],
+    [
+      "I'm studying computer science.",
+      "I'm working as a software engineer."
+    ],
+    [
+      "To be honest, I prefer studying alone.",
+      "To be honest, I rarely watch television."
+    ],
+    [
+      "It depends on the situation.",
+      "It depends on how much time I have."
+    ],
+    [
+      "That's an interesting question.",
+      "That's a difficult question."
+    ],
+    [
+      "Let me think about that for a moment.",
+      "Let me think about that."
+    ],
+    [
+      "I would say that it is a good idea.",
+      "I would say that it is too expensive."
+    ],
+    [
+      "What I mean is that it takes time.",
+      "What I'm trying to say is that it's different."
+    ],
+    [
+      "I'd like to talk about a place I visited.",
+      "I'd like to talk about a person I admire."
+    ],
+    [
+      "This happened about two years ago.",
+      "This happened last summer."
+    ],
+    [
+      "I still remember it very clearly.",
+      "I will never forget that day."
+    ],
+    [
+      "The reason I chose it is that it was cheap.",
+      "The reason I like it is that it's relaxing."
+    ],
+    [
+      "It was one of the best experiences of my life.",
+      "It was a great opportunity to learn."
+    ],
+    [
+      "Overall, I would recommend it to everyone.",
+      "Overall, it was a positive experience."
+    ],
+    [
+      "Younger people tend to use technology more.",
+      "Older people tend to prefer traditional methods."
+    ],
+    [
+      "In the future, it will probably become more common.",
+      "In the future, people will probably work from home."
+    ],
+    [
+      "It has both advantages and disadvantages.",
+      "There are many advantages and disadvantages."
+    ],
+    [
+      "It's becoming more and more popular.",
+      "It's becoming more and more expensive."
+    ],
+    [
+      "I'm not sure, but I think so.",
+      "I'm not sure, but I'd say it's popular."
+    ],
+    [
+      "I'd rather stay at home than go out.",
+      "I'd prefer to study in the morning."
+    ],
+    [
+      "I'm really looking forward to it.",
+      "I'm really interested in learning more."
+    ],
+    [
+      "There's a lot of traffic in my city.",
+      "The weather is hot and humid in summer."
+    ],
+    [
+      "People used to walk more than they do now.",
+      "Life used to be much simpler."
+    ],
+    [
+      "In my country, this is very common.",
+      "In my country, this is quite rare."
+    ],
+    [
+      "I ride my bicycle to college.",
+      "I ride my bicycle to the harbour."
+    ],
+    [
+      "Fuel is expensive these days.",
+      "Furniture is expensive these days."
+    ],
+    [
+      "The forest manager bought insurance.",
+      "The hotel manager bought new furniture."
+    ],
+    [
+      "I am a vegetarian, so I avoid meat.",
+      "I am vegan, so I avoid milk."
+    ],
+    [
+      "I drink coffee on Saturday.",
+      "I visit the theatre on Sunday."
+    ],
+    [
+      "My personal behaviour affects my health.",
+      "My daily routine affects my weight."
+    ],
+    [
+      "The supermarket is next to the cinema.",
+      "The pharmacy is next to the hospital."
+    ],
+    [
+      "We took a taxi to the hotel.",
+      "We took a ferry to the island."
+    ],
+    [
+      "The desert has very little grass.",
+      "The valley has very little electricity."
+    ],
+    [
+      "I enjoy gardening in the afternoon.",
+      "I enjoy swimming at the lake."
+    ],
+    [
+      "There is strong competition in this industry.",
+      "There is strong conflict in this relationship."
+    ],
+    [
+      "The doctor gave me some medication.",
+      "The doctor checked every symptom."
+    ],
+    [
+      "Chocolate is my favourite snack.",
+      "A sandwich is my favourite meal."
+    ],
+    [
+      "I want a certificate from this college.",
+      "I want a diploma in engineering."
+    ],
+    [
+      "Her departure was at midday.",
+      "Our arrival was at midnight."
+    ],
+    [
+      "Registration closes in August.",
+      "Enrolment closes in autumn."
+    ],
+    [
+      "Please replace the lost luggage.",
+      "Please register the new tenant."
+    ],
+    [
+      "A responsible person can be successful.",
+      "A reliable volunteer can be efficient."
+    ],
+    [
+      "The temperature is a variable.",
+      "The altitude is an important measurement."
+    ],
+    [
+      "We must protect the natural habitat.",
+      "We must prevent soil erosion."
+    ],
+    [
+      "The castle is a popular exhibition.",
+      "The gallery has a fantastic display."
+    ],
+    [
+      "Agriculture needs oxygen and nitrogen.",
+      "Nutrition needs protein and vitamin C."
+    ],
+    [
+      "Wear a helmet near the volcano.",
+      "Wear a uniform on the premises."
+    ],
+    [
+      "The waiter is confident and friendly.",
+      "The receptionist is patient and grateful."
+    ],
+    [
+      "My knowledge will grow with practice.",
+      "My creativity will grow with freelance work."
+    ],
+    [
+      "The ancient building is nearly empty.",
+      "The ancient temple is nearly destroyed."
+    ],
+    [
+      "The restaurant on the corner is exciting.",
+      "The bookshop on the avenue is spectacular."
+    ],
+    [
+      "The festival is suitable for the audience.",
+      "The carnival is suitable for every tourist."
+    ],
+    [
+      "Bacteria can change the flavour.",
+      "Fertilizer can change the texture."
+    ],
+    [
+      "I feel anxious before the assessment.",
+      "I feel optimistic about the future."
+    ],
+    [
+      "The destination is easily accessible.",
+      "The motorway is adjacent to the station."
+    ],
+    [
+      "One advantage is the fresh atmosphere.",
+      "One disadvantage is the lack of hygiene."
+    ],
+    [
+      "I have an allergy to yoghurt.",
+      "Is there any availability in the hostel?"
+    ],
+    [
+      "The auditorium needs more discipline.",
+      "The entrepreneur needs a clear principle."
+    ],
+    [
+      "We planned an excursion to the glacier.",
+      "We planned an itinerary for our leisure time."
+    ],
+    [
+      "What is your nationality and occupation?",
+      "What is your signature and address?"
+    ],
+    [
+      "My observation is in the outline.",
+      "The procedure is in the leaflet."
+    ],
+    [
+      "The principal warned us about plagiarism.",
+      "The professor warned us about deadlines."
+    ],
+    [
+      "The prescription is temporary.",
+      "My driving licence is temporary."
+    ],
+    [
+      "This sample shows a regular rhythm.",
+      "This graph shows a sharp decline."
+    ],
+    [
+      "Maintenance of the staircase is important.",
+      "Maintenance of the stadium is essential."
+    ],
+    [
+      "I love pottery and sculpture.",
+      "I love archery and architecture."
+    ],
+    [
+      "The whale swam up the stream.",
+      "The seed floated in the pond."
+    ],
+    [
+      "I am bilingual and have a degree.",
+      "Attendance is compulsory for every employee."
+    ],
+    [
+      "The employer must guarantee a safe workshop.",
+      "The landlord must guarantee a fair lease."
+    ],
+    [
+      "The virus does not depend on gender.",
+      "The fungus does not depend on light."
+    ],
+    [
+      "The lion crossed the lane.",
+      "The reptile climbed the cliff."
+    ],
+    [
+      "The train is at platform twelve.",
+      "The canteen is on the underground floor."
+    ],
+    [
+      "The courtyard is full of vegetation.",
+      "The countryside is full of livestock."
+    ],
+    [
+      "I am a full-time geography student.",
+      "I am a part-time chemistry student."
+    ],
+    [
+      "The classroom is near the clinic.",
+      "The dormitory is near the cafeteria."
+    ],
+    [
+      "The concert hall has a long corridor.",
+      "The cottage has a tall chimney."
+    ],
+    [
+      "The flood damaged the junction.",
+      "The hurricane damaged the bungalow."
+    ],
+    [
+      "Good leadership helps the orchestra.",
+      "Good teamwork helps the whole department."
+    ],
+    [
+      "Leather is used in manufacture.",
+      "Ceramics are baked in an oven."
+    ],
+    [
+      "The secretary works in the suburbs.",
+      "The accountant works for the parliament."
+    ],
+    [
+      "The trainee carried a heavy trunk.",
+      "The pedestrian carried a blue backpack."
+    ],
+    [
+      "The architect voted in favour of yoga.",
+      "My colleague voted in favour of jogging."
+    ],
+    [
+      "The demonstration was rather disappointing.",
+      "The lecture on economics was rather dull."
+    ],
+    [
+      "We need a footbridge over the landfill.",
+      "We need a microwave in the minibus."
+    ],
+    [
+      "The robot gathers statistics.",
+      "The satellite collects data."
+    ],
+    [
+      "The subway and tram are crowded.",
+      "The palace and aquarium are crowded."
+    ],
+    [
+      "Is there a vacancy for an internship?",
+      "I am looking for recruitment advice."
+    ],
+    [
+      "I play badminton and basketball.",
+      "I enjoy canoeing and climbing."
+    ],
+    [
+      "Deforestation can cause a catastrophe.",
+      "An earthquake can cause serious damage."
+    ],
+    [
+      "The cashier gave me a catalogue.",
+      "The psychologist gave me a remedy."
+    ],
+    [
+      "He pays the mortgage every fortnight.",
+      "She pays the debit every semester."
+    ],
+    [
+      "Illiteracy affects many communities.",
+      "The recession affects the building industry."
+    ],
+    [
+      "My kindergarten sends a newsletter.",
+      "I have a monthly subscription."
+    ],
+    [
+      "The peninsula is calm and tranquil.",
+      "The neighbourhood is quiet and tranquil."
+    ],
+    [
+      "The textbook has a striped cover.",
+      "I bought stationery and a souvenir umbrella."
+    ],
+    [
+      "Sales will surpass last year's level.",
+      "Consumption will exceed last year's level."
+    ],
+    [
+      "Prices climbed considerably last year.",
+      "Profits surged dramatically last year."
+    ],
+    [
+      "The number doubled, then plummeted.",
+      "The figure tripled, then plunged."
+    ],
+    [
+      "The rate fluctuated moderately.",
+      "The rate varied substantially."
+    ],
+    [
+      "Numbers soared and subsequently halved.",
+      "Demand shrank and marginally recovered."
+    ],
+    [
+      "This achievement requires commitment.",
+      "This academic goal requires literacy."
+    ],
+    [
+      "We must consider the consequences.",
+      "We must acknowledge the criteria."
+    ],
+    [
+      "The new strategy will deter crime.",
+      "The new regulation will prohibit smoking."
+    ],
+    [
+      "Diverse groups are represented equally.",
+      "Juvenile groups are outnumbered noticeably."
+    ],
+    [
+      "They plan to renovate the hostel.",
+      "They plan to relocate the factory."
+    ],
+    [
+      "The council decided to demolish it.",
+      "The government decided to safeguard it."
+    ],
+    [
+      "This controversial film depicts violence.",
+      "This detrimental habit escalates stress."
+    ],
+    [
+      "I want to emphasize the underlying reason.",
+      "I want to foster a multicultural society."
+    ],
+    [
+      "The financial explanation was unexpected.",
+      "The preceding sentence was an assumption."
+    ],
+    [
+      "I commute in remote areas.",
+      "Meanwhile, they construct and extend roads."
+    ],
+    [
+      "Handle fragile things with care.",
+      "Remove hazardous waste with care."
+    ]
+  ],
+  "words": [
+    [
+      "affect",
+      "to change or influence something",
+      "Pollution can affect our health.",
+      "Stress may affect your sleep.",
+      "core"
+    ],
+    [
+      "achieve",
+      "to succeed in reaching a goal",
+      "I want to achieve band seven.",
+      "Hard work helps students achieve success.",
+      "core"
+    ],
+    [
+      "approach",
+      "a way of dealing with something",
+      "This approach saves time.",
+      "Schools use a different approach.",
+      "core"
+    ],
+    [
+      "aspect",
+      "one part of a situation",
+      "Cost is an important aspect.",
+      "Another aspect is public safety.",
+      "core"
+    ],
+    [
+      "benefit",
+      "a good result or advantage",
+      "Exercise has many health benefits.",
+      "Everyone can benefit from training.",
+      "core"
+    ],
+    [
+      "cause",
+      "to make something happen",
+      "Smoking can cause serious diseases.",
+      "Poverty is a major cause of crime.",
+      "core"
+    ],
+    [
+      "challenge",
+      "something difficult that tests you",
+      "Time is the biggest challenge.",
+      "Many students face this challenge.",
+      "core"
+    ],
+    [
+      "claim",
+      "to say something is true",
+      "Some people claim it saves money.",
+      "The claim is not supported.",
+      "core"
+    ],
+    [
+      "concern",
+      "a worry about something",
+      "Many people share this concern.",
+      "Parents are concerned about screen time.",
+      "core"
+    ],
+    [
+      "consequence",
+      "a result of an action",
+      "Pollution has serious consequences.",
+      "We must consider the consequences.",
+      "core"
+    ],
+    [
+      "contribute",
+      "to help cause something",
+      "Many factors contribute to stress.",
+      "Volunteers contribute to the community.",
+      "core"
+    ],
+    [
+      "conclude",
+      "to decide after thinking",
+      "Researchers concluded that exercise helps.",
+      "We can conclude that prices will rise.",
+      "core"
+    ],
+    [
+      "consider",
+      "to think about carefully",
+      "Please consider all the options.",
+      "Many people consider cycling dangerous.",
+      "core"
+    ],
+    [
+      "demonstrate",
+      "to show clearly",
+      "The data demonstrate a clear trend.",
+      "Experiments demonstrate how it works.",
+      "core"
+    ],
+    [
+      "depend",
+      "to be decided by something",
+      "It depends on the weather.",
+      "Success depends on regular practice.",
+      "core"
+    ],
+    [
+      "develop",
+      "to grow or improve",
+      "Children develop skills through play.",
+      "Many countries develop renewable energy.",
+      "core"
+    ],
+    [
+      "effect",
+      "a result or change",
+      "Noise has a negative effect.",
+      "The effect was almost immediate.",
+      "core"
+    ],
+    [
+      "encourage",
+      "to give support or confidence",
+      "Teachers should encourage creative thinking.",
+      "Tax cuts encourage people to save.",
+      "core"
+    ],
+    [
+      "ensure",
+      "to make certain",
+      "Schools must ensure students' safety.",
+      "This ensures fair results.",
+      "core"
+    ],
+    [
+      "estimate",
+      "to guess a number or amount",
+      "Experts estimate the cost at millions.",
+      "The estimate was too low.",
+      "core"
+    ],
+    [
+      "evidence",
+      "facts that show something is true",
+      "There is strong evidence for this.",
+      "The evidence does not support the claim.",
+      "core"
+    ],
+    [
+      "factor",
+      "one thing that influences a result",
+      "Cost is a key factor.",
+      "Several factors affect the price.",
+      "core"
+    ],
+    [
+      "focus",
+      "to give attention to one thing",
+      "Students focus better after breakfast.",
+      "The report focuses on young adults.",
+      "core"
+    ],
+    [
+      "identify",
+      "to find and recognise",
+      "Doctors can identify the problem quickly.",
+      "Try to identify the main idea.",
+      "core"
+    ],
+    [
+      "impact",
+      "a strong effect",
+      "Social media has a huge impact.",
+      "The policy had little impact.",
+      "core"
+    ],
+    [
+      "improve",
+      "to become or make better",
+      "Practice will improve your speaking.",
+      "Services need to improve.",
+      "core"
+    ],
+    [
+      "increase",
+      "to become larger in amount",
+      "Prices continue to increase.",
+      "There was a sharp increase.",
+      "core"
+    ],
+    [
+      "indicate",
+      "to show or point to",
+      "The figures indicate a slight fall.",
+      "Studies indicate that sleep matters.",
+      "core"
+    ],
+    [
+      "individual",
+      "a single person",
+      "Each individual has different needs.",
+      "Individual students learn differently.",
+      "core"
+    ],
+    [
+      "involve",
+      "to include as a necessary part",
+      "The job involves long hours.",
+      "Many people are involved in the project.",
+      "core"
+    ],
+    [
+      "issue",
+      "an important topic or problem",
+      "Climate change is a global issue.",
+      "This issue affects everyone.",
+      "core"
+    ],
+    [
+      "maintain",
+      "to keep in good condition",
+      "We must maintain public parks.",
+      "It is hard to maintain motivation.",
+      "core"
+    ],
+    [
+      "method",
+      "a way of doing something",
+      "This method is quick and cheap.",
+      "Researchers used a different method.",
+      "core"
+    ],
+    [
+      "obtain",
+      "to get something",
+      "You can obtain a visa online.",
+      "Students obtain information from books.",
+      "core"
+    ],
+    [
+      "occur",
+      "to happen",
+      "Accidents often occur at night.",
+      "This problem occurs in many cities.",
+      "core"
+    ],
+    [
+      "participate",
+      "to take part",
+      "Students should participate in class.",
+      "Many people participate in sport.",
+      "core"
+    ],
+    [
+      "policy",
+      "a plan of action",
+      "The government introduced a new policy.",
+      "The school has a strict policy.",
+      "core"
+    ],
+    [
+      "potential",
+      "possible in the future",
+      "There is great potential for growth.",
+      "Potential employers value experience.",
+      "core"
+    ],
+    [
+      "process",
+      "a series of steps",
+      "Learning a language is a slow process.",
+      "The process has three stages.",
+      "core"
+    ],
+    [
+      "promote",
+      "to support or encourage",
+      "Advertising can promote healthy food.",
+      "Schools promote good habits.",
+      "core"
+    ],
+    [
+      "provide",
+      "to give or supply",
+      "Libraries provide free resources.",
+      "The company provides training.",
+      "core"
+    ],
+    [
+      "reduce",
+      "to make smaller",
+      "Exercise reduces the risk of illness.",
+      "We must reduce plastic waste.",
+      "core"
+    ],
+    [
+      "rely",
+      "to depend on",
+      "Many people rely on public transport.",
+      "Do not rely on one source.",
+      "core"
+    ],
+    [
+      "require",
+      "to need",
+      "The course requires hard work.",
+      "Visitors are required to register.",
+      "core"
+    ],
+    [
+      "research",
+      "careful study to find facts",
+      "Recent research supports this idea.",
+      "Researchers surveyed one thousand people.",
+      "core"
+    ],
+    [
+      "resource",
+      "something useful like money or water",
+      "Water is a precious resource.",
+      "Schools lack resources.",
+      "core"
+    ],
+    [
+      "respond",
+      "to answer or react",
+      "Governments must respond quickly.",
+      "Please respond by Friday.",
+      "core"
+    ],
+    [
+      "role",
+      "the part someone plays",
+      "Parents play an important role.",
+      "Technology has a growing role.",
+      "core"
+    ],
+    [
+      "significant",
+      "large enough to notice",
+      "There was a significant improvement.",
+      "A significant number of students agreed.",
+      "core"
+    ],
+    [
+      "solution",
+      "an answer to a problem",
+      "There is no simple solution.",
+      "Education is part of the solution.",
+      "core"
+    ],
+    [
+      "source",
+      "where something comes from",
+      "Coal is a source of energy.",
+      "Always check your source.",
+      "core"
+    ],
+    [
+      "suggest",
+      "to put forward an idea",
+      "Research suggests that sleep helps memory.",
+      "I suggest a different approach.",
+      "core"
+    ],
+    [
+      "tackle",
+      "to deal with a problem",
+      "Governments must tackle unemployment.",
+      "We need new ways to tackle crime.",
+      "core"
+    ],
+    [
+      "tend",
+      "to usually do something",
+      "Young people tend to use apps.",
+      "Prices tend to rise in summer.",
+      "core"
+    ],
+    [
+      "trend",
+      "a general direction of change",
+      "The trend is clearly upward.",
+      "A growing trend is online shopping.",
+      "core"
+    ],
+    [
+      "essential",
+      "absolutely necessary",
+      "Sleep is essential for health.",
+      "It is essential to plan ahead.",
+      "core"
+    ],
+    [
+      "effective",
+      "working well",
+      "Exercise is an effective treatment.",
+      "The campaign was very effective.",
+      "core"
+    ],
+    [
+      "various",
+      "several different",
+      "Various factors affect prices.",
+      "The shop sells various goods.",
+      "core"
+    ],
+    [
+      "major",
+      "very important or large",
+      "Pollution is a major problem.",
+      "There was a major change.",
+      "core"
+    ],
+    [
+      "widespread",
+      "found in many places",
+      "Fear was widespread.",
+      "Social media use is widespread.",
+      "core"
+    ],
+    [
+      "relevant",
+      "connected to the topic",
+      "Use relevant examples.",
+      "The data are not relevant.",
+      "core"
+    ],
+    [
+      "flexible",
+      "able to change easily",
+      "Flexible hours suit parents.",
+      "Be flexible about your schedule.",
+      "core"
+    ],
+    [
+      "affordable",
+      "not too expensive",
+      "Affordable housing is scarce.",
+      "Public transport is affordable.",
+      "core"
+    ],
+    [
+      "harmful",
+      "causing damage",
+      "Sugar can be harmful.",
+      "Harmful gases pollute the air.",
+      "core"
+    ],
+    [
+      "beneficial",
+      "helpful and good",
+      "Sleep is beneficial for memory.",
+      "Exercise is beneficial for everyone.",
+      "core"
+    ],
+    [
+      "crucial",
+      "extremely important",
+      "Education is crucial for development.",
+      "Early support is crucial.",
+      "core"
+    ],
+    [
+      "sufficient",
+      "enough",
+      "Sufficient sleep is vital.",
+      "There is sufficient evidence.",
+      "core"
+    ],
+    [
+      "severe",
+      "very serious",
+      "Severe weather caused delays.",
+      "Pollution can cause severe illness.",
+      "core"
+    ],
+    [
+      "rapid",
+      "very fast",
+      "Rapid change affects workers.",
+      "There was rapid growth.",
+      "core"
+    ],
+    [
+      "specific",
+      "exact and clear",
+      "Give a specific example.",
+      "Each task has a specific purpose.",
+      "core"
+    ],
+    [
+      "current",
+      "happening now",
+      "The current situation is serious.",
+      "Current prices are high.",
+      "core"
+    ],
+    [
+      "necessary",
+      "needed",
+      "A backup is necessary.",
+      "Testing is necessary before release.",
+      "core"
+    ],
+    [
+      "separate",
+      "not joined together",
+      "Keep the two files separate.",
+      "They live in separate cities.",
+      "core"
+    ],
+    [
+      "receive",
+      "to get something",
+      "I receive feedback every week.",
+      "You will receive your results online.",
+      "core"
+    ],
+    [
+      "definitely",
+      "without any doubt",
+      "I will definitely attend.",
+      "It is definitely worth reading.",
+      "core"
+    ],
+    [
+      "however",
+      "used to show contrast",
+      "However, this approach has limits.",
+      "However, not everyone agrees.",
+      "core"
+    ],
+    [
+      "therefore",
+      "used to show a result",
+      "Therefore, schools should act.",
+      "Therefore, prices rose.",
+      "core"
+    ],
+    [
+      "moreover",
+      "used to add a point",
+      "Moreover, it saves money.",
+      "Moreover, it reduces pollution.",
+      "core"
+    ],
+    [
+      "furthermore",
+      "used to add a stronger point",
+      "Furthermore, it improves focus.",
+      "Furthermore, costs are falling.",
+      "core"
+    ],
+    [
+      "nevertheless",
+      "in spite of that",
+      "Nevertheless, the team succeeded.",
+      "Nevertheless, many people disagree.",
+      "core"
+    ],
+    [
+      "consequently",
+      "as a result",
+      "Consequently, prices rose.",
+      "Consequently, many families struggled.",
+      "core"
+    ],
+    [
+      "whereas",
+      "used to compare two things",
+      "Some prefer cities, whereas others prefer towns.",
+      "Car use rose, whereas train use fell.",
+      "core"
+    ],
+    [
+      "although",
+      "used to show contrast",
+      "Although it is expensive, it is useful.",
+      "Although he was tired, he continued.",
+      "core"
+    ],
+    [
+      "despite",
+      "used to show contrast",
+      "Despite the cost, many people agree.",
+      "Despite this, sales rose.",
+      "core"
+    ],
+    [
+      "overall",
+      "in general",
+      "Overall, sales increased.",
+      "Overall, I agree with this view.",
+      "core"
+    ],
+    [
+      "similarly",
+      "in the same way",
+      "Similarly, exports increased.",
+      "Similarly, women earn less than men.",
+      "core"
+    ],
+    [
+      "accommodation",
+      "a place to live or stay",
+      "Student accommodation is often expensive.",
+      "The price includes accommodation.",
+      "listening"
+    ],
+    [
+      "reservation",
+      "a booking made in advance",
+      "I'd like to make a reservation.",
+      "The reservation is for Friday.",
+      "listening"
+    ],
+    [
+      "deposit",
+      "money paid first to secure something",
+      "Please pay a deposit today.",
+      "The deposit is fifty pounds.",
+      "listening"
+    ],
+    [
+      "refund",
+      "money given back",
+      "You can get a full refund.",
+      "Ask for a refund at reception.",
+      "listening"
+    ],
+    [
+      "receipt",
+      "a paper proving payment",
+      "Always keep your receipt.",
+      "I lost the receipt.",
+      "listening"
+    ],
+    [
+      "brochure",
+      "a small booklet with information",
+      "I'll send you a brochure.",
+      "The brochure lists all the courses.",
+      "listening"
+    ],
+    [
+      "enquiry",
+      "a question asking for information",
+      "I'm calling with an enquiry.",
+      "Enquiries should go to reception.",
+      "listening"
+    ],
+    [
+      "membership",
+      "being a member of a group",
+      "Membership costs forty pounds a year.",
+      "Annual membership includes free parking.",
+      "listening"
+    ],
+    [
+      "fee",
+      "money paid for a service",
+      "The course fee is two hundred pounds.",
+      "There is a small booking fee.",
+      "listening"
+    ],
+    [
+      "discount",
+      "a reduction in price",
+      "Students get a ten percent discount.",
+      "There is a discount for groups.",
+      "listening"
+    ],
+    [
+      "timetable",
+      "a list of times",
+      "Check the timetable at reception.",
+      "The timetable changes every term.",
+      "listening"
+    ],
+    [
+      "appointment",
+      "an arranged meeting time",
+      "I have an appointment at ten.",
+      "Please confirm your appointment.",
+      "listening"
+    ],
+    [
+      "deadline",
+      "the last time to finish something",
+      "The deadline is next Friday.",
+      "I missed the deadline.",
+      "listening"
+    ],
+    [
+      "assignment",
+      "a task given to students",
+      "The assignment is due on Monday.",
+      "Discuss your assignment with your tutor.",
+      "listening"
+    ],
+    [
+      "tutorial",
+      "a small class with a tutor",
+      "The tutorial starts at two.",
+      "I missed the tutorial yesterday.",
+      "listening"
+    ],
+    [
+      "seminar",
+      "a class where students discuss a topic",
+      "The seminar is in room twelve.",
+      "Each student leads one seminar.",
+      "listening"
+    ],
+    [
+      "lecturer",
+      "a teacher at a university",
+      "The lecturer recommended two books.",
+      "Our lecturer speaks very clearly.",
+      "listening"
+    ],
+    [
+      "supervisor",
+      "a person who guides your research",
+      "My supervisor is very helpful.",
+      "Meet your supervisor every month.",
+      "listening"
+    ],
+    [
+      "dissertation",
+      "a long piece of writing for a degree",
+      "My dissertation is about energy.",
+      "The dissertation is due in May.",
+      "listening"
+    ],
+    [
+      "questionnaire",
+      "a list of questions for a survey",
+      "Please complete the questionnaire.",
+      "The questionnaire has ten questions.",
+      "listening"
+    ],
+    [
+      "survey",
+      "a set of questions to collect opinions",
+      "We carried out a survey.",
+      "The survey shows a clear trend.",
+      "listening"
+    ],
+    [
+      "fieldwork",
+      "research done outside the classroom",
+      "Fieldwork starts in April.",
+      "We did fieldwork in the countryside.",
+      "listening"
+    ],
+    [
+      "presentation",
+      "a talk giving information",
+      "We gave a group presentation.",
+      "Practise your presentation first.",
+      "listening"
+    ],
+    [
+      "handout",
+      "a printed sheet given in class",
+      "Take a handout from the desk.",
+      "The handout explains the method.",
+      "listening"
+    ],
+    [
+      "reference",
+      "a source you mention in your work",
+      "Include every reference at the end.",
+      "You need two references.",
+      "listening"
+    ],
+    [
+      "laboratory",
+      "a room for scientific work",
+      "The laboratory closes at six.",
+      "Wear goggles in the laboratory.",
+      "listening"
+    ],
+    [
+      "equipment",
+      "tools needed for a job",
+      "The equipment is in the cupboard.",
+      "Report any damaged equipment.",
+      "listening"
+    ],
+    [
+      "facilities",
+      "buildings and services for use",
+      "The sports facilities are excellent.",
+      "The campus has good facilities.",
+      "listening"
+    ],
+    [
+      "reception",
+      "the desk where visitors check in",
+      "Please wait at reception.",
+      "Reception opens at nine.",
+      "listening"
+    ],
+    [
+      "entrance",
+      "the way in",
+      "Meet me at the main entrance.",
+      "The entrance is on the left.",
+      "listening"
+    ],
+    [
+      "postcode",
+      "letters and numbers in an address",
+      "What is your postcode?",
+      "Please write your postcode here.",
+      "listening"
+    ],
+    [
+      "register",
+      "to put your name on an official list",
+      "You must register online.",
+      "Students register in September.",
+      "listening"
+    ],
+    [
+      "enrol",
+      "to join a course officially",
+      "I'd like to enrol on the course.",
+      "Enrol before the end of June.",
+      "listening"
+    ],
+    [
+      "cancel",
+      "to stop an arranged event",
+      "We had to cancel the trip.",
+      "You can cancel up to a week before.",
+      "listening"
+    ],
+    [
+      "confirm",
+      "to say that something is definite",
+      "Please confirm your booking.",
+      "We will confirm by email.",
+      "listening"
+    ],
+    [
+      "available",
+      "free to use or get",
+      "Rooms are available from June.",
+      "Is the book available?",
+      "listening"
+    ],
+    [
+      "include",
+      "to contain as a part",
+      "The price includes breakfast.",
+      "Does the fee include lunch?",
+      "listening"
+    ],
+    [
+      "participant",
+      "a person taking part",
+      "Each participant completed a survey.",
+      "Participants were aged eighteen to thirty.",
+      "listening"
+    ],
+    [
+      "volunteer",
+      "a person who works without pay",
+      "The museum needs more volunteers.",
+      "She volunteers at a local charity.",
+      "listening"
+    ],
+    [
+      "wednesday",
+      "the third day of the week",
+      "The class is on Wednesday.",
+      "Wednesday is my busiest day.",
+      "listening"
+    ],
+    [
+      "february",
+      "the second month of the year",
+      "The course starts in February.",
+      "February is the shortest month.",
+      "listening"
+    ],
+    [
+      "rise",
+      "to go up",
+      "Prices rise every summer.",
+      "Sales rose from ten to forty.",
+      "trends"
+    ],
+    [
+      "fall",
+      "to go down",
+      "Unemployment fell last year.",
+      "The figure fell to twenty percent.",
+      "trends"
+    ],
+    [
+      "decrease",
+      "to become smaller",
+      "Sales decreased by ten percent.",
+      "There was a slight decrease.",
+      "trends"
+    ],
+    [
+      "decline",
+      "a gradual fall",
+      "The number of readers declined.",
+      "There was a steady decline.",
+      "trends"
+    ],
+    [
+      "drop",
+      "a sudden fall",
+      "Prices dropped sharply in May.",
+      "There was a sudden drop.",
+      "trends"
+    ],
+    [
+      "grow",
+      "to become bigger",
+      "The population grew rapidly.",
+      "The economy grew by two percent.",
+      "trends"
+    ],
+    [
+      "fluctuate",
+      "to change up and down",
+      "Prices fluctuated during the year.",
+      "Visitor numbers fluctuated with the seasons.",
+      "trends"
+    ],
+    [
+      "remain",
+      "to stay the same",
+      "Prices remained stable.",
+      "The number remained unchanged.",
+      "trends"
+    ],
+    [
+      "stable",
+      "not changing much",
+      "The rate stayed stable.",
+      "Prices were relatively stable.",
+      "trends"
+    ],
+    [
+      "stabilise",
+      "to become steady",
+      "Prices began to stabilise.",
+      "The population stabilised at two million.",
+      "trends"
+    ],
+    [
+      "peak",
+      "the highest point",
+      "Sales peaked in July.",
+      "The peak was in summer.",
+      "trends"
+    ],
+    [
+      "plateau",
+      "a period of no change",
+      "Sales reached a plateau in spring.",
+      "The figure levelled off at a plateau.",
+      "trends"
+    ],
+    [
+      "double",
+      "to become twice as much",
+      "The number doubled in ten years.",
+      "Costs have doubled.",
+      "trends"
+    ],
+    [
+      "gradually",
+      "slowly over time",
+      "The number gradually increased.",
+      "Temperatures rose gradually.",
+      "trends"
+    ],
+    [
+      "steadily",
+      "at a regular pace",
+      "Prices rose steadily.",
+      "The population grew steadily.",
+      "trends"
+    ],
+    [
+      "sharply",
+      "suddenly and by a large amount",
+      "Sales fell sharply.",
+      "Prices rose sharply in June.",
+      "trends"
+    ],
+    [
+      "slightly",
+      "by a small amount",
+      "The figure rose slightly.",
+      "Sales fell slightly in May.",
+      "trends"
+    ],
+    [
+      "dramatically",
+      "in a very large way",
+      "Costs increased dramatically.",
+      "Sales fell dramatically.",
+      "trends"
+    ],
+    [
+      "approximately",
+      "about",
+      "Approximately half agreed.",
+      "The trip takes approximately an hour.",
+      "trends"
+    ],
+    [
+      "proportion",
+      "a part of a whole",
+      "A large proportion of people agreed.",
+      "The proportion of women rose.",
+      "trends"
+    ],
+    [
+      "percentage",
+      "a part out of one hundred",
+      "The percentage of users rose.",
+      "What percentage of students passed?",
+      "trends"
+    ],
+    [
+      "majority",
+      "more than half",
+      "The majority of people voted yes.",
+      "A large majority agreed.",
+      "trends"
+    ],
+    [
+      "minority",
+      "less than half",
+      "A small minority disagreed.",
+      "Only a minority of students agreed.",
+      "trends"
+    ],
+    [
+      "figure",
+      "a number",
+      "The figure rose to fifty.",
+      "The lowest figure was in March.",
+      "trends"
+    ],
+    [
+      "period",
+      "a length of time",
+      "Prices fell over the period.",
+      "During this period, sales rose.",
+      "trends"
+    ],
+    [
+      "category",
+      "a group of similar things",
+      "Each category has a different colour.",
+      "The largest category is food.",
+      "trends"
+    ],
+    [
+      "average",
+      "the usual amount",
+      "The average age is thirty.",
+      "Average prices rose slightly.",
+      "trends"
+    ],
+    [
+      "compare",
+      "to look at differences",
+      "The chart compares two countries.",
+      "Compare the results carefully.",
+      "trends"
+    ],
+    [
+      "total",
+      "the whole amount",
+      "The total reached ten thousand.",
+      "Total sales fell.",
+      "trends"
+    ],
+    [
+      "exceed",
+      "to be more than",
+      "Sales exceeded expectations.",
+      "Costs exceeded the budget.",
+      "trends"
+    ],
+    [
+      "construct",
+      "to build",
+      "A new road was constructed.",
+      "The bridge was constructed in 2010.",
+      "trends"
+    ],
+    [
+      "demolish",
+      "to knock down",
+      "The old school was demolished.",
+      "They demolished the old market.",
+      "trends"
+    ],
+    [
+      "convert",
+      "to change into something else",
+      "The old factory was converted into flats.",
+      "Heat converts water into steam.",
+      "trends"
+    ],
+    [
+      "expand",
+      "to become bigger",
+      "The village expanded rapidly.",
+      "The airport will expand next year.",
+      "trends"
+    ],
+    [
+      "replace",
+      "to put something new in place",
+      "The old library was replaced.",
+      "Solar panels replaced the old system.",
+      "trends"
+    ],
+    [
+      "environment",
+      "the natural world",
+      "We must protect the environment.",
+      "Plastic harms the environment.",
+      "topics"
+    ],
+    [
+      "pollution",
+      "harmful substances in air or water",
+      "Air pollution is increasing.",
+      "Pollution affects our health.",
+      "topics"
+    ],
+    [
+      "emissions",
+      "gases released into the air",
+      "Cars produce harmful emissions.",
+      "We must cut carbon emissions.",
+      "topics"
+    ],
+    [
+      "renewable",
+      "can be used again and again",
+      "Renewable energy is growing fast.",
+      "Solar power is renewable.",
+      "topics"
+    ],
+    [
+      "sustainable",
+      "able to continue without harm",
+      "We need sustainable transport.",
+      "Sustainable farming protects the soil.",
+      "topics"
+    ],
+    [
+      "climate",
+      "the usual weather in a place",
+      "Climate change affects every country.",
+      "The climate is hot and dry.",
+      "topics"
+    ],
+    [
+      "recycle",
+      "to process waste for reuse",
+      "We should recycle more plastic.",
+      "Many people recycle paper.",
+      "topics"
+    ],
+    [
+      "waste",
+      "unwanted material",
+      "Food waste is a serious problem.",
+      "We must reduce waste.",
+      "topics"
+    ],
+    [
+      "species",
+      "a type of animal or plant",
+      "Many species are in danger.",
+      "Pollution threatens marine species.",
+      "topics"
+    ],
+    [
+      "conservation",
+      "protection of nature",
+      "Conservation projects protect wildlife.",
+      "Water conservation is vital.",
+      "topics"
+    ],
+    [
+      "education",
+      "learning in school or university",
+      "Education gives people opportunities.",
+      "Free education benefits society.",
+      "topics"
+    ],
+    [
+      "curriculum",
+      "the subjects taught in a school",
+      "The curriculum includes science and art.",
+      "Schools should update the curriculum.",
+      "topics"
+    ],
+    [
+      "scholarship",
+      "money to support a student",
+      "I applied for a scholarship.",
+      "She won a scholarship to Oxford.",
+      "topics"
+    ],
+    [
+      "graduate",
+      "a person with a degree",
+      "Graduates often find good jobs.",
+      "She graduated in 2020.",
+      "topics"
+    ],
+    [
+      "qualification",
+      "an exam or course you pass",
+      "A qualification helps you get a job.",
+      "She has a nursing qualification.",
+      "topics"
+    ],
+    [
+      "tuition",
+      "the cost of teaching",
+      "Tuition fees are rising.",
+      "Tuition is free in some countries.",
+      "topics"
+    ],
+    [
+      "technology",
+      "machines and methods from science",
+      "Technology has changed our lives.",
+      "New technology saves time.",
+      "topics"
+    ],
+    [
+      "device",
+      "a machine or tool",
+      "Most students own a device.",
+      "This device records sound.",
+      "topics"
+    ],
+    [
+      "automation",
+      "machines doing human work",
+      "Automation reduces costs.",
+      "Automation removes some jobs.",
+      "topics"
+    ],
+    [
+      "artificial",
+      "made by people, not natural",
+      "Artificial intelligence is growing fast.",
+      "Artificial sweeteners are common.",
+      "topics"
+    ],
+    [
+      "innovation",
+      "a new idea or method",
+      "Innovation drives growth.",
+      "Universities encourage innovation.",
+      "topics"
+    ],
+    [
+      "society",
+      "people living together",
+      "Education benefits society.",
+      "Society is changing rapidly.",
+      "topics"
+    ],
+    [
+      "community",
+      "people living in the same area",
+      "The community needs better facilities.",
+      "Volunteers help the local community.",
+      "topics"
+    ],
+    [
+      "government",
+      "the group that runs a country",
+      "The government should invest more.",
+      "The government introduced a new law.",
+      "topics"
+    ],
+    [
+      "authority",
+      "an official body with power",
+      "Local authorities manage waste.",
+      "The authority introduced new rules.",
+      "topics"
+    ],
+    [
+      "population",
+      "the number of people in a place",
+      "The population is ageing.",
+      "Population growth causes congestion.",
+      "topics"
+    ],
+    [
+      "urban",
+      "related to towns and cities",
+      "Urban areas are often crowded.",
+      "Urban life is fast and busy.",
+      "topics"
+    ],
+    [
+      "rural",
+      "related to the countryside",
+      "Rural areas lack good services.",
+      "Many rural families move to cities.",
+      "topics"
+    ],
+    [
+      "congestion",
+      "too much traffic",
+      "Traffic congestion wastes time.",
+      "Public transport reduces congestion.",
+      "topics"
+    ],
+    [
+      "infrastructure",
+      "roads, power and basic services",
+      "Good infrastructure attracts investment.",
+      "Poor infrastructure slows growth.",
+      "topics"
+    ],
+    [
+      "economy",
+      "a country's money system",
+      "The economy is growing slowly.",
+      "Tourism boosts the local economy.",
+      "topics"
+    ],
+    [
+      "income",
+      "money earned",
+      "Average income has risen.",
+      "Low income families need support.",
+      "topics"
+    ],
+    [
+      "employment",
+      "having a paid job",
+      "Employment is rising.",
+      "Education improves employment chances.",
+      "topics"
+    ],
+    [
+      "workforce",
+      "all the people who work",
+      "The workforce is ageing.",
+      "A skilled workforce attracts investment.",
+      "topics"
+    ],
+    [
+      "salary",
+      "regular pay for a job",
+      "The salary is very good.",
+      "A higher salary attracts talent.",
+      "topics"
+    ],
+    [
+      "unemployment",
+      "not having a job",
+      "Unemployment is a serious problem.",
+      "High unemployment harms communities.",
+      "topics"
+    ],
+    [
+      "productivity",
+      "how much work is done",
+      "Flexible hours improve productivity.",
+      "Productivity rose by five percent.",
+      "topics"
+    ],
+    [
+      "health",
+      "the condition of the body",
+      "Exercise improves your health.",
+      "Public health is a priority.",
+      "topics"
+    ],
+    [
+      "obesity",
+      "being very overweight",
+      "Obesity is rising in many countries.",
+      "Fast food contributes to obesity.",
+      "topics"
+    ],
+    [
+      "lifestyle",
+      "the way a person lives",
+      "A healthy lifestyle reduces risk.",
+      "Modern lifestyles are very busy.",
+      "topics"
+    ],
+    [
+      "sedentary",
+      "involving little physical activity",
+      "Sedentary jobs can harm health.",
+      "A sedentary lifestyle is common.",
+      "topics"
+    ],
+    [
+      "mental",
+      "related to the mind",
+      "Exercise improves mental health.",
+      "Mental stress is increasing.",
+      "topics"
+    ],
+    [
+      "stress",
+      "worry and pressure",
+      "Stress affects your sleep.",
+      "Exams cause stress.",
+      "topics"
+    ],
+    [
+      "habit",
+      "something you do regularly",
+      "Reading is a good habit.",
+      "Good habits develop through practice.",
+      "topics"
+    ],
+    [
+      "tradition",
+      "a custom passed down",
+      "Festivals keep tradition alive.",
+      "Many traditions are disappearing.",
+      "topics"
+    ],
+    [
+      "culture",
+      "the customs of a group",
+      "Travel teaches you about culture.",
+      "Every culture has its own food.",
+      "topics"
+    ],
+    [
+      "tourism",
+      "travel for pleasure",
+      "Tourism creates jobs.",
+      "Tourism can harm the environment.",
+      "topics"
+    ],
+    [
+      "crime",
+      "illegal activity",
+      "Crime has fallen in cities.",
+      "Poverty can lead to crime.",
+      "topics"
+    ],
+    [
+      "hometown",
+      "the town where you grew up",
+      "My hometown is small and quiet.",
+      "I visit my hometown every year.",
+      "topics"
+    ],
+    [
+      "hobby",
+      "an activity you enjoy",
+      "My hobby is photography.",
+      "Reading is my favourite hobby.",
+      "topics"
+    ],
+    [
+      "routine",
+      "your usual daily activities",
+      "My routine is very simple.",
+      "I follow a strict study routine.",
+      "topics"
+    ],
+    [
+      "crowded",
+      "full of people",
+      "The market is very crowded.",
+      "Buses are crowded in the morning.",
+      "topics"
+    ],
+    [
+      "convenient",
+      "easy and useful",
+      "Online shopping is convenient.",
+      "The shop is convenient for students.",
+      "topics"
+    ],
+    [
+      "relaxing",
+      "making you feel calm",
+      "Walking is very relaxing.",
+      "I find music relaxing.",
+      "topics"
+    ],
+    [
+      "memorable",
+      "worth remembering",
+      "It was a memorable trip.",
+      "The ceremony was memorable.",
+      "topics"
+    ]
+  ],
+  "tenses": [
+    [
+      "Present simple · routines",
+      "I practise listening every day.",
+      "Subject + base verb; add s for he/she/it. A routine or a fact."
+    ],
+    [
+      "Present continuous · happening now",
+      "I am practising listening now.",
+      "Subject + am/is/are + verb-ing. An action in progress."
+    ],
+    [
+      "Present perfect · past connected to now",
+      "I have studied English for two years.",
+      "Subject + have/has + past participle. Past action or time connected to now."
+    ],
+    [
+      "Present perfect continuous · duration to now",
+      "I have been preparing for IELTS since March.",
+      "Subject + have/has been + verb-ing. Duration continuing to now."
+    ],
+    [
+      "Past simple · finished past",
+      "I took the test last month.",
+      "Subject + past verb. A finished past time."
+    ],
+    [
+      "Past continuous · past action in progress",
+      "I was writing when the time ended.",
+      "Subject + was/were + verb-ing. An action interrupted in the past."
+    ],
+    [
+      "Past perfect · earlier past",
+      "I had finished the essay before the time ended.",
+      "Subject + had + past participle. One action before another past action."
+    ],
+    [
+      "Future with will · decision or prediction",
+      "I will take the test next month.",
+      "Subject + will + base verb. A future decision or prediction."
+    ],
+    [
+      "Future with going to · plan",
+      "I am going to study abroad next year.",
+      "Subject + am/is/are going to + base verb. A plan or intention."
+    ],
+    [
+      "First conditional · real possibility",
+      "If I practise daily, I will improve.",
+      "If + present simple, will + base verb. A real future possibility."
+    ],
+    [
+      "Second conditional · imaginary situation",
+      "If I had more time, I would learn another language.",
+      "If + past simple, would + base verb. An unreal or unlikely situation."
+    ],
+    [
+      "Passive voice · describing a process",
+      "First, the water is filtered and stored.",
+      "Subject + am/is/are + past participle. Focus on the action, not who does it."
+    ]
+  ],
+  "reported": [
+    [
+      "Statement",
+      "Mina said, \"I am testing the code.\"",
+      "Mina said that she was testing the code.",
+      "am → was; I → she when reporting Mina later."
+    ],
+    [
+      "Completed action",
+      "Mina said, \"I fixed the bug.\"",
+      "Mina said that she had fixed the bug.",
+      "Past simple often shifts to past perfect when reporting later."
+    ],
+    [
+      "Future plan",
+      "Mina said, \"I will deploy tomorrow.\"",
+      "Mina said that she would deploy the next day.",
+      "will → would; tomorrow → the next day when the time reference changes."
+    ],
+    [
+      "Yes or no question",
+      "Mina asked, \"Does the server work?\"",
+      "Mina asked whether the server worked.",
+      "Use if/whether and statement word order; remove does."
+    ],
+    [
+      "Question with why",
+      "Mina asked, \"Why is the test failing?\"",
+      "Mina asked why the test was failing.",
+      "Keep why; use statement order, not question order."
+    ],
+    [
+      "Request",
+      "Mina said, \"Please check the output.\"",
+      "Mina asked me to check the output.",
+      "asked + person + to + base verb."
+    ],
+    [
+      "Negative instruction",
+      "Mina said, \"Do not delete the backup.\"",
+      "Mina told me not to delete the backup.",
+      "told + person + not to + base verb."
+    ]
+  ],
+  "study": [
+    {
+      "title": "Emphasising your goal",
+      "word": "really",
+      "meaning": "An adverb meaning truly or very much.",
+      "example": "I really want to improve my writing.",
+      "pattern": "I really want to ___ because ___.",
+      "prompt": "Explain something you want to learn and why."
+    },
+    {
+      "title": "Keeping words in mind",
+      "word": "remember",
+      "meaning": "A verb meaning to keep something in your mind or bring it back to mind.",
+      "example": "I remember words better when I use them.",
+      "pattern": "I remember ___ when ___.",
+      "prompt": "Describe a useful way to remember new words."
+    },
+    {
+      "title": "Making progress",
+      "word": "improve",
+      "meaning": "A verb meaning to become better or make something better.",
+      "example": "Regular practice can improve my spelling.",
+      "pattern": "___ can improve ___ by ___.",
+      "prompt": "Explain one habit that could improve your writing."
+    },
+    {
+      "title": "Getting feedback",
+      "word": "receive",
+      "meaning": "A verb meaning to get something that is sent or given to you.",
+      "example": "I received useful feedback on my essay.",
+      "pattern": "I received ___ from ___.",
+      "prompt": "Describe something you received recently. Use the past form if needed."
+    },
+    {
+      "title": "Something you need",
+      "word": "necessary",
+      "meaning": "An adjective meaning needed for a purpose.",
+      "example": "A clear explanation is necessary.",
+      "pattern": "___ is necessary because ___.",
+      "prompt": "Explain something that is necessary for effective study."
+    },
+    {
+      "title": "Keeping things apart",
+      "word": "separate",
+      "meaning": "An adjective meaning not joined together or not shared.",
+      "example": "Please keep the two documents in separate folders.",
+      "pattern": "We keep ___ in separate ___.",
+      "prompt": "Describe two things you keep apart and why."
+    },
+    {
+      "title": "Public decisions",
+      "word": "government",
+      "meaning": "A noun for the group of people that controls and manages a country.",
+      "example": "The government should improve public transport.",
+      "pattern": "The government should ___ because ___.",
+      "prompt": "Suggest one improvement to a public service and explain its benefit."
+    },
+    {
+      "title": "The natural world",
+      "word": "environment",
+      "meaning": "A noun for the natural world, including land, air, water, plants and animals.",
+      "example": "Air pollution can damage the environment.",
+      "pattern": "___ can protect the environment by ___.",
+      "prompt": "Explain one action that could protect the natural world."
+    },
+    {
+      "title": "A place to stay",
+      "word": "accommodation",
+      "meaning": "An uncountable noun meaning a place to live or stay.",
+      "example": "Students need affordable accommodation.",
+      "pattern": "___ need accommodation near ___.",
+      "prompt": "Describe what would make student accommodation suitable."
+    },
+    {
+      "title": "Choosing what to do",
+      "word": "decision",
+      "meaning": "A noun meaning a choice made after considering something.",
+      "example": "I made a decision about my course.",
+      "pattern": "I made a decision to ___ because ___.",
+      "prompt": "Describe a decision about your studies or daily life."
+    },
+    {
+      "title": "A chance to do something",
+      "word": "opportunity",
+      "meaning": "A noun meaning a chance to do something you want or need to do.",
+      "example": "Education gives people an opportunity to develop new skills.",
+      "pattern": "___ gives people an opportunity to ___.",
+      "prompt": "Explain an opportunity that education can provide."
+    },
+    {
+      "title": "Organising your writing",
+      "word": "paragraph",
+      "meaning": "A noun for a section of writing containing related sentences about an idea.",
+      "example": "Each paragraph should develop one main idea.",
+      "pattern": "This paragraph explains ___ and gives an example of ___.",
+      "prompt": "Write two or three connected sentences about one study habit."
+    },
+    {
+      "word": "distracting",
+      "meaning": "An adjective meaning making it difficult to concentrate.",
+      "example": "Although technology is useful, it can be distracting.",
+      "prompt": "Explain what distracts you while studying.",
+      "parts": "dis + tract + ing",
+      "title": "Everyday polish · distracting",
+      "pattern": "Although technology is useful, it can be distracting."
+    },
+    {
+      "word": "similar",
+      "meaning": "An adjective meaning almost the same, but not exactly the same.",
+      "example": "The two categories followed a similar pattern.",
+      "prompt": "Compare two ways of studying.",
+      "parts": "simi + lar",
+      "title": "Everyday polish · similar",
+      "pattern": "The two categories followed a similar pattern."
+    },
+    {
+      "word": "countries",
+      "meaning": "The plural of country: nations with their own governments.",
+      "example": "This is a common problem in many countries.",
+      "prompt": "Describe an issue that affects several countries.",
+      "parts": "coun + tries",
+      "title": "Everyday polish · countries",
+      "pattern": "This is a common problem in many countries."
+    },
+    {
+      "word": "important",
+      "meaning": "An adjective meaning having great value or significance.",
+      "example": "Regular practice is important for my writing.",
+      "prompt": "Explain why a study habit matters.",
+      "parts": "im + port + ant",
+      "title": "Everyday polish · important",
+      "pattern": "Regular practice is important for my writing."
+    },
+    {
+      "word": "scholarship",
+      "meaning": "Money given to support a student’s education.",
+      "example": "I would like to apply for a scholarship.",
+      "prompt": "Explain why a student might apply for financial support.",
+      "parts": "scholar + ship",
+      "title": "Everyday polish · scholarship",
+      "pattern": "I would like to apply for a scholarship."
+    },
+    {
+      "word": "habits",
+      "meaning": "Things you do regularly, often without thinking.",
+      "example": "Good habits develop through regular practice.",
+      "prompt": "Describe two useful habits for studying.",
+      "parts": "habit + s",
+      "title": "Everyday polish · habits",
+      "pattern": "Good habits develop through regular practice."
+    },
+    {
+      "word": "pattern",
+      "meaning": "A repeated or regular way in which something happens.",
+      "example": "A similar pattern can be seen in both countries.",
+      "prompt": "Describe a pattern in a chart or in your routine.",
+      "parts": "pat + tern",
+      "title": "Everyday polish · pattern",
+      "pattern": "A similar pattern can be seen in both countries."
+    },
+    {
+      "word": "responsible",
+      "meaning": "An adjective meaning having a duty to deal with something.",
+      "example": "I am responsible for my own decisions.",
+      "prompt": "Describe something you are responsible for.",
+      "parts": "re + spons + ible",
+      "title": "Everyday polish · responsible",
+      "pattern": "I am responsible for my own decisions."
+    },
+    {
+      "word": "difficult",
+      "meaning": "An adjective meaning not easy to do or understand.",
+      "example": "It is difficult to find a good job these days.",
+      "prompt": "Explain a difficult task and how to make it easier.",
+      "parts": "diff + i + cult",
+      "title": "Everyday polish · difficult",
+      "pattern": "It is difficult to find a good job these days."
+    },
+    {
+      "word": "decisions",
+      "meaning": "Choices made after considering something.",
+      "example": "We are responsible for our own decisions.",
+      "prompt": "Explain how you make decisions about your studies.",
+      "parts": "decision + s",
+      "title": "Everyday polish · decisions",
+      "pattern": "We are responsible for our own decisions."
+    },
+    {
+      "word": "teacher's",
+      "meaning": "The possessive form for something belonging or related to one teacher.",
+      "example": "My teacher's name is Mr. Rahman.",
+      "prompt": "Write about your teacher’s advice or a teacher’s lesson.",
+      "parts": "teacher + 's",
+      "title": "Everyday polish · teacher's",
+      "pattern": "My teacher's name is Mr. Rahman."
+    },
+    {
+      "word": "achieve",
+      "title": "Spelling trap · ie / ei",
+      "meaning": "To succeed in reaching a goal.",
+      "example": "I want to achieve band seven.",
+      "pattern": "I want to achieve ___ by ___.",
+      "prompt": "Describe one goal you want to achieve this year.",
+      "parts": "a + chieve"
+    },
+    {
+      "word": "definitely",
+      "title": "Spelling trap · finite",
+      "meaning": "Without any doubt.",
+      "example": "I will definitely take the test.",
+      "pattern": "I will definitely ___ because ___.",
+      "prompt": "Say something you will definitely do next month.",
+      "parts": "de + fin + ite + ly"
+    },
+    {
+      "word": "restaurant",
+      "title": "Spelling trap · silent u",
+      "meaning": "A place where meals are served.",
+      "example": "The restaurant opens at six.",
+      "pattern": "The restaurant is ___ and serves ___.",
+      "prompt": "Describe a restaurant near your home.",
+      "parts": "res + tau + rant"
+    },
+    {
+      "word": "wednesday",
+      "title": "Spelling trap · silent d",
+      "meaning": "The third day of the week.",
+      "example": "The class is on Wednesday.",
+      "pattern": "My ___ is on Wednesday.",
+      "prompt": "Say what you do on Wednesday.",
+      "parts": "Wed + nes + day"
+    },
+    {
+      "word": "february",
+      "title": "Spelling trap · silent r",
+      "meaning": "The second month of the year.",
+      "example": "The course starts in February.",
+      "pattern": "The ___ starts in February.",
+      "prompt": "Say what happens in February.",
+      "parts": "Feb + ru + ary"
+    },
+    {
+      "word": "library",
+      "title": "Spelling trap · two r's",
+      "meaning": "A place with books to read or borrow.",
+      "example": "The library closes at eight.",
+      "pattern": "I go to the library to ___.",
+      "prompt": "Describe how you use a library.",
+      "parts": "li + brar + y"
+    },
+    {
+      "word": "advertisement",
+      "title": "Spelling trap · ise / ment",
+      "meaning": "A notice that promotes a product or job.",
+      "example": "I saw the advertisement in the newspaper.",
+      "pattern": "I saw an advertisement for ___.",
+      "prompt": "Describe an advertisement you remember.",
+      "parts": "ad + ver + tise + ment"
+    },
+    {
+      "word": "temperature",
+      "title": "Spelling trap · tem-per-a-ture",
+      "meaning": "How hot or cold something is.",
+      "example": "The temperature rose sharply.",
+      "pattern": "The temperature ___ in ___.",
+      "prompt": "Describe the temperature in your city.",
+      "parts": "tem + per + a + ture"
+    },
+    {
+      "word": "equipment",
+      "title": "Spelling trap · no plural s",
+      "meaning": "Tools needed for a job or activity.",
+      "example": "Please report any damaged equipment.",
+      "pattern": "The equipment includes ___.",
+      "prompt": "Name the equipment you need for study.",
+      "parts": "equip + ment"
+    },
+    {
+      "word": "independent",
+      "title": "Spelling trap · ent ending",
+      "meaning": "Not controlled by others.",
+      "example": "Children need to become independent.",
+      "pattern": "Being independent means ___.",
+      "prompt": "Explain why independence matters.",
+      "parts": "in + de + pend + ent"
+    },
+    {
+      "word": "knowledge",
+      "title": "Spelling trap · silent k",
+      "meaning": "What you know from learning.",
+      "example": "Knowledge is gained through reading.",
+      "pattern": "I gained knowledge about ___.",
+      "prompt": "Describe something you know a lot about.",
+      "parts": "k + now + ledge"
+    },
+    {
+      "word": "immediately",
+      "title": "Spelling trap · double m",
+      "meaning": "Straight away.",
+      "example": "Please reply immediately.",
+      "pattern": "I will ___ immediately.",
+      "prompt": "Say what you do immediately after waking.",
+      "parts": "im + me + di + ate + ly"
+    },
+    {
+      "word": "experience",
+      "title": "Spelling trap · ex-peri-ence",
+      "meaning": "Knowledge gained from doing something.",
+      "example": "Work experience builds confidence.",
+      "pattern": "My experience of ___ was ___.",
+      "prompt": "Describe a useful experience.",
+      "parts": "ex + per + i + ence"
+    },
+    {
+      "word": "quarter",
+      "title": "Spelling trap · qu + ar",
+      "meaning": "One of four equal parts.",
+      "example": "The lecture starts at quarter past nine.",
+      "pattern": "It starts at quarter ___.",
+      "prompt": "Say your usual start time using quarter.",
+      "parts": "quar + ter"
+    }
+  ],
+  "context": {
+    "text": "A university library extended its evening opening hours after students requested more study time. It now closes at ten instead of eight on weekdays. The change is especially useful for students who work during the day. However, the library has not increased the number of staff, so borrowing services still stop at eight. Students may continue reading or using computers after that time, but they must borrow books earlier. The university will review the arrangement after three months. It will compare visitor numbers and running costs before deciding whether to keep the longer hours.",
+    "ideas": [
+      "Students requested more study time.",
+      "The weekday closing time changed from eight to ten.",
+      "Students who work during the day particularly benefit.",
+      "Borrowing still stops at eight because staffing has not increased.",
+      "Reading and computer use continue; books must be borrowed earlier.",
+      "After three months, the university will compare visitor numbers and running costs."
+    ]
+  },
+  "clusters": {
+    "ielts_core_verbs": [
+      "affect",
+      "achieve",
+      "benefit",
+      "cause",
+      "conclude",
+      "consider",
+      "contribute",
+      "demonstrate",
+      "depend",
+      "develop",
+      "encourage",
+      "ensure",
+      "estimate",
+      "identify",
+      "improve",
+      "increase",
+      "indicate",
+      "involve",
+      "maintain",
+      "obtain",
+      "occur",
+      "participate",
+      "promote",
+      "provide",
+      "reduce",
+      "rely",
+      "require",
+      "respond",
+      "suggest",
+      "tackle",
+      "tend"
+    ],
+    "ielts_linkers": [
+      "however",
+      "therefore",
+      "moreover",
+      "furthermore",
+      "nevertheless",
+      "consequently",
+      "whereas",
+      "although",
+      "despite",
+      "overall",
+      "similarly"
+    ],
+    "ielts_academic_qualifiers": [
+      "essential",
+      "effective",
+      "various",
+      "major",
+      "widespread",
+      "relevant",
+      "flexible",
+      "affordable",
+      "harmful",
+      "beneficial",
+      "crucial",
+      "sufficient",
+      "severe",
+      "rapid",
+      "specific",
+      "current",
+      "significant",
+      "potential"
+    ],
+    "ielts_research_reading": [
+      "research",
+      "evidence",
+      "claim",
+      "estimate",
+      "method",
+      "factor",
+      "aspect",
+      "concern",
+      "consequence",
+      "process",
+      "source",
+      "trend",
+      "indicate",
+      "suggest",
+      "demonstrate"
+    ],
+    "ielts_listening_booking": [
+      "accommodation",
+      "reservation",
+      "deposit",
+      "refund",
+      "receipt",
+      "brochure",
+      "enquiry",
+      "membership",
+      "fee",
+      "discount",
+      "appointment",
+      "cancel",
+      "confirm",
+      "available",
+      "include",
+      "postcode",
+      "wednesday",
+      "february"
+    ],
+    "ielts_listening_campus": [
+      "timetable",
+      "deadline",
+      "assignment",
+      "tutorial",
+      "seminar",
+      "lecturer",
+      "supervisor",
+      "dissertation",
+      "questionnaire",
+      "survey",
+      "fieldwork",
+      "presentation",
+      "handout",
+      "reference",
+      "laboratory",
+      "equipment",
+      "facilities",
+      "reception",
+      "entrance",
+      "register",
+      "enrol",
+      "participant",
+      "volunteer"
+    ],
+    "ielts_task1_trends": [
+      "rise",
+      "fall",
+      "decrease",
+      "decline",
+      "drop",
+      "grow",
+      "fluctuate",
+      "remain",
+      "stable",
+      "stabilise",
+      "peak",
+      "plateau",
+      "double",
+      "gradually",
+      "steadily",
+      "sharply",
+      "slightly",
+      "dramatically"
+    ],
+    "ielts_task1_data_and_maps": [
+      "approximately",
+      "proportion",
+      "percentage",
+      "majority",
+      "minority",
+      "figure",
+      "period",
+      "category",
+      "average",
+      "compare",
+      "total",
+      "exceed",
+      "construct",
+      "demolish",
+      "convert",
+      "expand",
+      "replace"
+    ],
+    "ielts_environment": [
+      "environment",
+      "pollution",
+      "emissions",
+      "renewable",
+      "sustainable",
+      "climate",
+      "recycle",
+      "waste",
+      "species",
+      "conservation"
+    ],
+    "ielts_education": [
+      "education",
+      "curriculum",
+      "scholarship",
+      "graduate",
+      "qualification",
+      "tuition",
+      "assignment",
+      "deadline"
+    ],
+    "ielts_technology": [
+      "technology",
+      "device",
+      "automation",
+      "artificial",
+      "innovation"
+    ],
+    "ielts_society_urban": [
+      "society",
+      "community",
+      "government",
+      "authority",
+      "population",
+      "urban",
+      "rural",
+      "congestion",
+      "infrastructure",
+      "crime",
+      "tourism",
+      "culture",
+      "tradition"
+    ],
+    "ielts_economy_work": [
+      "economy",
+      "income",
+      "employment",
+      "workforce",
+      "salary",
+      "unemployment",
+      "productivity"
+    ],
+    "ielts_health_lifestyle": [
+      "health",
+      "obesity",
+      "lifestyle",
+      "sedentary",
+      "mental",
+      "stress",
+      "habit"
+    ],
+    "ielts_speaking_topics": [
+      "hometown",
+      "hobby",
+      "routine",
+      "crowded",
+      "convenient",
+      "relaxing",
+      "memorable",
+      "tradition",
+      "culture"
+    ]
+  },
+  "vocab": [
+    "marital",
+    "applicant",
+    "referee",
+    "guardian",
+    "relative",
+    "mobile",
+    "apartment",
+    "detached",
+    "semi-detached",
+    "terraced",
+    "rent",
+    "furnished",
+    "studio",
+    "basement",
+    "balcony",
+    "attic",
+    "garage",
+    "ceiling",
+    "lodgings",
+    "suburb",
+    "wardrobe",
+    "drawer",
+    "mattress",
+    "cushion",
+    "curtain",
+    "carpet",
+    "radiator",
+    "heater",
+    "refrigerator",
+    "freezer",
+    "dishwasher",
+    "kettle",
+    "toaster",
+    "vacuum",
+    "appliance",
+    "ventilation",
+    "laundry",
+    "detergent",
+    "saucepan",
+    "instalment",
+    "cheque",
+    "currency",
+    "account",
+    "concession",
+    "admission",
+    "voucher",
+    "expense",
+    "allowance",
+    "invoice",
+    "overdraft",
+    "electrician",
+    "plumber",
+    "librarian",
+    "technician",
+    "pharmacist",
+    "surgeon",
+    "veterinarian",
+    "journalist",
+    "photographer",
+    "chef",
+    "cleaner",
+    "consultant",
+    "lifeguard",
+    "weekday",
+    "annually",
+    "quarterly",
+    "fourteen",
+    "ninth",
+    "twelfth",
+    "twentieth",
+    "baggage",
+    "suitcase",
+    "terminal",
+    "coach",
+    "cruise",
+    "voyage",
+    "sightseeing",
+    "customs",
+    "fare",
+    "petrol",
+    "helicopter",
+    "injury",
+    "asthma",
+    "diabetes",
+    "migraine",
+    "fever",
+    "cough",
+    "stomachache",
+    "headache",
+    "dentist",
+    "surgery",
+    "physiotherapy",
+    "vaccination",
+    "infection",
+    "diagnosis",
+    "medicine",
+    "calcium",
+    "cholesterol",
+    "emergency",
+    "ambulance",
+    "volleyball",
+    "cricket",
+    "athletics",
+    "gymnastics",
+    "aerobics",
+    "sailing",
+    "rowing",
+    "riding",
+    "hiking",
+    "skiing",
+    "squash",
+    "painting",
+    "buffet",
+    "menu",
+    "cuisine",
+    "vegetable",
+    "dessert",
+    "biscuit",
+    "cereal",
+    "salmon",
+    "sausage",
+    "broccoli",
+    "cucumber",
+    "lettuce",
+    "spinach",
+    "mushroom",
+    "pineapple",
+    "almond",
+    "beverage",
+    "refreshments",
+    "jacket",
+    "sweater",
+    "trousers",
+    "scarf",
+    "gloves",
+    "sandals",
+    "wallet",
+    "handbag",
+    "spectacles",
+    "jewellery",
+    "necklace",
+    "bracelet",
+    "cotton",
+    "woollen",
+    "aluminium",
+    "circular",
+    "purple",
+    "yellow",
+    "beige",
+    "stainless",
+    "gymnasium",
+    "cathedral",
+    "mosque",
+    "monument",
+    "headquarters",
+    "warehouse",
+    "foyer",
+    "fountain",
+    "bakery",
+    "crossroads",
+    "pavement",
+    "exit",
+    "lift",
+    "escalator",
+    "beside",
+    "beyond",
+    "clockwise",
+    "diagonally",
+    "northern",
+    "southern",
+    "eastern",
+    "western",
+    "perimeter",
+    "donation",
+    "fundraising",
+    "performance",
+    "tournament",
+    "organiser",
+    "sponsor",
+    "parade",
+    "fireworks",
+    "anniversary",
+    "voluntary",
+    "activities",
+    "stall",
+    "humidity",
+    "forecast",
+    "thunderstorm",
+    "blizzard",
+    "mountain",
+    "waterfall",
+    "coastline",
+    "meadow",
+    "wetland",
+    "woodland",
+    "reservoir",
+    "dolphin",
+    "elephant",
+    "penguin",
+    "squirrel",
+    "butterfly",
+    "tortoise",
+    "faculty",
+    "syllabus",
+    "undergraduate",
+    "postgraduate",
+    "vocational",
+    "optional",
+    "orientation",
+    "prospectus",
+    "mentor",
+    "induction",
+    "coursework",
+    "thesis",
+    "abstract",
+    "introduction",
+    "appendix",
+    "footnote",
+    "quotation",
+    "extension",
+    "examination",
+    "grade",
+    "revision",
+    "evaluation",
+    "pilot",
+    "respondent",
+    "accuracy",
+    "reliability",
+    "bias",
+    "limitation",
+    "organism",
+    "mammal",
+    "insect",
+    "predator",
+    "prey",
+    "migration",
+    "hibernation",
+    "pollination",
+    "photosynthesis",
+    "molecule",
+    "sediment",
+    "mineral",
+    "fertiliser",
+    "pesticide",
+    "irrigation",
+    "medieval",
+    "archaeology",
+    "excavation",
+    "artefact",
+    "civilisation",
+    "settlement",
+    "dynasty",
+    "empire",
+    "manuscript",
+    "inscription",
+    "invention",
+    "telescope",
+    "navigation",
+    "merchant",
+    "pyramid",
+    "pillar",
+    "foundation",
+    "restoration",
+    "pivotal",
+    "enormous",
+    "vast",
+    "immense",
+    "colossal",
+    "massive",
+    "tiny",
+    "minor",
+    "negligible",
+    "compact",
+    "numerous",
+    "abundant",
+    "plentiful",
+    "countless",
+    "multiple",
+    "scarcity",
+    "shortage",
+    "deficiency",
+    "sparse",
+    "trigger",
+    "generate",
+    "induce",
+    "provoke",
+    "outcome",
+    "consequence",
+    "repercussion",
+    "by-product",
+    "motive",
+    "rationale",
+    "incentive",
+    "grounds",
+    "justification",
+    "stem",
+    "arise",
+    "originate",
+    "derive",
+    "influence",
+    "shape",
+    "determine",
+    "obstacle",
+    "hindrance",
+    "dilemma",
+    "setback",
+    "arduous",
+    "tough",
+    "strenuous",
+    "formidable",
+    "solve",
+    "resolve",
+    "overcome",
+    "cure",
+    "measure",
+    "initiative",
+    "effortless",
+    "straightforward",
+    "manageable",
+    "alter",
+    "modify",
+    "adapt",
+    "adjust",
+    "vary",
+    "enhance",
+    "boost",
+    "upgrade",
+    "refine",
+    "worsen",
+    "deteriorate",
+    "degrade",
+    "aggravate",
+    "exacerbate",
+    "evolve",
+    "advance",
+    "flourish",
+    "revolutionise",
+    "innovate",
+    "reform",
+    "overhaul",
+    "transition",
+    "impair",
+    "undermine",
+    "devastate",
+    "destroy",
+    "eradicate",
+    "eliminate",
+    "ruin",
+    "wipe out",
+    "conserve",
+    "preserve",
+    "shield",
+    "inhibit",
+    "obstruct",
+    "impede",
+    "lessen",
+    "diminish",
+    "curtail",
+    "alleviate",
+    "assert",
+    "allege",
+    "contend",
+    "propose",
+    "imply",
+    "hint",
+    "prove",
+    "substantiate",
+    "deny",
+    "refute",
+    "dispute",
+    "assume",
+    "presume",
+    "speculate",
+    "suspect",
+    "discover",
+    "detect",
+    "uncover",
+    "reveal",
+    "unearth",
+    "investigate",
+    "explore",
+    "scrutinise",
+    "inspect",
+    "comprehend",
+    "grasp",
+    "perceive",
+    "interpret",
+    "expert",
+    "specialist",
+    "veteran",
+    "concept",
+    "notion",
+    "obsolete",
+    "outdated",
+    "archaic",
+    "old-fashioned",
+    "novel",
+    "contemporary",
+    "up-to-date",
+    "latest",
+    "commence",
+    "initiate",
+    "launch",
+    "inaugurate",
+    "pioneer",
+    "cease",
+    "terminate",
+    "discontinue",
+    "abandon",
+    "previous",
+    "prior",
+    "former",
+    "invariably",
+    "continually",
+    "permanently",
+    "persistently",
+    "sometimes",
+    "occasionally",
+    "periodically",
+    "intermittently",
+    "sporadically",
+    "seldom",
+    "infrequently",
+    "scarcely",
+    "hardly",
+    "certainly",
+    "undeniably",
+    "unquestionably",
+    "inevitably",
+    "possibly",
+    "perhaps",
+    "potentially",
+    "entire",
+    "universal",
+    "solely",
+    "merely",
+    "exclusively",
+    "purely",
+    "mostly",
+    "largely",
+    "chiefly",
+    "predominantly",
+    "somewhat",
+    "adequate",
+    "satisfactory",
+    "ample",
+    "identical",
+    "alike",
+    "equivalent",
+    "comparable",
+    "distinct",
+    "unlike",
+    "dissimilar",
+    "connection",
+    "association",
+    "bond",
+    "incorporate",
+    "encompass",
+    "involve",
+    "contain",
+    "exclude",
+    "omit",
+    "overlook",
+    "neglect",
+    "disregard",
+    "advantageous",
+    "toxic",
+    "adverse",
+    "secure",
+    "harmless",
+    "benign",
+    "immune",
+    "productive",
+    "viable",
+    "useless",
+    "futile",
+    "ineffective",
+    "pointless",
+    "redundant",
+    "acquire",
+    "attain",
+    "gain",
+    "procure",
+    "supply",
+    "offer",
+    "yield",
+    "grant",
+    "utilise",
+    "employ",
+    "exploit",
+    "harness",
+    "create",
+    "fabricate",
+    "synthesise",
+    "devise",
+    "require",
+    "necessitate",
+    "assist",
+    "aid",
+    "facilitate",
+    "nurture",
+    "endorse",
+    "advocate",
+    "uphold",
+    "champion",
+    "oppose",
+    "resist",
+    "reject",
+    "object",
+    "condemn",
+    "ban",
+    "forbid",
+    "outlaw",
+    "allow",
+    "permit",
+    "enable",
+    "authorise",
+    "tolerate",
+    "inhabitant",
+    "resident",
+    "dweller",
+    "native",
+    "settler",
+    "ancestor",
+    "predecessor",
+    "descendant",
+    "successor",
+    "offspring",
+    "tribe",
+    "generation",
+    "labourer",
+    "craftsman",
+    "apprentice",
+    "founder",
+    "ruler",
+    "monarch",
+    "inventor",
+    "benefactor",
+    "swift",
+    "brisk",
+    "speedy",
+    "robust",
+    "resilient",
+    "sturdy",
+    "durable",
+    "weak",
+    "vulnerable",
+    "delicate",
+    "feeble",
+    "prevalent",
+    "ubiquitous",
+    "typical",
+    "unusual",
+    "unique",
+    "peculiar",
+    "extraordinary",
+    "exceptional",
+    "climb",
+    "surge",
+    "soar",
+    "rocket",
+    "escalate",
+    "triple",
+    "plunge",
+    "plummet",
+    "slump",
+    "dip",
+    "shrink",
+    "halve",
+    "trough",
+    "fluctuate",
+    "fluctuation",
+    "remain",
+    "consistent",
+    "erratic",
+    "hover",
+    "minimally",
+    "respectively",
+    "comparatively",
+    "comparison",
+    "ratio",
+    "twofold",
+    "threefold",
+    "outnumber",
+    "constitute",
+    "comprise",
+    "roughly",
+    "diagram",
+    "axis",
+    "overview",
+    "projection",
+    "predict",
+    "onwards",
+    "interval",
+    "illustrate",
+    "depict",
+    "billion",
+    "harvest",
+    "sort",
+    "crush",
+    "grind",
+    "blend",
+    "melt",
+    "cool",
+    "filter",
+    "distil",
+    "ferment",
+    "package",
+    "distribute",
+    "extract",
+    "purify",
+    "assemble",
+    "mould",
+    "store",
+    "deliver",
+    "dispose",
+    "roast",
+    "convert",
+    "refurbish",
+    "pedestrianise",
+    "erect",
+    "transform",
+    "residential",
+    "industrial",
+    "commercial",
+    "recreational",
+    "vicinity",
+    "outskirts",
+    "redevelopment",
+    "facility",
+    "adjoining",
+    "nonetheless",
+    "whilst",
+    "thus",
+    "hence",
+    "additionally",
+    "likewise",
+    "conversely",
+    "accordingly",
+    "notably",
+    "particularly",
+    "especially",
+    "ultimately",
+    "admittedly",
+    "viewpoint",
+    "stance",
+    "debate",
+    "controversy",
+    "justify",
+    "emphasise",
+    "arguably",
+    "undoubtedly",
+    "implication",
+    "numeracy",
+    "pedagogy",
+    "primary",
+    "secondary",
+    "tertiary",
+    "memorise",
+    "punishment",
+    "pupil",
+    "graduate",
+    "schooling",
+    "extracurricular",
+    "hardware",
+    "smartphone",
+    "digital",
+    "virtual",
+    "algorithm",
+    "database",
+    "network",
+    "cybercrime",
+    "privacy",
+    "surveillance",
+    "robotics",
+    "gadget",
+    "addiction",
+    "communication",
+    "broadband",
+    "electronic",
+    "emission",
+    "biodiversity",
+    "ecosystem",
+    "extinction",
+    "contamination",
+    "hydroelectric",
+    "nuclear",
+    "footprint",
+    "warming",
+    "litter",
+    "wellbeing",
+    "physical",
+    "anxiety",
+    "depression",
+    "epidemic",
+    "immunity",
+    "longevity",
+    "alcohol",
+    "processed",
+    "overweight",
+    "fitness",
+    "expectancy",
+    "promotion",
+    "retirement",
+    "wage",
+    "inflation",
+    "prosperity",
+    "enterprise",
+    "workload",
+    "satisfaction",
+    "profession",
+    "outsourcing",
+    "heritage",
+    "identity",
+    "religion",
+    "belief",
+    "equality",
+    "inequality",
+    "discrimination",
+    "prejudice",
+    "immigrant",
+    "refugee",
+    "elderly",
+    "youth",
+    "parenting",
+    "marriage",
+    "collective",
+    "etiquette",
+    "norms",
+    "celebrity",
+    "legislation",
+    "taxation",
+    "subsidy",
+    "democracy",
+    "election",
+    "citizen",
+    "offender",
+    "prisoner",
+    "rehabilitation",
+    "deterrent",
+    "penalty",
+    "burglary",
+    "theft",
+    "justice",
+    "enforcement",
+    "imprisonment",
+    "corruption",
+    "urbanisation",
+    "overcrowding",
+    "skyscraper",
+    "slum",
+    "sanitation",
+    "globalisation",
+    "multinational",
+    "trade",
+    "export",
+    "import",
+    "accessibility",
+    "connectivity",
+    "affordability",
+    "metropolitan",
+    "suburban",
+    "cosmopolitan",
+    "downtown",
+    "amenities",
+    "outgoing",
+    "introverted",
+    "extroverted",
+    "generous",
+    "ambitious",
+    "humble",
+    "stubborn",
+    "sensitive",
+    "sensible",
+    "hardworking",
+    "easy-going",
+    "talkative",
+    "sociable",
+    "enthusiastic",
+    "pessimistic",
+    "considerate",
+    "thoughtful",
+    "charismatic",
+    "compassionate",
+    "punctual",
+    "witty",
+    "delighted",
+    "thrilled",
+    "excited",
+    "relieved",
+    "proud",
+    "content",
+    "cheerful",
+    "nervous",
+    "embarrassed",
+    "disappointed",
+    "frustrated",
+    "annoyed",
+    "furious",
+    "terrified",
+    "exhausted",
+    "overwhelmed",
+    "homesick",
+    "nostalgic",
+    "curious",
+    "amazed",
+    "astonished",
+    "bored",
+    "jealous",
+    "bustling",
+    "lively",
+    "peaceful",
+    "serene",
+    "picturesque",
+    "scenic",
+    "breathtaking",
+    "spacious",
+    "cramped",
+    "cosy",
+    "historic",
+    "charming",
+    "vibrant",
+    "secluded",
+    "polluted",
+    "noisy",
+    "hectic",
+    "welcoming",
+    "unwind",
+    "hang out",
+    "take up",
+    "give up",
+    "look after",
+    "get along",
+    "grow up",
+    "catch up",
+    "chill out",
+    "work out",
+    "eat out",
+    "pick up",
+    "look forward to",
+    "run into",
+    "keep up",
+    "cut down",
+    "set off",
+    "drop by",
+    "join in",
+    "end up",
+    "figure out",
+    "turn out",
+    "put off",
+    "carry on",
+    "come across",
+    "delicious",
+    "tasty",
+    "savoury",
+    "spicy",
+    "bitter",
+    "sour",
+    "sweet",
+    "salty",
+    "crispy",
+    "crunchy",
+    "juicy",
+    "tender",
+    "creamy",
+    "greasy",
+    "bland",
+    "fragrant",
+    "aromatic",
+    "appetising",
+    "mouth-watering",
+    "homemade",
+    "nutritious",
+    "wholesome",
+    "stale",
+    "ripe",
+    "unforgettable",
+    "fascinating",
+    "rewarding",
+    "uplifting",
+    "exhilarating",
+    "overrated",
+    "tedious",
+    "monotonous",
+    "hilarious",
+    "awkward",
+    "stressful",
+    "refreshing",
+    "satisfying",
+    "meaningful",
+    "life-changing",
+    "stunning",
+    "impressive",
+    "disastrous",
+    "daunting",
+    "nerve-racking",
+    "eye-opening",
+    "personally",
+    "honestly",
+    "basically",
+    "frankly",
+    "obviously",
+    "normally",
+    "absolutely",
+    "totally",
+    "literally",
+    "surprisingly",
+    "interestingly",
+    "fortunately",
+    "unfortunately",
+    "luckily",
+    "typically",
+    "essentially",
+    "hopefully",
+    "apparently",
+    "seriously",
+    "naturally",
+    "genuinely",
+    "truthfully",
+    "childhood",
+    "friendship",
+    "upbringing",
+    "milestone",
+    "dream",
+    "passion",
+    "inspiration",
+    "role model",
+    "bucket list",
+    "comfort zone",
+    "pastime",
+    "adventure",
+    "hurdle",
+    "accomplishment",
+    "gratitude",
+    "companionship",
+    "direction",
+    "conference",
+    "eastbound",
+    "westbound",
+    "chemist",
+    "northbound",
+    "southbound",
+    "physician",
+    "rehearsal",
+    "anticlockwise",
+    "optician",
+    "audition",
+    "check-in",
+    "checkout",
+    "recital",
+    "ward",
+    "consultation",
+    "check-up",
+    "arena",
+    "left-hand",
+    "right-hand",
+    "beneath",
+    "therapy",
+    "underneath",
+    "venue",
+    "above",
+    "entrance fee",
+    "tablet",
+    "admission fee",
+    "capsule",
+    "booking office",
+    "boarding",
+    "among",
+    "dosage",
+    "box office",
+    "alongside",
+    "injection",
+    "ticket office",
+    "residence",
+    "parallel",
+    "bandage",
+    "queue",
+    "carriage",
+    "diagonal",
+    "plaster",
+    "seat number",
+    "compartment",
+    "ointment",
+    "aisle",
+    "balcony seat",
+    "refectory",
+    "alley",
+    "allergic",
+    "reservation code",
+    "intersection",
+    "bookstore",
+    "boulevard",
+    "attendee",
+    "journal",
+    "single",
+    "candidate",
+    "crossing",
+    "periodical",
+    "return",
+    "publication",
+    "round trip",
+    "toothache",
+    "sidewalk",
+    "edition",
+    "one-way",
+    "vacancy notice",
+    "volume",
+    "job title",
+    "highway",
+    "overground",
+    "accident",
+    "recovery",
+    "waiting room",
+    "index",
+    "metro",
+    "insurance card",
+    "medical history",
+    "zip code",
+    "citation",
+    "blood pressure",
+    "landline",
+    "shuttle",
+    "director",
+    "assistant",
+    "height",
+    "voicemail",
+    "emergency contact",
+    "cab",
+    "first aid",
+    "apprenticeship",
+    "forename",
+    "cycle",
+    "shift",
+    "initials",
+    "wheelchair",
+    "overtime",
+    "pedal",
+    "crutch",
+    "disability",
+    "bonus",
+    "transcript",
+    "commission",
+    "detour",
+    "repair",
+    "pension",
+    "diversion",
+    "contract",
+    "roadworks",
+    "construction",
+    "carpenter",
+    "permanent",
+    "tunnel",
+    "mechanic",
+    "footpath",
+    "trail",
+    "reference letter",
+    "mark",
+    "pathway",
+    "dry-cleaning",
+    "cv",
+    "score",
+    "ironing",
+    "curriculum vitae",
+    "shore",
+    "resume",
+    "absence",
+    "cover letter",
+    "portfolio",
+    "tariff",
+    "resit",
+    "registration number",
+    "district",
+    "student union",
+    "province",
+    "county",
+    "washing machine",
+    "region",
+    "dryer",
+    "guesthouse",
+    "vacuum cleaner",
+    "workplace",
+    "printer",
+    "motel",
+    "photocopier",
+    "technological",
+    "geographical",
+    "ecology",
+    "sociology",
+    "geology",
+    "mechanical",
+    "demographic",
+    "geological",
+    "framework",
+    "electrical",
+    "demography",
+    "geologist",
+    "landscape",
+    "terrain",
+    "technique",
+    "analogue",
+    "topography",
+    "analog",
+    "immigration",
+    "latitude",
+    "automated",
+    "emigration",
+    "longitude",
+    "interpretation",
+    "herbivore",
+    "migrant",
+    "equator",
+    "carnivore",
+    "hemisphere",
+    "omnivore",
+    "emigrant",
+    "continent",
+    "investigation",
+    "asylum",
+    "citizenship",
+    "archipelago",
+    "amphibian",
+    "sampling",
+    "mollusc",
+    "plain",
+    "microorganism",
+    "neighborhood",
+    "canyon",
+    "website",
+    "gorge",
+    "fungi",
+    "interface",
+    "mountainous",
+    "criterion",
+    "flora",
+    "fauna",
+    "sensor",
+    "volcanic",
+    "indicator",
+    "eruption",
+    "microchip",
+    "equity",
+    "processor",
+    "seismic",
+    "cultivation",
+    "semiconductor",
+    "tectonic",
+    "circuit",
+    "stereotype",
+    "plate",
+    "battery",
+    "inclusion",
+    "fault",
+    "crop",
+    "exclusion",
+    "crust",
+    "magnetism",
+    "mantle",
+    "dataset",
+    "magnetic",
+    "core",
+    "radiation",
+    "cultural",
+    "statistic",
+    "herbicide",
+    "radiology",
+    "ore",
+    "ultraviolet",
+    "custom",
+    "causation",
+    "pollinator",
+    "infrared",
+    "customary",
+    "igneous",
+    "seedling",
+    "wavelength",
+    "sedimentary",
+    "frequency",
+    "metamorphic",
+    "distribution",
+    "root",
+    "spectrum",
+    "linguistic",
+    "optical",
+    "dialect",
+    "fossilisation",
+    "leaf",
+    "lens",
+    "foliage",
+    "microscope",
+    "multilingual",
+    "weathering",
+    "canopy",
+    "deposition",
+    "specimen",
+    "stratum",
+    "microscopic",
+    "strata",
+    "rainforest",
+    "molecular",
+    "educational",
+    "agrarian",
+    "precision",
+    "consistency",
+    "afforestation",
+    "atom",
+    "municipal",
+    "reforestation",
+    "atomic",
+    "municipality",
+    "desertification",
+    "particle",
+    "teaching",
+    "restriction",
+    "proton",
+    "exception",
+    "neutron",
+    "electron",
+    "zoning",
+    "sedimentation",
+    "nucleus",
+    "landslide",
+    "enrollment",
+    "chemical",
+    "renovation",
+    "dropout",
+    "flooding",
+    "compound",
+    "graduation",
+    "architectural",
+    "inference",
+    "element",
+    "deduction",
+    "precipitation",
+    "reaction",
+    "credential",
+    "high-rise",
+    "evaporation",
+    "reactor",
+    "low-rise",
+    "condensation",
+    "catalyst",
+    "illustration",
+    "catalysis",
+    "township",
+    "substance",
+    "examiner",
+    "capital",
+    "material",
+    "classification",
+    "synthetic",
+    "inland",
+    "organic",
+    "offshore",
+    "definition",
+    "inorganic",
+    "overseas",
+    "description",
+    "cooling",
+    "polymer",
+    "finance",
+    "border",
+    "frontier",
+    "metal",
+    "boundary",
+    "alloy",
+    "territory",
+    "criticism",
+    "methane",
+    "crystal",
+    "regional",
+    "crystalline",
+    "economist",
+    "liquid",
+    "commerce",
+    "state",
+    "toxin",
+    "solid",
+    "educator",
+    "show",
+    "learner",
+    "position",
+    "substantial",
+    "considerable",
+    "expansion",
+    "appropriate",
+    "reasoning",
+    "accelerate",
+    "summarize",
+    "maximum",
+    "highlight",
+    "elevated",
+    "distance learning",
+    "blended learning",
+    "upturn",
+    "feature",
+    "counterargument",
+    "remote learning",
+    "opposition",
+    "higher education",
+    "objection",
+    "primary education",
+    "rebuttal",
+    "secondary education",
+    "favourable",
+    "tertiary education",
+    "consist",
+    "early childhood",
+    "unfavourable",
+    "adult education",
+    "represent",
+    "premise",
+    "lifelong learning",
+    "symbolise",
+    "debatable",
+    "shrinkage",
+    "digital literacy",
+    "complex",
+    "correspond",
+    "critical thinking",
+    "complicated",
+    "contraction",
+    "recommendation",
+    "problem-solving",
+    "reduction",
+    "practicable",
+    "intervention",
+    "feasible",
+    "minimum",
+    "realistic",
+    "redevelop",
+    "downturn",
+    "attention",
+    "long-term",
+    "short-term",
+    "guidance",
+    "variation",
+    "widen",
+    "prohibition",
+    "mentoring",
+    "eventual",
+    "volatile",
+    "narrow",
+    "supervision",
+    "volatility",
+    "build",
+    "student loan",
+    "stabilize",
+    "implementation",
+    "class size",
+    "establish",
+    "academic performance",
+    "stability",
+    "install",
+    "dramatic",
+    "allocation",
+    "dropout rate",
+    "level off",
+    "graduation rate",
+    "provision",
+    "attendance rate",
+    "job market",
+    "labour market",
+    "constant",
+    "labor market",
+    "chief",
+    "leading",
+    "dominant",
+    "retain",
+    "fairness",
+    "rights",
+    "working conditions",
+    "basic",
+    "work-life balance",
+    "divide",
+    "obligation",
+    "job satisfaction",
+    "central",
+    "moderate",
+    "subdivide",
+    "job security",
+    "connect",
+    "freedom",
+    "marginal",
+    "liberty",
+    "remote work",
+    "security",
+    "telecommuting",
+    "prevalence",
+    "merge",
+    "combine",
+    "surround",
+    "convenience",
+    "enclose",
+    "efficiency",
+    "entrepreneurship",
+    "effectiveness",
+    "small business",
+    "representative",
+    "bordered",
+    "general",
+    "manufacturing",
+    "service industry",
+    "particular",
+    "strength",
+    "technology sector",
+    "perpendicular",
+    "economic growth",
+    "economic development",
+    "centrally",
+    "gross domestic product",
+    "gdp",
+    "swiftly",
+    "household income",
+    "marked",
+    "weakness",
+    "disposable income",
+    "markedly",
+    "minimum wage",
+    "north-east",
+    "threat",
+    "living wage",
+    "northwest",
+    "wealth gap",
+    "political",
+    "south-east",
+    "social mobility",
+    "aggregate",
+    "southwest",
+    "standard of living",
+    "north-west",
+    "combined",
+    "south-west",
+    "cumulative",
+    "burden",
+    "net",
+    "public transportation",
+    "national",
+    "nature",
+    "birthplace",
+    "polite",
+    "courteous",
+    "rude",
+    "holiday",
+    "pet",
+    "reserved",
+    "vacation",
+    "dog",
+    "spare time",
+    "puppy",
+    "ordinary",
+    "cat",
+    "shy",
+    "exploration",
+    "kitten",
+    "bird",
+    "self-conscious",
+    "surprising",
+    "fish",
+    "landmark",
+    "evening",
+    "traveller",
+    "shocking",
+    "rabbit",
+    "impatient",
+    "embarrassing",
+    "horse",
+    "attraction",
+    "dawn",
+    "backpacker",
+    "cow",
+    "selfish",
+    "sunrise",
+    "guide",
+    "challenging",
+    "goat",
+    "sunset",
+    "tour guide",
+    "sheep",
+    "sincere",
+    "tourist attraction",
+    "chicken",
+    "sight",
+    "duck",
+    "dependable",
+    "dinner",
+    "supper",
+    "frustrating",
+    "neighbour",
+    "irresponsible",
+    "enjoyable",
+    "bee",
+    "entertaining",
+    "recipe",
+    "inspiring",
+    "mosquito",
+    "ingredient",
+    "celebration",
+    "motivating",
+    "spider",
+    "open-minded",
+    "moving",
+    "snake",
+    "hard-working",
+    "dish",
+    "emotional",
+    "turtle",
+    "bazaar",
+    "touching",
+    "shopping mall",
+    "home-cooked",
+    "heartwarming",
+    "department store",
+    "organised",
+    "takeaway",
+    "tiger",
+    "takeout",
+    "grocery",
+    "disorganised",
+    "live music",
+    "thrilling",
+    "deer",
+    "shopkeeper",
+    "portion",
+    "musician",
+    "frightening",
+    "monkey",
+    "vendor",
+    "serving",
+    "singer",
+    "terrifying",
+    "appetite",
+    "delightful",
+    "bus stop",
+    "supportive",
+    "instrument",
+    "wonderful",
+    "shark",
+    "encouraging",
+    "flavor",
+    "guitar",
+    "railway",
+    "taste",
+    "piano",
+    "amazing",
+    "eagle",
+    "dependent",
+    "violin",
+    "owl",
+    "mature",
+    "aroma",
+    "drum",
+    "remarkable",
+    "parrot",
+    "immature",
+    "melody",
+    "plant",
+    "mild",
+    "outstanding",
+    "flower",
+    "lyrics",
+    "genre",
+    "brilliant",
+    "tree",
+    "miserable",
+    "classical",
+    "terrible",
+    "branch",
+    "river",
+    "folk",
+    "awful",
+    "canal",
+    "pop",
+    "horrible",
+    "bark",
+    "field",
+    "frozen",
+    "mediocre",
+    "imaginative",
+    "boiled",
+    "jazz",
+    "fried",
+    "podcast",
+    "boring",
+    "roasted",
+    "broadcast",
+    "grilled",
+    "radio",
+    "disagreement",
+    "steamed",
+    "tv programme",
+    "cave",
+    "tv program",
+    "series",
+    "captivating",
+    "acquaintance",
+    "unripe",
+    "episode",
+    "engaging",
+    "stone",
+    "documentary",
+    "thought-provoking",
+    "sand",
+    "church",
+    "parent",
+    "drama",
+    "original",
+    "mud",
+    "mother",
+    "comedy",
+    "innovative",
+    "sunshine",
+    "father",
+    "thriller",
+    "sunlight",
+    "sibling",
+    "junk food",
+    "fiction",
+    "artistic",
+    "moonlight",
+    "brother",
+    "talented",
+    "star",
+    "sister",
+    "caffeine",
+    "short story",
+    "gifted",
+    "sky",
+    "theater",
+    "cousin",
+    "hydration",
+    "poetry",
+    "uncle",
+    "tea",
+    "poem",
+    "amateur",
+    "aunt",
+    "biography",
+    "professional",
+    "grandparent",
+    "juice",
+    "autobiography",
+    "grandchild",
+    "soft drink",
+    "magazine",
+    "niece",
+    "nephew",
+    "headline",
+    "contest",
+    "spouse",
+    "fruit",
+    "article",
+    "preferences",
+    "difference",
+    "instructions",
+    "receives",
+    "location",
+    "clay",
+    "salt",
+    "chemicals",
+    "fires",
+    "teeth",
+    "glass",
+    "size",
+    "bones",
+    "poison",
+    "surface",
+    "nutrients",
+    "short",
+    "failure",
+    "fermentation",
+    "habitats",
+    "pesticides",
+    "populations",
+    "sustainability",
+    "october",
+    "garden",
+    "rain",
+    "insects",
+    "farm",
+    "video",
+    "friends",
+    "wood",
+    "bike",
+    "business",
+    "storage",
+    "breathing",
+    "beginners",
+    "brain",
+    "fishing",
+    "forests",
+    "heart",
+    "maps",
+    "pool",
+    "lockers",
+    "wind",
+    "maths",
+    "diving",
+    "math",
+    "rocks",
+    "locker",
+    "november",
+    "top",
+    "space",
+    "phone",
+    "sea",
+    "head",
+    "sun",
+    "fire",
+    "ocean",
+    "clubs",
+    "photos",
+    "speed",
+    "dance",
+    "fridge",
+    "police",
+    "travelling",
+    "bright",
+    "image",
+    "transportation",
+    "logic",
+    "perfume",
+    "photo",
+    "army",
+    "saturdays",
+    "silver",
+    "potatoes",
+    "december",
+    "once",
+    "cooperation",
+    "europe",
+    "australia",
+    "minerals",
+    "eggs",
+    "production",
+    "south",
+    "cheese",
+    "length",
+    "pizza",
+    "roots",
+    "india",
+    "golf",
+    "grey",
+    "storm",
+    "textile",
+    "videos",
+    "bone",
+    "depth",
+    "lounge",
+    "orange",
+    "caravan",
+    "rice",
+    "variety",
+    "history",
+    "red",
+    "french",
+    "green",
+    "east",
+    "customer",
+    "coast",
+    "boat",
+    "oil",
+    "residents",
+    "bathroom",
+    "bread",
+    "west",
+    "amount",
+    "products",
+    "staff",
+    "touch",
+    "reach",
+    "arrange",
+    "white",
+    "path",
+    "comfortable",
+    "africa",
+    "black",
+    "ability",
+    "england",
+    "tasks",
+    "designer",
+    "individuals",
+    "organisation",
+    "satisfied",
+    "powder",
+    "rats",
+    "reputation",
+    "brains",
+    "cake",
+    "caves",
+    "cosmetics",
+    "crops",
+    "floors",
+    "grain",
+    "holes",
+    "houses",
+    "hunting",
+    "movie",
+    "posts",
+    "rope",
+    "seeds",
+    "surveys",
+    "america",
+    "antlers",
+    "architects",
+    "autonomy",
+    "banks",
+    "beauty",
+    "body",
+    "charcoal",
+    "chisel",
+    "composition",
+    "computers",
+    "descendants",
+    "frustration",
+    "glaciers",
+    "gland",
+    "incomes",
+    "monks",
+    "overnight",
+    "overpopulation",
+    "paintings",
+    "perfectionists",
+    "pods",
+    "poisonous",
+    "policies",
+    "rat",
+    "reward",
+    "rule",
+    "status",
+    "straw",
+    "surplus",
+    "tombs",
+    "tooth",
+    "venice",
+    "visual",
+    "route",
+    "foreign",
+    "coastal",
+    "delay",
+    "instructor",
+    "participation",
+    "recycling",
+    "accurate",
+    "beginning",
+    "consumer",
+    "eighth",
+    "expedition",
+    "hierarchy",
+    "included",
+    "loose",
+    "lose",
+    "nowadays",
+    "occasion",
+    "occurrence",
+    "perseverance",
+    "pronunciation",
+    "stationary",
+    "terrace",
+    "thirteen",
+    "until",
+    "cattle",
+    "italian",
+    "leaves",
+    "tennis",
+    "wool",
+    "laptop",
+    "chinese",
+    "seafood",
+    "attitude",
+    "bedroom",
+    "extinct",
+    "firewood",
+    "physics",
+    "politics",
+    "rubber",
+    "speech",
+    "square",
+    "vocabulary",
+    "rectangular",
+    "calendar",
+    "dictionary",
+    "graphics",
+    "japanese",
+    "opera",
+    "philosophy",
+    "picnic",
+    "surfing",
+    "truck",
+    "waitress",
+    "baseball",
+    "cinemas",
+    "circle",
+    "concrete",
+    "edit",
+    "glue",
+    "intermediate",
+    "snowboarding",
+    "storey",
+    "triangle",
+    "vegetables",
+    "wet",
+    "fabric",
+    "junior",
+    "management",
+    "module",
+    "advanced",
+    "brazil",
+    "brown",
+    "france",
+    "germany",
+    "gold",
+    "greece",
+    "guest",
+    "procedures",
+    "pupils",
+    "reasonable",
+    "stairs",
+    "steel",
+    "vision",
+    "ballet",
+    "canada",
+    "china",
+    "colored",
+    "contaminated",
+    "donate",
+    "egypt",
+    "energetic",
+    "evolution",
+    "fort",
+    "greek",
+    "guidelines",
+    "hill",
+    "indigenous",
+    "intensive",
+    "literary",
+    "luxurious",
+    "mexico",
+    "nuts",
+    "passenger",
+    "pasta",
+    "pitch",
+    "prize",
+    "revolution",
+    "strike",
+    "thai",
+    "turkey",
+    "van",
+    "warm",
+    "aircraft",
+    "asia",
+    "athlete",
+    "beans",
+    "cement",
+    "cereals",
+    "court",
+    "creation",
+    "creature",
+    "crew",
+    "dam",
+    "darts",
+    "denmark",
+    "disk",
+    "embroidery",
+    "exhibit",
+    "fur",
+    "guard",
+    "hallway",
+    "hockey",
+    "hunt",
+    "hut",
+    "indonesia",
+    "introductory",
+    "kayak",
+    "knowledgeable",
+    "lifeboat",
+    "lighthouse",
+    "malaysia",
+    "mammals",
+    "man-made",
+    "mass",
+    "millennium",
+    "moisture",
+    "pink",
+    "portuguese",
+    "psychology",
+    "recreation",
+    "rodents",
+    "senior",
+    "spiral",
+    "suite",
+    "tractor",
+    "unemployed",
+    "wax",
+    "width",
+    "abseiling",
+    "airplane",
+    "airship",
+    "aluminum",
+    "antarctica",
+    "antenna",
+    "anthropology",
+    "automobile",
+    "avalanche",
+    "barbell",
+    "bench",
+    "bengali",
+    "billiards",
+    "biology",
+    "blackcurrant",
+    "bodyboarding",
+    "bowls",
+    "brakes",
+    "breadth",
+    "breeze",
+    "burger",
+    "camper",
+    "canoe",
+    "captain",
+    "carbohydrates",
+    "cassette",
+    "caving",
+    "championship",
+    "chemical-free",
+    "chess",
+    "chilly",
+    "clerk",
+    "cluster",
+    "commencement",
+    "commuter",
+    "composite",
+    "condominium",
+    "conductor",
+    "copper",
+    "coupon",
+    "curved",
+    "cylinder",
+    "cylindrical",
+    "debt",
+    "decorator",
+    "degradation",
+    "dialogue",
+    "disaster",
+    "dome",
+    "duplex",
+    "dusty",
+    "embassy",
+    "encyclopedia",
+    "fabulous",
+    "farewell",
+    "feather",
+    "fiberglass",
+    "filipino",
+    "freezing",
+    "german",
+    "glasshouse",
+    "hang-gliding",
+    "hindi",
+    "houseboat",
+    "hovercraft",
+    "humanities",
+    "immigrate",
+    "intact",
+    "italy",
+    "jeep",
+    "jet-skiing",
+    "judo",
+    "jungle",
+    "keep-fit",
+    "kitesurfing",
+    "landslides",
+    "liner",
+    "linguistics",
+    "liver",
+    "lorry",
+    "lumber",
+    "magnet",
+    "mandarin",
+    "mandatory",
+    "merchandise",
+    "narrative",
+    "nigeria",
+    "non-refundable",
+    "non-renewable",
+    "nursery",
+    "oasis",
+    "octopus",
+    "orienteering",
+    "outcomes",
+    "oval",
+    "pakistan",
+    "parachute",
+    "paragliding",
+    "persian",
+    "pickup",
+    "ping-pong",
+    "poll",
+    "polo",
+    "polygon",
+    "post-secondary",
+    "press-up",
+    "primates",
+    "proficiency",
+    "proofreading",
+    "prototype",
+    "punjabi",
+    "purchase",
+    "push-up",
+    "recipient",
+    "rectangle",
+    "reef",
+    "refreshment",
+    "revise",
+    "rowboat",
+    "rugby",
+    "russian",
+    "sailboat",
+    "scuba-diving",
+    "seabirds",
+    "seaplane",
+    "shipment",
+    "showroom",
+    "singapore",
+    "single-decker",
+    "skateboarding",
+    "skydiving",
+    "smog",
+    "snooker",
+    "snorkeling",
+    "soccer",
+    "sofa",
+    "spherical",
+    "spotted",
+    "sticky",
+    "strategies",
+    "supervise",
+    "switzerland",
+    "symphony",
+    "tai-chi",
+    "tanker",
+    "tomatoes",
+    "tornado",
+    "transporter",
+    "treadmill",
+    "triangular",
+    "trilingual",
+    "twig",
+    "typhoon",
+    "ultrasound",
+    "vocalist",
+    "weekdays",
+    "welfare",
+    "wheels",
+    "windsurfing",
+    "withdraw",
+    "woodcarving",
+    "zinc",
+    "levels",
+    "far",
+    "human",
+    "able",
+    "called",
+    "became",
+    "developed",
+    "themselves",
+    "set",
+    "certain",
+    "thought",
+    "simply",
+    "humans",
+    "based",
+    "greater",
+    "seems",
+    "instead",
+    "makes",
+    "case",
+    "range",
+    "understanding",
+    "control",
+    "highly",
+    "soon",
+    "american",
+    "centuries",
+    "created",
+    "discovered",
+    "spread",
+    "decades",
+    "european",
+    "ideas",
+    "systems",
+    "sense",
+    "cognitive",
+    "presents",
+    "trends",
+    "ethical",
+    "conscious",
+    "conventional",
+    "initially",
+    "precise",
+    "abruptly",
+    "isolated",
+    "jump",
+    "undergo",
+    "adolescent",
+    "deprived",
+    "measures",
+    "quantity",
+    "regarding",
+    "regulate",
+    "subtle",
+    "two-thirds",
+    "achievable",
+    "advancement",
+    "afterward",
+    "collaborate",
+    "conduct",
+    "congested",
+    "curb",
+    "expenditure",
+    "four-fifths",
+    "impartial",
+    "inadequate",
+    "modernise",
+    "one-fifth",
+    "one-fourth",
+    "one-half",
+    "one-quarter",
+    "one-tenth",
+    "one-third",
+    "outperform",
+    "recover",
+    "thereafter",
+    "three-fifths",
+    "three-quarters",
+    "tumble",
+    "two-fifths",
+    "distinction",
+    "implications",
+    "researcher",
+    "revealed",
+    "unnecessary",
+    "critics",
+    "trial",
+    "committee",
+    "retention",
+    "satisfy",
+    "policymakers",
+    "applicants",
+    "unproven",
+    "admissions"
+  ],
+  "modules": {
+    "Listening 1: bookings": [
+      "The applicant needs a referee.",
+      "Is the studio furnished?",
+      "The rent includes a basement garage.",
+      "The flat has a balcony and wardrobe.",
+      "There is no dishwasher or freezer.",
+      "The kettle and toaster are new.",
+      "Can I pay by instalment?",
+      "I'll send a cheque to your account.",
+      "Is there a student concession on admission?",
+      "Please keep the invoice and voucher.",
+      "The electrician can come on a weekday.",
+      "Our plumber is available on the ninth.",
+      "You can pay quarterly or annually.",
+      "The fare includes one suitcase.",
+      "The coach leaves from terminal two.",
+      "Do you have asthma or diabetes?",
+      "I need a dentist for this headache.",
+      "The buffet menu has a vegetable option.",
+      "I lost my wallet and spectacles.",
+      "She is wearing a yellow cotton jacket."
+    ],
+    "Listening 2: public information": [
+      "The fountain is beside the bakery.",
+      "Turn left at the crossroads.",
+      "The exit is beyond the lift.",
+      "Walk clockwise around the perimeter.",
+      "The mosque is on the northern side.",
+      "The warehouse is now a gymnasium.",
+      "Wait in the foyer near the escalator.",
+      "The organiser is looking for a sponsor.",
+      "The parade ends with fireworks.",
+      "This donation supports our voluntary activities.",
+      "The forecast warns of a thunderstorm.",
+      "You may see dolphins along the coastline.",
+      "The woodland path leads to a waterfall.",
+      "The reservoir is surrounded by meadow."
+    ],
+    "Listening 3: student discussion": [
+      "Check the syllabus for optional modules.",
+      "Undergraduate orientation starts on Monday.",
+      "My mentor read the thesis introduction.",
+      "Put that quotation in a footnote.",
+      "Can we get an extension on the coursework?",
+      "The abstract needs one more revision.",
+      "Our pilot survey had only one respondent.",
+      "I doubt the accuracy of this evaluation.",
+      "There may be bias in the sample.",
+      "We could investigate bird migration.",
+      "That topic is too broad to explore.",
+      "This source seems outdated.",
+      "Let's omit the appendix.",
+      "I assume the results are comparable.",
+      "The task was arduous but manageable."
+    ],
+    "Listening 4: lecture": [
+      "Pollination is vital for many organisms.",
+      "Predators keep prey numbers stable.",
+      "Each molecule is used in photosynthesis.",
+      "Sediment carries minerals down the river.",
+      "Fertiliser and pesticide can degrade soil.",
+      "Irrigation allowed the settlement to flourish.",
+      "Excavation revealed a medieval artefact.",
+      "The dynasty ruled a vast empire.",
+      "Merchants used the telescope for navigation.",
+      "The pyramid stands on a massive foundation.",
+      "Water scarcity may trigger migration.",
+      "Sparse rainfall led to a shortage of crops.",
+      "The inventor was a true pioneer.",
+      "Craftsmen passed skills to their descendants.",
+      "Harvest the fruit, then crush and ferment it.",
+      "The mixture is heated to distil the liquid."
+    ],
+    "Reading passage": [
+      "The findings challenge a prevalent assumption.",
+      "Critics dispute the motive behind the reform.",
+      "This may hinder or impede recovery.",
+      "The new method proved largely ineffective.",
+      "Others contend that the risk is negligible.",
+      "The data imply a potential association.",
+      "Researchers speculate about its origin.",
+      "The species was on the verge of extinction.",
+      "Such damage is not invariably permanent.",
+      "The obsolete system was eventually abandoned.",
+      "Robust evidence can substantiate the claim.",
+      "The policy failed to alleviate the problem.",
+      "These factors are distinct but not identical.",
+      "The study encompasses several generations.",
+      "Few scholars would refute this notion."
+    ],
+    "Writing Task 1: data": [
+      "The diagram gives an overview of production.",
+      "Sales rocketed before a sudden slump.",
+      "The figure hovered at roughly one billion.",
+      "Prices dipped to a trough in June.",
+      "The trend was erratic rather than consistent.",
+      "The ratio showed a twofold increase.",
+      "Cars and buses comprise most journeys, respectively.",
+      "The projection predicts growth from now onwards.",
+      "The residential area replaced industrial land.",
+      "Shops were erected on the outskirts.",
+      "The centre was pedestrianised and refurbished.",
+      "Recreational facilities were built in the vicinity."
+    ],
+    "Writing Task 2: essay": [
+      "Undoubtedly, technology has transformed communication.",
+      "Nonetheless, privacy remains a serious concern.",
+      "Additionally, cybercrime is becoming ubiquitous.",
+      "Governments should enforce tougher penalties.",
+      "Rehabilitation may deter theft more than imprisonment.",
+      "Urbanisation often leads to overcrowding.",
+      "Poor sanitation can cause an epidemic.",
+      "Globalisation encourages multinational trade.",
+      "Subsidies could improve the affordability of housing.",
+      "Inequality and discrimination undermine society.",
+      "Schools should nurture numeracy in primary pupils.",
+      "Addiction to gadgets may worsen anxiety.",
+      "Conserving biodiversity protects the ecosystem.",
+      "Longevity affects retirement and taxation.",
+      "I would endorse this initiative."
+    ],
+    "Speaking answers": [
+      "I'm quite outgoing and sociable.",
+      "My brother is humble and considerate.",
+      "She's ambitious but sometimes stubborn.",
+      "I was thrilled and delighted.",
+      "My best friend is witty and talkative.",
+      "I try to be punctual and hardworking.",
+      "We rarely go downtown.",
+      "I prefer a suburban area with good amenities.",
+      "Hiking and sailing are my favourite activities.",
+      "I occasionally bake biscuits at home.",
+      "Marriage is a big celebration in our culture.",
+      "I find my workload fairly straightforward."
+    ]
+  }
+}

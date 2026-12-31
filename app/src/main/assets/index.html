@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<script src="android-bridge.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Listen &amp; Type · Everyday English &amp; IELTS</title>
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--tx:#1d1d1b;--mu:#6b6a63;--ac:#2563eb;--on-ac:#fff1cc;--button:#e6c46b;--button-border:#967423;--button-tx:#2b2415;--focus:#8a671b;--ok:#15803d;--ready:#b45309;--bad:#b91c1c;--bd:#e2e0d8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161616;--card:#202020;--tx:#ecdcb4;--mu:#b1a58a;--ac:#6b9bff;--on-ac:#2b2415;--focus:var(--button);--ok:#4ade80;--ready:#fbbf24;--bad:#f87171;--bd:#333}}
+:root[data-theme="dark"]{--bg:#161616;--card:#202020;--tx:#ecdcb4;--mu:#b1a58a;--ac:#6b9bff;--on-ac:#2b2415;--focus:var(--button);--ok:#4ade80;--ready:#fbbf24;--bad:#f87171;--bd:#333}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:16px}
+h1{font-size:20px;margin:4px 0 12px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(85px,1fr));gap:8px;text-align:center}
+.stats b{display:block;font-size:20px}.stats span{font-size:12px;color:var(--mu)}
+button{font:inherit;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:10px;padding:10px 14px;cursor:pointer}
+button.p{background:var(--button);border-color:var(--button-border);color:var(--button-tx)}
+button.on{outline:2px solid var(--button-border)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input[type=text],textarea{width:100%;font:inherit;font-size:18px;padding:12px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx)}
+textarea{font-size:15px;min-height:90px}
+.res{font-size:19px;line-height:1.9;margin:10px 0}
+.w-ok{color:var(--ok)}.w-miss{color:var(--bad);font-weight:700;text-decoration:underline}.w-extra{color:var(--bad);text-decoration:line-through;opacity:.75}
+.mu{color:var(--mu);font-size:14px}
+.big{text-align:center;padding:24px 8px}
+.tag{display:inline-block;font-size:12px;background:var(--bg);border:1px solid var(--bd);border-radius:20px;padding:1px 10px;margin:2px}
+
+button:disabled{opacity:.5;cursor:default}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+[hidden]{display:none!important}.eyebrow{color:var(--focus);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:28px;margin-bottom:4px}h2{font-size:17px;margin:0}p{margin:8px 0}.heading{margin-bottom:18px}.heading .mu{margin-top:0}
+.progress-head{justify-content:space-between}.progress-head b{font-size:26px}.coverage{height:16px;border-radius:8px;overflow:hidden;display:flex;background:var(--bd);margin:14px 0 8px}.coverage span{transition:width .35s}
+.legend{font-size:13px;gap:16px}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}.unseen{background:var(--bd)}.learning{background:var(--ac)}.mastered{background:var(--ok)}.ready{background:var(--ready)}
+.chart-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}.chart{width:100%;height:auto;display:block;overflow:visible}.chart text{font:11px system-ui;fill:var(--mu)}.chart .grid{stroke:var(--bd)}.chart .coverage-line{fill:none;stroke:var(--ac);stroke-width:2.5}.chart .mastery-line{fill:none;stroke:var(--ok);stroke-width:2.5}.chart .ready-line{fill:none;stroke:var(--ready);stroke-width:2.5}.chart .accuracy-line{fill:none;stroke:var(--ac);stroke-width:2.5}
+#plan{border-left:3px solid var(--focus);padding:8px 12px;background:var(--bg);border-radius:0 8px 8px 0;margin-top:14px;font-size:14px}.tag{padding:3px 10px}.tag small{color:var(--mu)}#saveWarning{color:var(--bad)}
+label{display:block;font-size:14px;margin-bottom:5px}details summary{cursor:pointer;font-weight:600}.storage-note{font-size:12px}.feedback{min-height:22px}#lText{overflow-wrap:anywhere}#ans{font-size:20px}#ans:focus-visible{outline:2px solid color-mix(in srgb,var(--focus) 40%,transparent);outline-offset:2px}.answer-box{position:relative;width:100%}.answer-box input{display:block;width:100%}.answer-overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;border:1px dashed var(--bd);border-radius:10px;background:color-mix(in srgb,var(--card) 85%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);pointer-events:none;text-align:center;color:var(--mu);font-size:14px;line-height:1.4;z-index:2;user-select:none;-webkit-user-select:none}.answer-overlay small{font-size:12px;opacity:.85}@supports not ((backdrop-filter:blur(8px)) or (-webkit-backdrop-filter:blur(8px))){.answer-overlay{background:var(--card)}}#play{border-top:3px solid var(--focus)}
+@media(max-width:580px){main{padding:12px}.card{padding:14px}.chart-grid{grid-template-columns:1fr;gap:12px}.stats b{font-size:19px}.row button{padding:9px 11px}h1{font-size:24px}}
+@media(prefers-reduced-motion:reduce){.coverage span{transition:none}}
+#modeCard p{margin:5px 0}.block-note{border-left:3px solid var(--ready);padding-left:10px}.small{font-size:13px}#modeCard button{font-size:14px}#errorKind{margin-top:8px}#errorKind button{font-size:13px}#blockStatus{font-variant-numeric:tabular-nums}
+
+select{font:inherit;background:var(--bg);color:var(--tx);border:1px solid var(--bd);padding:9px;border-radius:8px;max-width:100%}
+
+details.card{padding:14px 16px}summary.section-summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:26px;font-size:16px;list-style:revert}details.card[open]>summary.section-summary{margin-bottom:14px}.summary-side{margin-left:auto;display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-wrap:wrap}.summary-metric{font-size:14px;color:var(--mu);font-weight:600}.summary-metric b{font-size:22px;color:var(--tx)}.stats-card .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(85px,1fr));gap:8px;text-align:center}.audio-warmup{display:flex;align-items:center;gap:8px;margin:12px 0 0;font-size:14px}.audio-warmup input{width:17px;height:17px;accent-color:var(--focus)}.progress-summary{align-items:center}.progress-content{padding-top:2px}.section-copy{margin:4px 0 12px}.muted-meta{display:none!important}
+
+.playback-indicator{display:inline-flex;align-items:center;gap:8px;padding:6px 11px;border:1px solid var(--bd);border-radius:999px;background:var(--bg);font-size:13px;font-weight:600;color:var(--mu);min-height:34px}
+.playback-indicator[data-state="playing"],.playback-indicator[data-state="starting"],.playback-indicator[data-state="warming"]{color:var(--ac);border-color:var(--ac)}
+.playback-indicator[data-state="finished"]{color:var(--ok);border-color:var(--ok)}
+.playback-indicator[data-state="error"]{color:var(--bad);border-color:var(--bad)}
+.playback-bars{display:inline-flex;align-items:center;gap:2px;height:15px}
+.playback-bars i{display:block;width:3px;height:4px;border-radius:3px;background:currentColor;opacity:.35}
+.playback-indicator[data-state="playing"] .playback-bars i{opacity:1;animation:audioBars .7s ease-in-out infinite alternate}
+.playback-bars i:nth-child(2){animation-delay:.14s}.playback-bars i:nth-child(3){animation-delay:.28s}.playback-bars i:nth-child(4){animation-delay:.42s}
+@keyframes audioBars{from{height:4px}to{height:15px}}
+.visual-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 10px}
+.ring-metric{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;min-width:0}
+.metric-ring{--value:0;width:88px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;position:relative;background:conic-gradient(var(--ac) var(--value),var(--bd) 0)}
+.metric-ring::before{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--card)}
+.metric-ring b{z-index:1;font-size:21px;font-variant-numeric:tabular-nums}
+.accuracy-ring{background:conic-gradient(var(--ok) var(--value),var(--bd) 0)}
+.fluency-ring{background:conic-gradient(var(--ready) var(--value),var(--bd) 0)}
+.ring-metric strong{font-size:13px}.ring-metric small{font-size:11px;color:var(--mu)}
+.attempt-chart{border-top:1px solid var(--bd);padding-top:12px;margin-top:12px}
+.attempt-chart-head{display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.attempt-bars{height:58px;display:flex;align-items:flex-end;justify-content:flex-start;gap:5px;padding:8px 2px 2px;min-width:0}
+.attempt-bar{flex:1;max-width:18px;min-width:5px;border-radius:4px 4px 2px 2px;background:var(--ok);opacity:.9;min-height:8px;transition:height .25s ease}
+.attempt-bar.incorrect{background:var(--bad)}
+.attempt-empty{font-size:12px;color:var(--mu);align-self:center}
+.attempt-legend{display:flex;gap:14px;font-size:11px;color:var(--mu)}
+.attempt-dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px;background:var(--ok)}.attempt-dot.incorrect{background:var(--bad)}
+.chart-grid{margin-top:18px}.chart-grid h2{margin-bottom:7px}.chart{min-height:145px}
+#progressSummary,#completionEstimate,#todaySummary{font-size:13px;margin:5px 0}
+#plan{font-size:13px}
+@media(max-width:580px){.visual-metrics{gap:7px}.metric-ring{width:76px}.metric-ring b{font-size:19px}.playback-indicator{width:100%;justify-content:center}.attempt-bars{gap:3px}}
+@media(prefers-reduced-motion:reduce){.playback-indicator[data-state="playing"] .playback-bars i{animation:none;height:10px}}
+
+.goalbar{position:sticky;top:var(--sb,0px);z-index:20;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:10px 14px;margin-bottom:14px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.goal-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.goal-label{font-weight:700;font-size:14px}
+#goalLeft{font-size:26px;font-variant-numeric:tabular-nums;line-height:1}.goal-top select{margin-left:auto;font-size:13px;padding:4px 6px}
+.goal-track{height:8px;border-radius:6px;background:var(--bd);overflow:hidden;margin:8px 0 5px}
+#goalFill{display:block;height:100%;width:0;background:var(--ac);transition:width .8s linear}
+.goalbar.done #goalFill{background:var(--ok)}.goalbar.done #goalLeft{color:var(--ok)}.goalbar.live #goalFill{background:var(--ready)}
+@media(prefers-reduced-motion:reduce){#goalFill{transition:none}}
+
+.word-help{display:grid;gap:8px;margin:10px 0;padding:10px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--card);font-size:14px}
+.word-help-item{padding-bottom:7px;border-bottom:1px solid var(--bd)}.word-help-item:last-child{padding-bottom:0;border-bottom:0}
+.word-help-item strong{font-size:15px}.word-help-item p{margin:3px 0 0;color:var(--mu);font-size:13px}
+.custom-goal{align-items:center;margin:9px 0 2px;gap:8px}.custom-goal label,.custom-goal .custom-goal-label{margin:0;font-size:13px;font-weight:600}.custom-goal input{width:66px;font-size:15px;padding:7px 8px}.custom-goal .goal-unit{font-weight:400;color:var(--mu)}.voice-profile{max-width:460px}.voice-profile label{margin-bottom:5px}.voice-profile select{width:100%}
+.drag-handle{display:inline-flex;align-items:center;justify-content:center;min-width:28px;min-height:28px;margin-left:10px;border:1px solid var(--bd);border-radius:7px;color:var(--mu);font-size:19px;line-height:1;cursor:grab;touch-action:none;user-select:none;vertical-align:middle}
+.drag-handle:active{cursor:grabbing}.card.dragging{opacity:.55;outline:2px dashed var(--ac);outline-offset:3px}.card.drag-over{border-color:var(--ac)}
+.section-summary{cursor:pointer}
+@media(max-width:580px){.goal-top select{max-width:100%;margin-left:auto}.custom-goal{gap:6px}.custom-goal input{width:62px}}
+</style><link rel="stylesheet" href="ui.css">
+</head><body><main>
+<header class="heading"><h1>🎧 Listen &amp; Type</h1><button type="button" id="themeBtn"></button></header>
+<p id="saveWarning" role="status" hidden></p>
+<div id="goalBar" class="goalbar" role="timer" aria-label="Daily practice countdown">
+  <div class="goal-top"><span class="goal-label">⏱ Today's practice</span><b id="goalLeft">30:00</b><span id="goalSub" class="mu small">left</span>
+    <select id="goalSelect" aria-label="Daily practice goal"><option value="10">10 minutes / day</option><option value="15">15 minutes / day</option><option value="20">20 minutes / day</option><option value="30">30 minutes / day</option><option value="45">45 minutes / day</option><option value="60">1 hour / day</option><option value="90">1.5 hours / day</option><option value="120">2 hours / day</option><option value="custom">Custom…</option></select></div>
+  <div id="customGoalWrap" class="row custom-goal" hidden>
+    <span class="custom-goal-label">Custom goal</span>
+    <label class="goal-unit" for="customGoalHours">Hours</label><input type="number" id="customGoalHours" min="0" max="10" step="1" inputmode="numeric" value="0" aria-label="Goal hours">
+    <label class="goal-unit" for="customGoalMins">Minutes</label><input type="number" id="customGoalMins" min="0" max="59" step="1" inputmode="numeric" value="30" aria-label="Goal minutes">
+    <button id="applyCustomGoal" class="p" type="button">Apply</button><span id="goalCustomStatus" class="mu small" role="status"></span>
+    <span class="mu small">Maximum 10 hours.</span>
+  </div>
+  <div class="goal-track" aria-hidden="true"><span id="goalFill"></span></div>
+  <div id="goalState" class="mu small" role="status" aria-live="polite">Paused · starts when you listen or type</div>
+</div>
+
+<div id="practicePanel">
+<div id="coreMsg" class="mu" role="status"></div>
+<select id="focus" hidden aria-hidden="true"><option value=""></option></select><p id="checkStatus" hidden></p><span id="vocabMsg" hidden></span>
+
+<details class="card" id="play" open><summary class="section-summary">🎧 Listen &amp; type</summary>
+  <div id="empty" class="big" hidden><div id="emptyIcon" style="font-size:34px">🎉</div><p><b id="emptyTitle">Scheduled practice is up to date.</b><br><span class="mu" id="emptyText">Add your own sentences or keep practising your review list.</span></p><button id="more">Practise 5 more sentences</button></div>
+  <div id="quiz">
+    <label for="ans">Your answer</label>
+    <div class="answer-box">
+      <textarea id="ans" rows="1" enterkeyhint="send" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type what you hear…"></textarea>
+    </div>
+    <div class="row" style="margin:10px 0">
+      <button class="p" id="speak" title="Listen (Alt+L)" aria-keyshortcuts="Alt+L">▶ Play</button>
+      <button id="stopSpeak" title="Stop audio" disabled>■ Stop</button>
+      <span class="mu" id="timer"></span><span class="mu" id="vname" hidden aria-hidden="true"></span>
+      <div class="playback-indicator" id="playbackStatus" data-state="idle" role="status" aria-live="polite">
+        <span class="playback-bars" id="playbackBars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span id="playbackText">Ready</span>
+      </div>
+    </div>
+    <div class="row" style="margin-top:10px"><button class="p" id="check">Check (Enter)</button><button id="reveal">I don't know</button></div>
+    <div class="muted-meta" id="meta" hidden></div>
+    <div id="learn" hidden style="background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:12px;margin:8px 0"><div class="mu" id="lStep"></div><div id="lText" style="font-size:22px;font-weight:600;margin:6px 0"></div><div id="lWordHelp" class="word-help" hidden></div><div class="mu feedback" id="lMsg" role="status" aria-live="polite"></div></div>
+    <div id="errorKind" class="row" hidden><span class="mu small">What happened?</span><button id="heardWrong">I misheard it</button><button id="typedWrong">I knew it but mistyped</button></div>
+    <div id="out" hidden>
+      <div class="res" id="diff"></div>
+      <div id="wordHelp" class="word-help" hidden></div>
+      <div id="fb" class="mu" role="status" aria-live="polite"></div>
+      <div class="row" style="margin-top:8px"><button class="p" id="next">Next (Enter)</button></div>
+    </div>
+  </div>
+</details>
+
+<details class="card" id="voiceCard"><summary class="section-summary">Playback settings</summary>
+<div class="voice-profile"><label for="speechVoice">Voice profile</label><select id="speechVoice"><option value="auto">Auto · best available voice</option></select></div>
+<p class="mu small" id="speechStatus" role="status" aria-live="polite">Loading voices…</p>
+<label class="audio-warmup"><input type="checkbox" id="audioWarmup" checked> Bluetooth warm-up <span class="mu">(brief faint hiss before speech)</span></label>
+<label for="audioLead">Wake-up delay</label><select id="audioLead"><option value="800">0.8 s</option><option value="1500">1.5 s</option><option value="2500">2.5 s</option><option value="4000">4 s</option></select>
+</details>
+<details class="card stats-card" id="statsCard" open><summary class="section-summary"><span>Progress dashboard</span><span class="summary-side"><span class="summary-metric">Due <b id="sDueMini">0</b></span><span class="summary-metric">Accuracy <b id="sAccMini">–</b></span><span class="summary-metric">Streak <b id="sStreakMini">0</b></span></span></summary>
+<div class="stats"><div><b id="sDue">0</b><span>due now</span></div><div><b id="sKnown">0</b><span>ready</span></div><div><b id="sAcc">–</b><span>accuracy</span></div><div><b id="sStreak">0</b><span>day streak</span></div><div><b id="sFluency">–</b><span>fluency</span></div></div>
+<div class="visual-metrics">
+  <div class="ring-metric"><div class="metric-ring" id="coverageRing" style="--value:0"><b id="coverageRingPct">0%</b></div><strong>Coverage</strong><small id="coverageRingLabel">0 / 0 words</small></div>
+  <div class="ring-metric"><div class="metric-ring accuracy-ring" id="accuracyRing" style="--value:0"><b id="accuracyRingPct">–</b></div><strong>Recall</strong><small>overall accuracy</small></div>
+  <div class="ring-metric"><div class="metric-ring fluency-ring" id="fluencyRing" style="--value:0"><b id="fluencyRingPct">–</b></div><strong>Fluency</strong><small>secure words</small></div>
+</div>
+<div class="attempt-chart"><div class="attempt-chart-head"><strong>Recent attempts</strong><span class="mu" id="attemptChartLabel">Last 20</span></div><div id="attemptBars" class="attempt-bars" role="img" aria-label="Recent correct and incorrect attempts"><span class="attempt-empty">Your attempts will appear here</span></div><div class="attempt-legend"><span><i class="attempt-dot correct"></i>Correct</span><span><i class="attempt-dot incorrect"></i>Needs review</span></div></div>
+</details>
+
+<details class="card" id="progressCard" open>
+  <summary class="section-summary progress-summary"><span>Vocabulary progress</span><span class="summary-side"><span class="summary-metric" id="progressSummaryShort">0 / 0 tested</span><span class="summary-metric"><b id="coveragePct">0%</b></span></span></summary>
+  <div class="progress-content"><p class="mu" id="progressSummary"></p>
+  <p id="completionEstimate" role="status" aria-live="polite"></p>
+  <select id="dailyMinutes" aria-hidden="true" tabindex="-1" hidden><option value="10">10 minutes / day</option><option value="15">15 minutes / day</option><option value="20">20 minutes / day</option><option value="30">30 minutes / day</option><option value="45">45 minutes / day</option><option value="60">1 hour / day</option><option value="90">1.5 hours / day</option><option value="120">2 hours / day</option></select>
+  <p id="estimateNote" class="mu small" hidden></p>
+  <div id="coverageBar" class="coverage" role="img" aria-label="Vocabulary coverage"><span id="learnedBar" class="mastered"></span><span id="readyBar" class="ready"></span><span id="learningBar" class="learning"></span></div>
+  <div class="row legend"><span><i class="dot mastered"></i><span id="learnedCount">0 retained</span></span><span><i class="dot ready"></i><span id="readyCount">0 ready today</span></span><span><i class="dot learning"></i><span id="learningCount">0 practising</span></span><span><i class="dot unseen"></i><span id="unseenCount">0 untested</span></span></div>
+  <div class="chart-grid"><div><h2 id="progressChartTitle">Vocabulary trend</h2><svg id="progressChart" class="chart" viewBox="0 0 360 160" role="img" aria-label="Daily vocabulary progress"></svg></div><div><h2 id="accuracyChartTitle">Accuracy trend</h2><svg id="accuracyChart" class="chart" viewBox="0 0 360 160" role="img" aria-label="Daily recall accuracy"></svg></div></div>
+  <p class="mu" id="todaySummary" aria-live="polite"></p>
+  <div id="plan"></div>
+</div></details>
+
+<details class="card" id="missCard"><summary class="section-summary">Most missed words</summary><div id="miss" class="mu" style="margin-top:6px">None yet.</div></details>
+
+<details class="card" id="patternsCard"><summary class="section-summary">Your error patterns</summary><div id="pat" class="mu" style="margin-top:6px"></div></details>
+
+<details class="card" id="customCard"><summary class="section-summary">Add your own sentences</summary>
+<p class="mu" style="margin:4px 0 8px">One per line. Optional second hidden sentence: <b>sentence | second sentence</b></p>
+<label for="custom">Sentences to practise</label>
+<textarea id="custom" placeholder="I would like to apply for a scholarship."></textarea>
+<div class="row" style="margin-top:8px"><button id="add">Add</button><button id="export">Back up progress</button><button id="import">Restore backup</button><input id="importFile" type="file" accept="application/json,.json" hidden><button id="reset">Reset all progress</button></div>
+<div class="mu" role="status" id="addmsg" style="margin-top:6px"></div></details>
+
+<details class="card" id="dataCard"><summary class="section-summary"><span id="dataTitle">Your content &amp; profile</span></summary>
+<p class="mu" id="contentSummary"></p><p id="contentWarn" role="alert" style="color:var(--bad)" hidden>Saved content could not be read, so none is loaded. Load your content pack again.</p>
+<div class="row"><button class="p" id="packReplace">Load content pack…</button><button id="packMerge">Add content pack…</button><button id="packExport">Download content pack</button><button id="packClear">Remove content</button><input id="packFile" type="file" accept="application/json,.json" hidden></div>
+<label for="wordsText" style="margin-top:14px">Add your own words</label>
+<p class="mu small" style="margin:0 0 6px">One per line: <b>word | meaning | example sentence | second example</b>. Only the word is required.</p>
+<textarea id="wordsText" placeholder="necessary | needed for a purpose | A clear plan is necessary."></textarea>
+<div class="row" style="margin-top:8px"><button id="wordsAdd">Add words</button><button id="wordsFile">Load words file…</button><button id="sentFile">Load sentences file…</button><button id="wordsClear">Remove my words</button><input id="textFile" type="file" accept=".txt,.tsv,.csv,text/plain" hidden></div>
+<div class="mu" role="status" id="dataMsg" style="margin-top:6px"></div>
+<p class="mu small">Progress backups and content packs are separate.</p></details>
+</div>
+
+</main>
+<script>
+// ── Content store: all lesson data lives in this browser's localStorage, never in this file ──
+const CK='listen-type-content-v1',WORD_RE=/^[a-z][a-z']{0,39}$/;
+let PACK=null,BASE=[],TW=Object.create(null),IELTS_PAIRS=[],WORD_LESSONS=[],TENSE_LESSONS=[],REPORTED_LESSONS=[],STUDY_UNITS=[],CONTEXT_LESSON=null,WORD_CLUSTERS={},contentBlocked=false;
+const emptyPack=()=>({format:'listen-type-content',version:1,sentences:[],twins:{},ladder:[],ielts:[],words:[],tenses:[],reported:[],study:[],context:null,clusters:{},vocab:[],modules:{}});
+const isObj=x=>x&&typeof x==='object'&&!Array.isArray(x);
+const str=(x,max=2000)=>typeof x==='string'?x.trim().slice(0,max):'';
+// Word meanings and examples are loaded only from the external JSON content pack.
+function normalizePack(raw){
+ if(!isObj(raw))throw new Error('Not a content pack.');
+ if(raw.format&&raw.format!=='listen-type-content')throw new Error('Choose a Listen & Type content pack.');
+ const p=emptyPack(),arr=k=>Array.isArray(raw[k])?raw[k]:[];
+ p.sentences=[...new Set(arr('sentences').map(s=>str(s,400)).filter(Boolean))];
+ if(isObj(raw.twins))for(const [k,v] of Object.entries(raw.twins)){const a=str(k,400),b=str(v,400);if(a&&b)p.twins[a]=b}
+ for(const key of ['ladder','ielts'])p[key]=arr(key).map(x=>Array.isArray(x)?[str(x[0],400),str(x[1],400)]:null).filter(x=>x&&x[0]&&x[1]);
+ p.words=arr('words').map(x=>Array.isArray(x)?[str(x[0],40).toLowerCase(),str(x[1],300),str(x[2],400),str(x[3],400),['core','listening','trends','topics','mine'].includes(x[4])?x[4]:'mine']:null).filter(x=>x&&WORD_RE.test(x[0]));
+ p.tenses=arr('tenses').map(x=>Array.isArray(x)?[str(x[0],200),str(x[1],400),str(x[2],400)]:null).filter(x=>x&&x[1]);
+ p.reported=arr('reported').map(x=>Array.isArray(x)?[str(x[0],200),str(x[1],400),str(x[2],400),str(x[3],400)]:null).filter(x=>x&&x[1]&&x[2]);
+ p.study=arr('study').map(u=>{if(!isObj(u))return null;const w=str(u.word,40).toLowerCase();if(!WORD_RE.test(w))return null;const o={word:w,title:str(u.title,200)||'Lesson · '+w,meaning:str(u.meaning,400)||'Recall this word.',example:str(u.example,400)||'Practise the spelling of '+w+'.',pattern:str(u.pattern,400)||str(u.example,400)||'Practise the spelling of '+w+'.',prompt:str(u.prompt,400)||'Use this word in a sentence of your own.'};if(str(u.parts,200))o.parts=str(u.parts,200);return o}).filter(Boolean);
+ if(isObj(raw.context)&&str(raw.context.text,6000)&&Array.isArray(raw.context.ideas))p.context={text:str(raw.context.text,6000),ideas:raw.context.ideas.map(i=>str(i,400)).filter(Boolean)};
+ if(isObj(raw.clusters))for(const [k,v] of Object.entries(raw.clusters))if(Array.isArray(v))p.clusters[str(k,60)]=v.map(w=>str(w,40).toLowerCase()).filter(Boolean);
+ if(isObj(raw.modules))for(const [k,v] of Object.entries(raw.modules))if(Array.isArray(v))p.modules[str(k,60)]=v.map(s=>str(s,400)).filter(Boolean);
+ p.vocab=[...new Set(arr('vocab').map(w=>str(w,40).toLowerCase()).filter(w=>/^[a-z][a-z' -]*$/.test(w)))];
+ return p;
+}
+function mergePacks(a,b){
+ const m=emptyPack();m.modules={...a.modules,...b.modules};const uniq=(list,key)=>{const seen=new Map();list.forEach(x=>seen.set(key(x),x));return [...seen.values()]};
+ m.sentences=[...new Set([...a.sentences,...b.sentences])];m.twins=Object.assign({},a.twins,b.twins);
+ m.ladder=uniq([...a.ladder,...b.ladder],x=>x[0]);m.ielts=uniq([...a.ielts,...b.ielts],x=>x[0]);
+ m.words=uniq([...a.words,...b.words],x=>x[0]);m.tenses=uniq([...a.tenses,...b.tenses],x=>x[1]);m.reported=uniq([...a.reported,...b.reported],x=>x[1]);
+ m.study=uniq([...a.study,...b.study],x=>x.word);m.context=b.context||a.context;m.vocab=[...new Set([...a.vocab,...b.vocab])];
+ for(const src of [a,b])for(const [k,v] of Object.entries(src.clusters))m.clusters[k]=[...new Set([...(m.clusters[k]||[]),...v])];
+ return m;
+}
+function applyContent(pack){
+ PACK=pack;const seen=new Set();BASE=[];TW=Object.create(null);
+ const add=(s,t)=>{if(!s)return;if(!seen.has(s)){seen.add(s);BASE.push(s)}if(t)TW[s]=t};
+ pack.sentences.forEach(s=>add(s,pack.twins[s]));pack.ladder.forEach(([s,t])=>add(s,t));pack.ielts.forEach(([s,t])=>add(s,t));
+ pack.words.forEach(([,,s,t])=>add(s,t));pack.tenses.forEach(([,s])=>add(s));pack.reported.forEach(([,s,t])=>add(s,t));
+ IELTS_PAIRS=pack.ielts;WORD_LESSONS=pack.words;TENSE_LESSONS=pack.tenses;REPORTED_LESSONS=pack.reported;STUDY_UNITS=pack.study;CONTEXT_LESSON=pack.context;WORD_CLUSTERS=pack.clusters;
+ Object.values(pack.modules||{}).flat().forEach(s=>add(s));
+ const sel=document.getElementById('focus');
+ sel.replaceChildren(new Option('All modules',''),...Object.keys(pack.modules||{}).map(k=>new Option(k,k)));
+ try{const f=localStorage.getItem('listen-type-focus');sel.value=pack.modules?.[f]?f:''}catch(e){}
+ sel.onchange=()=>{try{localStorage.setItem('listen-type-focus',sel.value)}catch(e){}cancelCheck();show()};
+}
+function saveContent(){
+ try{localStorage.setItem(CK,JSON.stringify(PACK));contentBlocked=false;return true}
+ catch(e){return false}
+}
+function loadContent(){
+ let raw=null;
+ try{raw=localStorage.getItem(CK)}catch(e){}
+ if(!raw){applyContent(emptyPack());return}
+ try{applyContent(normalizePack(JSON.parse(raw)))}
+ catch(e){applyContent(emptyPack());contentBlocked=true}
+}
+loadContent();
+const contentCount=()=>BASE.length+STUDY_UNITS.length+WORD_LESSONS.length;
+const STUDY_GAPS=[1,3,7,14,30],STUDY_DAY=86400000,ROUTINE_IDS=['routineRead','routineRecall','routineWords','routineWrite','routineEdit'];
+const STUDY_ROUTES=['meaning','context','letters','recognition'];
+const emptyStudy=()=>({tab:'practice',index:0,target:null,route:'meaning',focus:'polish',recent:[],phase:'learn',answer:'',drafts:Object.create(null),reviews:Object.create(null),result:null,contextDraft:'',contextMode:'full',contextWins:0,contextRated:false,contextHistory:[],passageVisible:true,contextCompared:false,routineDay:-1,routine:[]});
+const INT=[1,3,7,14,30],FAST=[2,10,60,240,1440,4320,10080,20160,43200],MIN=60000,NEWMAX=20,K='listen-type-v1';
+// New first: introduce new items; review only mistakes until everything has been seen.
+let mode='review',turn=0,lesson=[];
+let newFirst=false;
+const errorCard=c=>!!(c.pending??c.box===0);
+const newPending=()=>newFirst&&untriedWords().length>0;
+const $=id=>document.getElementById(id);
+let tzMs=new Date().getTimezoneOffset()*60000,tzAt=Date.now();
+const today=()=>{const n=Date.now();if(n-tzAt>60000){tzMs=new Date().getTimezoneOffset()*60000;tzAt=n}return Math.floor((n-tzMs)/86400000)};
+const norm=w=>w.toLowerCase().replace(/[’‘]/g,"'").replace(/[^a-z0-9']/g,'');
+const variants={favourite:'favorite',favourites:'favorites',colour:'color',colours:'colors',organise:'organize',organised:'organized',organisation:'organization',behaviour:'behavior',centre:'center',centres:'centers',travelling:'traveling',travelled:'traveled',labour:'labor',summarise:'summarize',summarised:'summarized',recognise:'recognize',recognised:'recognized',analyse:'analyze',analysed:'analyzed',programme:'program',programmes:'programs',practise:'practice'};
+const canonical=w=>Object.hasOwn(variants,norm(w))?variants[norm(w)]:norm(w);
+const wordCache=new Map();
+const words=t=>{let r=wordCache.get(t);if(!r){r=t.trim().split(/\s+/).map(canonical).filter(Boolean);if(wordCache.size>9000)wordCache.clear();wordCache.set(t,r)}return r};
+const uniqueWords=t=>[...new Set(words(t))];
+// How well a word is encoded in the learner's memory (0 = unknown, 1 = mastered).
+// Combines accuracy, consecutive recall streak, delayed recall, and typing speed.
+function wordFamiliarity(w){
+  const p=S.words[w];if(!p||!p.attempts)return 0;
+  if(learned(p))return 1.0;if(ready(p))return 0.88;
+  const accuracy=p.correct/Math.max(1,p.attempts);
+  const runScore=Math.min(1,p.run/4);
+  const delayScore=Math.min(1,(p.delayed||0)/2);
+  // Typing speed: <1.8s/word indicates automatic procedural motor recall
+  const speedScore=p.typingSpeed!=null?Math.max(0,Math.min(1,1-(p.typingSpeed-1.2)/4)):0.4;
+  return Math.min(0.8,accuracy*0.35+runScore*0.3+delayScore*0.15+speedScore*0.2);
+}
+// Determines if a word is securely stored in procedural / long-term memory ("in the brain")
+function wordInBrain(w){
+  const p=S.words[w];if(!p||!p.attempts)return false;
+  return learned(p)||(p.run>=2&&p.correct/p.attempts>=0.75&&(p.typingSpeed==null||p.typingSpeed<=3.2));
+}
+// Bonus for an unknown word whose semantic neighbours are already known.
+// Knowing related words in an IELTS cluster primes mental recall (e.g. evidence -> hypothesis, empirical, validity).
+function clusterBonus(w){
+  let bonus=0;
+  for(const cw of Object.values(WORD_CLUSTERS)){
+    if(!cw.includes(w))continue;
+    const known=cw.filter(c=>c!==w&&(wordInBrain(c)||wordFamiliarity(c)>0.3)).length;
+    if(known>0)bonus=Math.max(bonus,Math.min(1,known/2.5));
+  }
+  return bonus;
+}
+// Get words that are primed to be learned easily next because their cluster brothers are already in the brain
+function getPrimedWords(limit=8){
+  const knownInBrain=new Set(Object.keys(S.words).filter(wordInBrain));
+  const primedMap=new Map();
+  for(const [clusterName,clusterWords] of Object.entries(WORD_CLUSTERS)){
+    const brainBrothers=clusterWords.filter(w=>knownInBrain.has(w));
+    if(brainBrothers.length>0){
+      clusterWords.forEach(w=>{
+        if(!knownInBrain.has(w)&&(!S.words[w]||S.words[w].attempts===0)){
+          if(!primedMap.has(w)||primedMap.get(w).strength<brainBrothers.length){
+            primedMap.set(w,{word:w,cluster:clusterName,via:brainBrothers[0],strength:brainBrothers.length});
+          }
+        }
+      });
+    }
+  }
+  return [...primedMap.values()].sort((a,b)=>b.strength-a.strength).slice(0,limit);
+}
+// Scaffolding details for current sentence
+function getSentenceBrainScaffolding(s){
+  if(!s)return null;
+  const ws=uniqueWords(s),total=ws.length;if(!total)return null;
+  const known=ws.filter(w=>wordFamiliarity(w)>=0.25);
+  const newWords=ws.filter(w=>wordFamiliarity(w)<0.25);
+  const primed=newWords.filter(w=>clusterBonus(w)>0.2);
+  const pct=Math.round((known.length/Math.max(1,total))*100);
+  return {total,knownCount:known.length,newCount:newWords.length,newWords,primed,pct};
+}
+// Sentence learnability score — higher = easier to learn next.
+// Implements i+1 scaffolding: mostly known words, 1-2 new words, semantic links.
+let triedCount=null;
+function sentenceLearnability(s){
+  const ws=uniqueWords(s),total=ws.length;if(!total)return 0;
+  const knownCount=ws.filter(w=>wordFamiliarity(w)>=0.25).length;
+  const newWords=ws.filter(w=>wordFamiliarity(w)<0.25);
+  const newCount=newWords.length;
+  const totalKnown=triedCount??Object.values(S.words).filter(p=>p.attempts>0).length;
+
+  // Cold start (beginner): strictly prioritize small, foundation sentences
+  if(totalKnown<10){
+    return (100/(1+total))+(total<=5?40:total<=8?20:-30)-(newCount>3?(newCount-3)*20:0);
+  }
+
+  const knownRatio=knownCount/total;
+  const unknownRatio=newCount/total;
+
+  // Cognitive overload protection: if >35% words are unknown or >2 new words, penalize
+  let overloadPenalty=0;
+  if(unknownRatio>0.35) overloadPenalty+=(unknownRatio-0.35)*100;
+  if(newCount>2) overloadPenalty+=(newCount-2)*20;
+
+  // i+1 sweet spot: 1 new word = ideal (+30), 2 new words = good (+18), 0 new words = review reinforcement (+10)
+  const iPlusOneBonus=newCount===1?30:newCount===2?18:newCount===0?10:0;
+
+  // Semantic association bonus: new words related to words already in the brain
+  const clusterB=newWords.reduce((sum,w)=>sum+clusterBonus(w),0);
+
+  // Length bonus: manageable short sentences first
+  const lengthScore=total<=6?15:total<=9?10:total<=13?3:-12;
+
+  return (knownRatio*55)+iPlusOneBonus+(clusterB*20)+lengthScore-overloadPenalty;
+}
+const emptyState=()=>({cards:Object.create(null),custom:[],miss:Object.create(null),seen:Object.create(null),tw:Object.create(null),hit:Object.create(null),pairs:Object.create(null),ety:Object.create(null),words:Object.create(null),history:Object.create(null),recent:[],intensive:false,dailyMinutes:30,focus:{day:-1,sec:0},trace:[],active:null,challenge:null,blockUntil:0,listening:{attempts:0,correct:0},causes:{hearing:0,typing:0},study:emptyStudy(),streak:0,last:-1,day:-1,newDone:0,sinceFix:0,reviewStreak:0,ok:0,tot:0});
+let S;
+function validateState(data){
+ if(!data||typeof data!=='object'||Array.isArray(data))throw new Error('Invalid progress data.');
+ const state=Object.assign(Object.create(null),emptyState(),data);
+ for(const key of ['cards','miss','seen','tw','hit','pairs','ety','words','history']){
+  if(!state[key]||typeof state[key]!=='object'||Array.isArray(state[key]))throw new Error('Invalid '+key+' data.');
+  state[key]=Object.assign(Object.create(null),state[key]);
+ }
+ if(!Array.isArray(state.recent)||state.recent.length>20||state.recent.some(n=>n!==0&&n!==1))throw new Error('Invalid recent recall data.');
+ if(!Array.isArray(state.custom)||state.custom.some(x=>typeof x!=='string')||Object.values(state.tw).some(x=>typeof x!=='string'))throw new Error('Invalid sentences.');
+ for(const key of ['streak','last','day','newDone','sinceFix','ok','tot'])if(!Number.isFinite(state[key]))throw new Error('Invalid totals.');
+ if(typeof state.intensive!=='boolean'||!Array.isArray(state.trace)||state.trace.length>200||!Number.isFinite(state.blockUntil))throw new Error('Invalid practice settings.');
+ if(!Number.isInteger(state.dailyMinutes)||state.dailyMinutes<1||state.dailyMinutes>600)throw new Error('Invalid daily practice time.');
+ if(!state.focus||typeof state.focus!=='object'||!Number.isFinite(state.focus.day)||!Number.isFinite(state.focus.sec)||state.focus.sec<0)throw new Error('Invalid daily practice timer.');
+ if(!Number.isInteger(state.reviewStreak)||state.reviewStreak<0||state.reviewStreak>2)throw new Error('Invalid practice balance.');
+ if(state.challenge!==null&&(!state.challenge||!Number.isInteger(state.challenge.left)||state.challenge.left<1||state.challenge.left>5||!Number.isInteger(state.challenge.done)||state.challenge.done<0||state.challenge.done+state.challenge.left!==5||!Number.isInteger(state.challenge.correct)||state.challenge.correct<0||state.challenge.correct>state.challenge.done||!Array.isArray(state.challenge.used)||state.challenge.used.some(t=>typeof t!=='string')))throw new Error('Invalid listening check.');
+ for(const row of state.trace)if(!row||['at','covered','ready','learned','accuracy'].some(k=>!Number.isFinite(row[k])||row[k]<0))throw new Error('Invalid live progress.');
+ for(const row of state.trace)if((row.seconds!==undefined||row.newWords!==undefined)&&(!Number.isFinite(row.seconds)||row.seconds<1||row.seconds>300||!Number.isInteger(row.newWords)||row.newWords<0))throw new Error('Invalid practice pace.');
+ for(const key of ['listening','causes']){const fields=key==='listening'?['attempts','correct']:['hearing','typing'];if(!state[key]||fields.some(k=>!Number.isFinite(state[key][k])||state[key][k]<0))throw new Error('Invalid listening progress.')}
+ for(const c of Object.values(state.cards))if(!c||!Number.isFinite(c.box)||c.box<0||c.box>5||!Number.isFinite(c.due))throw new Error('Invalid review schedule.');
+ for(const key of ['miss','hit','ety','pairs'])if(Object.values(state[key]).some(n=>!Number.isFinite(n)||n<0))throw new Error('Invalid counts.');
+ for(const w of Object.values(state.words))if(!w||['attempts','correct','run','days'].some(k=>!Number.isFinite(w[k])||w[k]<0)||!(w.lastDay===null||Number.isFinite(w.lastDay)))throw new Error('Invalid word progress.');
+ for(const w of Object.values(state.words)){w.delayed??=0;w.lastRecall??=null;w.contexts??=[];w.nextDue??=null;w.reviewLevel??=0;if(w.typingSpeed!==undefined&&(!Number.isFinite(w.typingSpeed)||w.typingSpeed<=0))w.typingSpeed=null;if(!Number.isFinite(w.delayed)||w.delayed<0||!Array.isArray(w.contexts)||w.contexts.some(t=>typeof t!=='string')||![w.lastRecall,w.nextDue].every(t=>t===null||Number.isFinite(t))||!Number.isInteger(w.reviewLevel)||w.reviewLevel<0||w.reviewLevel>=FAST.length)throw new Error('Invalid spaced word progress.')}
+ for(const c of Object.values(state.cards))if((c.fastDue!==undefined&&!Number.isFinite(c.fastDue))||(c.fastLevel!==undefined&&(!Number.isInteger(c.fastLevel)||c.fastLevel<0||c.fastLevel>=FAST.length)))throw new Error('Invalid intensive review schedule.');
+ for(const h of Object.values(state.history))if(!h||['attempts','correct','covered','learned','typed','seconds'].some(k=>!Number.isFinite(h[k])||h[k]<0))throw new Error('Invalid chart history.');
+ for(const h of Object.values(state.history)){h.ready??=0;if(!Number.isFinite(h.ready)||h.ready<0)throw new Error('Invalid readiness history.')}
+ state.study=validateStudy(state.study);
+ return state;
+}
+function validateStudy(data){
+ const fail=()=>{throw new Error('Invalid learning-system progress.')},isObject=x=>x&&typeof x==='object'&&!Array.isArray(x),isText=(x,max=10000)=>typeof x==='string'&&x.length<=max;
+ if(!isObject(data))fail();const s=Object.assign(emptyStudy(),data);
+ const isWord=w=>typeof w==='string'&&/^[a-z][a-z']{0,39}$/.test(w);
+ if((s.target!==null&&!isWord(s.target))||!STUDY_ROUTES.includes(s.route)||!['polish','balanced'].includes(s.focus))fail();
+ if(!Array.isArray(s.recent)||s.recent.length>20||s.recent.some(n=>n!==0&&n!==1))fail();
+ if(!['full','short'].includes(s.contextMode)||!Number.isInteger(s.contextWins)||s.contextWins<0||typeof s.contextRated!=='boolean'||!Array.isArray(s.contextHistory))fail();
+ for(const item of s.contextHistory)if(!isObject(item)||!isText(item.draft)||!['full','short'].includes(item.mode)||!Number.isFinite(item.at)||!(item.ok===null||typeof item.ok==='boolean'))fail();
+ if(!['practice','study'].includes(s.tab)||!Number.isInteger(s.index)||s.index<0||!['learn','recall','checked'].includes(s.phase)||!isText(s.answer,200)||!isText(s.contextDraft)||typeof s.passageVisible!=='boolean'||typeof s.contextCompared!=='boolean'||!Number.isInteger(s.routineDay)||!Array.isArray(s.routine)||s.routine.some(id=>!ROUTINE_IDS.includes(id)))fail();
+ if(!isObject(s.drafts)||!isObject(s.reviews))fail();
+ s.drafts=Object.assign(Object.create(null),s.drafts);s.reviews=Object.assign(Object.create(null),s.reviews);
+ for(const [key,draft] of Object.entries(s.drafts))if(!isWord(key)||!isText(draft))fail();
+ for(const [key,r] of Object.entries(s.reviews)){
+  if(!isWord(key)||!isObject(r)||['attempts','correct','level','delayedCorrect'].some(k=>!Number.isInteger(r[k])||r[k]<0)||r.correct>r.attempts||r.delayedCorrect>r.correct||r.level>=STUDY_GAPS.length||!Number.isFinite(r.due)||!Number.isFinite(r.last))fail();
+  r.recent??=[];r.routes??=Object.create(null);r.nextRoute??='meaning';r.supportCorrect??=0;r.failures??=0;r.switches??=0;r.lastSwitch??=0;
+  r.lastExposure??=r.last;r.independentRun??=0;
+  if(!Array.isArray(r.recent)||r.recent.length>6||r.recent.some(n=>n!==0&&n!==1)||!isObject(r.routes)||!STUDY_ROUTES.includes(r.nextRoute)||['supportCorrect','failures','switches','lastSwitch','independentRun'].some(k=>!Number.isInteger(r[k])||r[k]<0)||!Number.isFinite(r.lastExposure))fail();
+  r.routes=Object.assign(Object.create(null),r.routes);for(const [route,v] of Object.entries(r.routes))if(!STUDY_ROUTES.includes(route)||!isObject(v)||['attempts','correct','streak'].some(k=>!Number.isInteger(v[k])||v[k]<0)||v.correct>v.attempts)fail();
+ }
+ if(s.result!==null){s.result.scaffolded??=false;if(typeof s.result.scaffolded!=='boolean')fail()}
+ if(s.result!==null&&(!isObject(s.result)||['ok','counted','revealed'].some(k=>typeof s.result[k]!=='boolean')))fail();
+ if((s.phase==='checked')!==(s.result!==null))fail();return s;
+}
+function load(){
+ try{const raw=localStorage.getItem(K);S=raw?validateState(JSON.parse(raw)):emptyState();S.intensive=false;S.challenge=null;if(S.active&&(S.active.learn||S.active.drill||S.active.prac?.isCheck))S.active=null}
+ catch(e){S=emptyState();$('saveWarning').hidden=false;$('saveWarning').textContent='Saved progress could not be read. The stored data has been kept; export it before resetting.';storageBlocked=true}
+ // Old records prove exposure only. Retain the old reviews without claiming word mastery.
+ Object.keys(S.seen).forEach(w=>{const key=canonical(w);if(key&&!S.words[key])S.words[key]={attempts:0,correct:0,run:0,days:0,lastDay:null}});
+}
+let storageBlocked=false,sessionReady=false;
+function save(){
+ if(storageBlocked)return;
+ if(sessionReady)S.active=captureSession();
+ try{localStorage.setItem(K,JSON.stringify(S));$('saveWarning').hidden=true}
+ catch(e){$('saveWarning').hidden=false;$('saveWarning').textContent='This browser could not save your progress. Use Back up progress before closing this page.'}
+}
+load();
+const all=()=>[...new Set(BASE.concat(S.custom))];
+const twin=s=>(Object.hasOwn(TW,s)?TW[s]:null)||S.tw[s]||null;
+const COMMON=new Set('a an the i we you he she it they me us him her them my your our their his its this that these those there here to of in on at by for from with about into over up out and or but if so as than then is am are was were be been being do does did done have has had will would can could should may might must not no yes go get got what who when where why how which all some any one two very just also more most'.split(' '));
+const vocabulary=()=>[...new Set(all().concat(all().map(twin).filter(Boolean),PACK?.vocab||[]).flatMap(uniqueWords))].filter(w=>/^[a-z][a-z'’-]+$/i.test(w)&&!COMMON.has(w));
+const untriedWords=()=>vocabulary().filter(w=>!S.words[w]?.attempts);
+const learned=w=>!!w&&w.run>=5&&w.days>=3;
+const ready=w=>!!w&&w.run>=3&&(w.delayed||0)>=2&&(w.contexts||[]).length>=2;
+const practiceBank=()=>S.intensive?[...new Set(all().flatMap(t=>[t,twin(t)]).filter(Boolean))]:all();
+const isDue=(t,c)=>S.intensive?(Number.isFinite(c.fastDue)?c.fastDue<=Date.now():c.due<=today()||weak(t)>0):c.due<=today();
+function coverage(){const ws=vocabulary();let covered=0,mastered=0,prepared=0;ws.forEach(w=>{const p=S.words[w];if(p?.attempts>0)covered++;if(learned(p))mastered++;else if(ready(p))prepared++});return{total:ws.length,covered,mastered,prepared}}
+function dayReset(){const d=today();if(S.day!==d){S.day=d;S.newDone=0}return d}
+function dayRecord(){const d=dayReset();return S.history[d]||(S.history[d]={attempts:0,correct:0,covered:0,learned:0,ready:0,typed:0,seconds:0})}
+function snapshot(){const c=coverage(),h=dayRecord();h.covered=c.covered;h.learned=c.mastered;h.ready=c.prepared}
+let cur=null,learn=null,drill=null,prac=null,slow=false,answered=false,retype=false,extra=0,sinceDrill=0,t0=0,tick=null,audioTimer=null,played=0,usedSlow=false,lastError=null;
+const recentAccuracy=()=>S.recent.length?S.recent.reduce((n,x)=>n+x,0)/S.recent.length:S.tot?S.ok/S.tot:0;
+const weak=s=>uniqueWords(s).reduce((n,w)=>n+(S.miss[w]||0),0);
+const iv=(box,s)=>Math.max(1,Math.round(INT[Math.max(0,Math.min(4,box-1))]/(1+weak(s)/4)));
+// Core set: a small set of sentences (with partners) covering every word of 6+ letters, most useful first.
+const stem=w=>w.length>4?w.replace(/(ing|ed|es|s)$/,'').replace(/e$/,''):w;
+function coreSet(bank){
+ const units=bank.map(s=>({s,w:new Set(uniqueWords(s+' '+(twin(s)||'')).filter(w=>w.length>=6).map(stem))}));
+ const done=new Set(),core=new Set();
+ for(;;){let best=null,top=0;
+  for(const u of units){if(core.has(u.s))continue;let n=0;for(const w of u.w)if(!done.has(w))n++;const score=n/Math.sqrt(uniqueWords(u.s).length);if(score>top){top=score;best=u}}
+  if(!best)return core;core.add(best.s);best.w.forEach(w=>done.add(w));}
+}
+let coreKey='',CORE=new Set();
+function core(){const key=all().join('|');if(key!==coreKey){coreKey=key;CORE=coreSet(all())}return CORE}
+// Core sentences come first. The others stay and unlock when the core is finished.
+function freshPractice(){dayReset();const c=core(),f=practiceBank().filter(s=>!S.cards[s]),list=[...c],i=list.findIndex(s=>!S.cards[s]),end=i<150?150:i<250?250:list.length,stage=new Set(list.slice(0,end)),first=i<0?[]:f.filter(s=>stage.has(s));return first.length?first:f}
+function coreStatus(){const c=core(),n=[...c].filter(s=>S.cards[s]).length;$('coreMsg').textContent=!c.size?'':n>=c.size?'Core sentences completed. Extra sentences are open.':n+' / '+c.size+' core sentences completed.'}
+// Words skipped in fill-in steps until the learner gets one wrong.
+const needsBlank=w=>S.miss[w]>0||(!COMMON.has(w)&&!S.seen[w]&&!(S.words[w]?.run>=2));
+const noteMiss=w=>{S.miss[w]=(S.miss[w]||0)+1;S.hit[w]=0};
+// Small words: a slip is shown but never scheduled for repair.
+const EASY=new Set('a an the to go by in on at of is am are be do my me we us i it he so no up if or as and but for was has had'.split(' '));
+const forgive=r=>!r.ok&&!r.extra&&r.missed.length&&r.missed.every(w=>EASY.has(w))?{...r,ok:true,slip:true,missed:[],pairs:[]}:r;
+// New sentences that teach more unseen words come first (capped so they stay manageable).
+const newGain=s=>Math.min(4,uniqueWords(s).filter(w=>w.length>3&&!S.words[w]?.attempts).length);
+function spellNew(){const fam=knownFamilies(),left=untriedWords().map(w=>[w,wordLoad(w,fam)+(w.length<=3?9:0)]).sort((a,b)=>a[1]-b[1]).map(x=>x[0]);
+ if(!left.length){$('vocabMsg').textContent='Every word has been tried.';return}
+ const seed=left[0],kin=left.filter(w=>w===seed||(family(seed)&&family(w)===family(seed))||themes().some(c=>c.includes(seed)&&c.includes(w))),list=[];
+ for(const w of [...kin,...left]){if(list.length===10)break;if(!list.includes(w)&&!list.some(x=>x.length>3&&lev(x,w)<=2))list.push(w)}
+ $('vocabMsg').textContent='';cancelCheck();sinceDrill=0;startDrill(list);$('meta').textContent='New words · '+left.length.toLocaleString()+' left · '+Math.ceil(left.length/10)+' sets to finish';$('play').open=true;save()}
+// ── Adaptive difficulty ──
+const TRICKY=/(.)\1|ough|augh|tion|sion|cious|tious|ance|ence|ible|able|ei|ie|ph|sch|^kn|^wr|mb$|que/;
+const FAMILY=/(tion|sion|ment|ance|ence|ity|ive|ous|able|ible|al|ful|ness|ly|er)$/;
+const family=w=>w.length>5?(w.match(FAMILY)||[])[0]:undefined;
+function knownFamilies(){return new Set(Object.keys(S.words).filter(wordInBrain).map(family).filter(Boolean))}
+function wordLoad(w,fam=knownFamilies()){
+ if(EASY.has(w)||w.length<=3)return .1;
+ let d=Math.min(1,w.length/10)+(TRICKY.test(w)?.25:0)+Math.min(.6,(S.miss[w]||0)*.2);
+ d*=1-.85*wordFamiliarity(w);
+ if(family(w)&&fam.has(family(w)))d*=.8;
+ return d*(1-.25*clusterBonus(w));
+}
+const load_=(s,fam)=>uniqueWords(s).reduce((n,w)=>n+wordLoad(w,fam),0)+words(s).length*.12;
+// Comfortable difficulty: rises slowly with success, drops fast after mistakes.
+const targetLoad=()=>S.recent.reduce((t,ok)=>Math.max(1.2,Math.min(6,t+(ok?.15:-.85))),2.5);
+const themes=()=>Object.entries(WORD_CLUSTERS).filter(([k])=>!/verbs|linkers|qualifiers|trends|data/.test(k)).map(e=>e[1]);
+const needsLook=w=>!S.words[w]?.attempts&&!S.seen[w];
+const linked=(a,b)=>{const x=uniqueWords(a).filter(w=>w.length>3),y=new Set(uniqueWords(b).filter(w=>w.length>3));return themes().some(c=>x.some(w=>c.includes(w))&&c.some(w=>y.has(w)))};
+function fit(s,target,fam){
+ const d=load_(s,fam)-target;
+ return -(d>0?d*2:-d*.6)-Math.max(0,words(s).length-6-target)*.8;
+}
+const FIX_EVERY=5;
+function pick(){
+ const fresh=freshPractice(),target=targetLoad(),fam=knownFamilies();
+ const best=(list,score)=>list.map(s=>[s,score(s)]).sort((a,b)=>b[1]-a[1])[0]?.[0]||null;
+ // New sentences come first. Until then, only one due mistake returns after every FIX_EVERY new sentences.
+ if(fresh.length&&S.sinceFix>=FIX_EVERY){
+  const wrong=Object.keys(S.cards).filter(t=>t!==cur&&errorCard(S.cards[t])&&isDue(t,S.cards[t]));
+  if(wrong.length){S.sinceFix=0;return best(wrong,s=>fit(s,target,fam)+Math.min(1,weak(s)*.15))}
+ }
+ if(fresh.length){const c=core(),prev=cur;
+  let pool=practiceBank().filter(s=>!S.cards[s]);const mod=PACK.modules?.[$('focus').value];
+  if(mod){const m=pool.filter(s=>mod.includes(s));if(m.length)pool=m}
+  return best(pool,s=>fit(s,target,fam)+Math.min(3,newGain(s))*.3+(c.has(s)?.3:0)+(weak(s)?.4:0)+(prev&&linked(prev,s)?.6:0))}
+ // Reviews: the most comfortable one first, with a small push for weak words.
+ const due=Object.keys(S.cards).filter(t=>isDue(t,S.cards[t]));
+ const late=s=>Math.min(6,Math.max(0,Date.now()-(S.cards[s].fastDue??S.cards[s].due*864e5))/216e5);
+ return best(due,s=>fit(s,target,fam)+Math.min(1,weak(s)*.15)+late(s));
+}
+function scheduleCard(t,ok,isNew=false){
+ const old=S.cards[t],c=old||{box:0,due:today()},early=S.intensive&&old&&Number.isFinite(old.fastDue)&&old.fastDue>Date.now();
+ if(!early||!ok){c.box=ok?(isNew?1:Math.min(c.box+1,5)):0;c.due=today()+(ok?iv(c.box,t):1)}
+ if(!ok)c.failed=1;c.pending=ok?0:1;
+ if(S.intensive){
+  if(!ok){c.fastLevel=0;c.fastDue=Date.now()+FAST[0]*MIN}
+  else if(!early){const L=c.fastLevel??-1;c.fastLevel=Math.min(FAST.length-1,c.failed?(isNew?1:L+2):isNew?4:Math.max(4,L+1));c.fastDue=Date.now()+FAST[c.fastLevel]*MIN}
+ }
+ c.lastAttempt=Date.now();S.cards[t]=c;return c;
+}
+function reviewLabel(c){if(!S.intensive)return(c.due-today())+' day(s)';const m=Math.max(1,Math.ceil((c.fastDue-Date.now())/MIN));return m<60?m+' minutes':m<1440?Math.round(m/60)+' hour(s)':Math.round(m/1440)+' day(s)'}
+function repetitions(t){
+ const ws=uniqueWords(t),ready=ws.filter(w=>learned(S.words[w])).length/Math.max(1,ws.length);
+ return weak(t)>=3?2:1;
+}
+function bumpStreak(){const d=today();if(S.last!==d){S.streak=S.last===d-1?S.streak+1:1;S.last=d}}
+function logErr(r){
+ r.missed.forEach(w=>{if(w){S.miss[w]=(S.miss[w]||0)+1;S.hit[w]=0}});
+ r.pairs.forEach(p=>{if(p.t&&p.u){const k=p.u+'>'+p.t;S.pairs[k]=(S.pairs[k]||0)+1;const c=classify(p.t,p.u);S.ety[c]=(S.ety[c]||0)+1}});
+ const skipped=r.missed.length-r.pairs.length;if(skipped>0)S.ety['skipped word']=(S.ety['skipped word']||0)+skipped;
+ if(r.extra)S.ety['extra word']=(S.ety['extra word']||0)+r.extra;
+}
+function recordRecall(text,r,seconds){
+ const previouslyCovered=coverage().covered;
+ const d=today(),now=Date.now(),missed=new Set(r.missed),h=dayRecord();S.tot++;h.attempts++;S.recent.push(r.ok?1:0);if(S.recent.length>20)S.recent.shift();bumpStreak();
+ if(played===1&&!usedSlow){S.listening.attempts++;if(r.ok)S.listening.correct++}
+ if(r.ok){S.ok++;h.correct++;if(seconds>=1&&seconds<=300&&words(text).length>1){h.typed+=words(text).length;h.seconds+=seconds}}
+ uniqueWords(text).forEach(w=>{
+  const p=S.words[w]||(S.words[w]={attempts:0,correct:0,run:0,days:0,lastDay:null});p.attempts++;p.delayed??=0;p.contexts??=[];p.reviewLevel??=0;
+  if(missed.has(w)){p.run=0;p.days=0;p.lastDay=null;p.delayed=0;p.contexts=[];p.reviewLevel=0;p.nextDue=now+FAST[0]*MIN}
+  else{p.correct++;p.run++;if(p.lastDay!==d){p.days++;p.lastDay=d}
+   if(p.lastRecall!==null&&Number.isFinite(p.lastRecall)&&now-p.lastRecall>=FAST[0]*MIN)p.delayed++;
+   if(words(text).length>1&&!p.contexts.includes(text)&&p.contexts.length<4)p.contexts.push(text);
+   if(p.nextDue!==null&&Number.isFinite(p.nextDue)&&p.nextDue<=now){p.reviewLevel=Math.min(FAST.length-1,p.reviewLevel+2);p.nextDue=p.reviewLevel>=7?null:now+FAST[p.reviewLevel]*MIN}
+   if(S.miss[w]){S.hit[w]=(S.hit[w]||0)+1;if(S.hit[w]>=2){S.hit[w]=0;S.miss[w]--;if(S.miss[w]<=0)delete S.miss[w]}}
+  }p.lastRecall=now;
+ });
+ // Track per-word typing speed — measures automaticity and brain recall fluency.
+ // Fast typing (<2.0s/word) on correct recalls indicates proceduralized neural encoding.
+ if(r.ok&&seconds>=1&&seconds<=300&&words(text).length>1){const avgTime=seconds/words(text).length;uniqueWords(text).forEach(w=>{const p=S.words[w];if(p){p.typingSpeed=p.typingSpeed!=null?(p.typingSpeed*0.7+avgTime*0.3):avgTime}})}
+ if(!r.ok)logErr(r);snapshot();const c=coverage(),pace=Number.isFinite(seconds)&&seconds>=1&&seconds<=300?{seconds,newWords:c.covered-previouslyCovered}:{};S.trace.push({at:now,covered:c.covered,ready:c.prepared,learned:c.mastered,accuracy:100*S.recent.slice(-10).reduce((n,x)=>n+x,0)/Math.min(10,S.recent.length),...pace});if(S.trace.length>200)S.trace.shift();save();stats();
+}
+function noteError(r){lastError={words:r.missed.slice(),tagged:false};$('errorKind').hidden=false}
+function tagError(kind){if(!lastError||lastError.tagged)return;S.causes[kind]++;lastError.tagged=true;$('errorKind').hidden=true;save();stats()}
+function captureSession(){return{cur,learn,drill,prac,answered,retype,extra,sinceDrill,slow,played,usedSlow,lastError,answer:$('ans').value,elapsed:Math.max(0,Date.now()-t0),feedback:$('lMsg').textContent,reviewFeedback:$('fb').textContent,checkFeedback:$('checkStatus').textContent}}
+function validSession(a){
+ if(!a||typeof a!=='object'||!(a.cur===null||typeof a.cur==='string')||typeof a.answer!=='string'||a.answer.length>10000||!Number.isFinite(a.extra)||!Number.isFinite(a.sinceDrill))return false;
+ if([a.learn,a.drill,a.prac].filter(Boolean).length>1)return false;
+ if(a.learn&&(!Array.isArray(a.learn.ws)||a.learn.ws.some(w=>typeof w!=='string')||!Number.isInteger(a.learn.i)||!Number.isInteger(a.learn.k)||a.learn.i<0||a.learn.i>a.learn.ws.length||a.learn.k<0||a.learn.k>a.learn.ws.length))return false;
+ if(a.drill&&(!Array.isArray(a.drill.ws)||a.drill.ws.some(w=>typeof w!=='string')||!Number.isInteger(a.drill.i)||a.drill.i<0||a.drill.i>=a.drill.ws.length||!a.drill.again||typeof a.drill.again!=='object'))return false;
+ if(a.prac&&(typeof a.prac.t!=='string'||!Number.isInteger(a.prac.need)||a.prac.need<1||a.prac.need>4||!Number.isFinite(a.prac.got)||!Number.isFinite(a.prac.typos)||!['hidden','copy','word'].includes(a.prac.stage)||(a.prac.stage==='word'&&(!Array.isArray(a.prac.fix)||a.prac.fix.some(w=>typeof w!=='string')||!Number.isInteger(a.prac.fi)||a.prac.fi<0||a.prac.fi>=a.prac.fix.length))))return false;
+ return !!(a.cur||a.drill||a.prac);
+}
+function restoreSession(){
+ const a=S.active;if(!validSession(a)){S.active=null;return false}
+ ({cur,learn,drill,prac,answered,retype,extra,sinceDrill}=a);slow=false;played=a.played||0;usedSlow=false;lastError=a.lastError;
+ $('quiz').hidden=false;$('empty').hidden=true;$('out').hidden=true;$('learn').hidden=!learn&&!drill&&!prac;$('reveal').hidden=!!learn;$('reveal').disabled=false;
+ if(prac){$('meta').textContent=prac.isCheck?'One-listen check · resumed':'Memory practice · resumed';renderPrac()}
+ else if(drill){$('meta').textContent='Word repair · resumed';renderDrill()}
+ else if(learn){$('meta').textContent='Guided study · resumed';renderLearn()}
+ else{beginAttempt();$('meta').textContent='Sentence review · resumed';if(retype||answered){$('out').hidden=false;$('diff').textContent=cur;$('fb').textContent=a.reviewFeedback||'Copy the correction, then recall it.';$('reveal').disabled=true;$('next').disabled=!!retype;$('check').disabled=!!answered;$('ans').disabled=!!answered}}
+ clearTimeout(audioTimer);$('checkStatus').textContent=a.checkFeedback||'';played=a.played||0;usedSlow=!!a.usedSlow;$('ans').value=a.answer;t0=Date.now()-Math.min(300000,a.elapsed||0);$('lMsg').textContent=a.feedback||'';$('errorKind').hidden=!lastError||lastError.tagged;
+ updateAudioButtons();if(S.challenge)$('checkStatus').textContent='One-listen check resumed: '+S.challenge.done+'/5 answered · '+S.challenge.correct+' correct.';snapshot();stats();return true;
+}
+function checkpoint(){save()}
+function challengeActive(){return !!S.challenge&&S.challenge.left>0}
+function completeCheck(ok){const c=S.challenge;if(!c)return;c.done++;c.left--;if(ok)c.correct++;$('checkStatus').textContent=c.left?'One-listen check: '+c.done+'/5 answered · '+c.correct+' correct.':'One-listen check finished: '+c.correct+'/5 correct. Repair mistakes, then try another check later.';if(!c.left)S.challenge=null}
+function cancelCheck(){const c=S.challenge;if(c)$('checkStatus').textContent='Check stopped: '+c.done+'/5 answered · '+c.correct+' correct.';S.challenge=null;if(prac?.isCheck){prac.isCheck=false;prac.isNew=!S.cards[prac.t]}updateAudioButtons()}
+function startCheck(){S.challenge={left:5,done:0,correct:0,used:[]};sinceDrill=0;$('checkStatus').textContent='Five hidden sentences. One play each at normal speed; corrections do not add marks.';show()}
+function chooseCheck(){const c=S.challenge,bank=practiceBank().filter(t=>!c.used.includes(t));const known=bank.filter(t=>S.cards[t]);const pool=known.length?known:bank;const t=pool[Math.floor(Math.random()*pool.length)]||practiceBank()[0];c.used.push(t);return t}
+function updateDueCount(){$('sDue').textContent=Object.entries(S.cards).filter(([t,c])=>isDue(t,c)).length}
+function updateAudioButtons(){const locked=challengeActive()&&prac?.isCheck&&prac.stage==='hidden'&&played>=1;$('speak').disabled=locked}
+
+function chart(id,series,max,label,live=false){
+ const svg=$(id),NS='http://www.w3.org/2000/svg';svg.replaceChildren();
+ const add=(name,attrs,content)=>{const e=document.createElementNS(NS,name);Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,v));if(content!==undefined)e.textContent=content;svg.appendChild(e);return e};
+ const rows=live?S.trace.filter(h=>Math.floor((h.at-new Date().getTimezoneOffset()*60000)/86400000)===today()).slice(-80).map(h=>({...h,day:h.at})):Object.entries(S.history).map(([day,h])=>({day:Number(day),...h})).filter(h=>Number.isFinite(h.day)&&h.day>=today()-29&&h.day<=today()).sort((a,b)=>a.day-b.day);
+ const first=rows[0]?.day??(live?Date.now():today()),last=live?(rows.at(-1)?.day??first):today(),x=d=>last===first?191:36+(d-first)/(last-first)*310,y=n=>126-Math.min(max,n)/Math.max(1,max)*100;
+ [0,.5,1].forEach(f=>{add('line',{x1:36,x2:346,y1:y(f*max),y2:y(f*max),class:'grid'});add('text',{x:29,y:y(f*max)+4,'text-anchor':'end'},Math.round(f*max)+(id==='accuracyChart'?'%':''))});
+ const date=d=>live?new Date(d).toLocaleTimeString(undefined,{hour:'2-digit',minute:'2-digit'}):new Date(d*86400000).toLocaleDateString(undefined,{month:'short',day:'numeric',timeZone:'UTC'});
+ if(first===last)add('text',{x:191,y:151,'text-anchor':'middle'},date(first));
+ else{add('text',{x:36,y:151},date(first));add('text',{x:346,y:151,'text-anchor':'end'},date(last))}
+ let hasData=false;
+ series.forEach(({value,cls,title})=>{
+  let segment=[];const flush=()=>{if(segment.length)add('polyline',{points:segment.join(' '),class:cls});segment=[]};
+  rows.forEach(h=>{const n=value(h);if(n===null){flush();return}hasData=true;segment.push(x(h.day)+','+y(n));
+   const dot=add('circle',{cx:x(h.day),cy:y(n),r:3,fill:cls==='mastery-line'?'var(--ok)':cls==='ready-line'?'var(--ready)':'var(--ac)'});const tip=document.createElementNS(NS,'title');tip.textContent=date(h.day)+': '+title+' '+Math.round(n)+(id==='accuracyChart'?'%':' words');dot.appendChild(tip);
+  });flush();
+ });
+ if(!hasData)add('text',{x:190,y:77,'text-anchor':'middle'},'Your first recall starts this chart');
+ svg.setAttribute('aria-label',label);
+}
+function completionEstimate(c){
+ const remaining=c.total-c.covered;
+ if(!remaining)return{remaining,seconds:0,days:0,samples:0};
+ const recent=S.trace.slice(-80).filter(r=>Number.isFinite(r.seconds)&&r.seconds>=1&&r.seconds<=300&&Number.isInteger(r.newWords)&&r.newWords>=0&&r.at<=Date.now()),samples=recent.length;
+ const added=recent.reduce((n,r)=>n+r.newWords,0),spent=recent.reduce((n,r)=>n+r.seconds,0);
+ if(samples<5||!added)return{remaining,seconds:null,days:null,samples};
+ const seconds=remaining*spent/added;
+ return{remaining,seconds,days:Math.ceil(seconds/(S.dailyMinutes*60)),samples};
+}
+function renderCompletionEstimate(c){
+ const e=completionEstimate(c);syncGoalSelectors();
+ if(!e.remaining)$('completionEstimate').textContent='All words tested · keep reviewing.';
+ else if(e.seconds===null)$('completionEstimate').textContent=e.remaining+' words left · '+(e.samples<5?'learning your pace ('+e.samples+'/5)': 'no new words in recent attempts');
+ else{const minutes=Math.ceil(e.seconds/60),time=minutes<60?minutes+' min':Math.floor(minutes/60)+' hr'+(minutes%60?' '+minutes%60+' min':'');$('completionEstimate').textContent='~'+time+' left · '+e.days+' days · '+e.remaining+' words'}
+ $('estimateNote').textContent='Estimates how long it may take to test the remaining words based on recent practice. It updates after each recall.';
+}
+const GOALS=[10,15,20,30,45,60,90,120];
+function goalOptionLabel(minutes){return minutes>=60?(minutes%60?Math.floor(minutes/60)+' h '+(minutes%60)+' min':(minutes/60)+' hour'+(minutes===60?'':'s')+' / day'):minutes+' minutes / day'}
+function syncGoalSelectors(){
+ const value=String(S.dailyMinutes);
+ for(const id of ['goalSelect','dailyMinutes']){
+  const select=$(id);if(!select)continue;
+  if(![...select.options].some(option=>option.value===value)){
+   const option=new Option(goalOptionLabel(S.dailyMinutes),value),custom=[...select.options].find(o=>o.value==='custom');
+   select.add(option,custom||null);
+  }
+  select.value=value;
+ }
+}
+function setGoal(minutes){if(!Number.isInteger(minutes)||minutes<1||minutes>600)return false;S.dailyMinutes=minutes;syncGoalSelectors();renderCompletionEstimate(coverage());renderGoal();save();return true}
+$('dailyMinutes').onchange=()=>setGoal(Number($('dailyMinutes').value));
+function setCustomGoalFields(totalMinutes){
+ const total=Math.max(1,Math.min(600,Number(totalMinutes)||30));
+ $('customGoalHours').value=String(Math.floor(total/60));
+ $('customGoalMins').value=String(total%60);
+}
+$('goalSelect').onchange=()=>{
+ if($('goalSelect').value==='custom'){$('customGoalWrap').hidden=false;setCustomGoalFields(S.dailyMinutes);$('customGoalHours').focus();return}
+ $('customGoalWrap').hidden=true;setGoal(Number($('goalSelect').value));
+};
+$('applyCustomGoal').onclick=()=>{
+ const hours=Number($('customGoalHours').value),mins=Number($('customGoalMins').value);
+ if(!Number.isInteger(hours)||hours<0||hours>10||!Number.isInteger(mins)||mins<0||mins>59){$('goalCustomStatus').textContent='Enter hours from 0–10 and minutes from 0–59.';return}
+ const total=hours*60+mins;
+ if(total<1||total>600){$('goalCustomStatus').textContent='Choose a goal between 1 minute and 10 hours.';return}
+ if(setGoal(total)){$('customGoalWrap').hidden=true;$('goalCustomStatus').textContent='Goal saved.'}
+};
+for(const id of ['customGoalHours','customGoalMins'])$(id).addEventListener('keydown',e=>{if(e.key==='Enter')$('applyCustomGoal').click()});
+// ---- daily practice countdown: counts only real listening and typing ----
+const IDLE_MS=30000;let lastActive=0,goalSaved=0,goalReached=false;
+const mmss=t=>{t=Math.max(0,Math.round(t));const h=Math.floor(t/3600),m=Math.floor(t%3600/60),r=t%60;return(h?h+':'+String(m).padStart(2,'0'):String(m))+':'+String(r).padStart(2,'0')};
+function focusDay(){const d=today();if(S.focus.day!==d){S.focus={day:d,sec:0};goalReached=false}return S.focus}
+function practiceLive(){if(document.hidden||!document.hasFocus())return false;const speaking=!!(window.speechSynthesis&&window.speechSynthesis.speaking);return speaking||Date.now()-lastActive<IDLE_MS}
+function renderGoal(){
+ const f=focusDay(),goal=S.dailyMinutes*60,left=goal-f.sec,live=practiceLive(),bar=$('goalBar');
+ syncGoalSelectors();
+ const done=left<=0;bar.classList.toggle('done',done);bar.classList.toggle('live',live&&!done);
+ $('goalLeft').textContent=done?'+'+mmss(-left):mmss(left);
+ $('goalSub').textContent=done?'extra today · goal reached 🎉':'left of '+S.dailyMinutes+' min';
+ $('goalFill').style.width=Math.min(100,f.sec/goal*100)+'%';
+ $('goalState').textContent=done?'Daily goal complete. Extra practice still counts.':live?'Counting · '+mmss(f.sec)+' practised today':'Paused · starts when you listen or type';
+ document.title=(done?'✓ Goal done':'⏱ '+mmss(left))+' · Listen & Type';
+}
+function goalTick(){const f=focusDay();if(!window.timerPaused&&practiceLive()){f.sec++;if(!goalReached&&f.sec>=S.dailyMinutes*60){goalReached=true;save()}if(f.sec-goalSaved>=10){goalSaved=f.sec;save()}}renderGoal()}
+const touch=()=>{lastActive=Date.now()};
+document.addEventListener('keydown',touch,true);document.addEventListener('input',touch,true);
+$('play').addEventListener('pointerdown',touch,true);
+document.addEventListener('visibilitychange',()=>{if(document.hidden){lastActive=0;save()}renderGoal()});
+window.addEventListener('blur',()=>{lastActive=0;save();renderGoal()});window.addEventListener('focus',renderGoal);
+goalReached=focusDay().sec>=S.dailyMinutes*60;goalSaved=S.focus.sec;renderGoal();setInterval(goalTick,1000);
+function stats(){
+ coreStatus();
+ const d=dayReset(),c=coverage(),h=dayRecord(),due=Object.entries(S.cards).filter(([t,c])=>isDue(t,c)).length;
+ const dueNow=due;
+ const accuracyLabel=S.tot?Math.round(100*S.ok/S.tot)+'%':'–',streakNow=S.last>=d-1?S.streak:0;
+ $('sDue').textContent=dueNow;$('sDueMini').textContent=dueNow;
+ $('sKnown').textContent=c.prepared+c.mastered;$('sAcc').textContent=accuracyLabel;$('sAccMini').textContent=accuracyLabel;
+ $('sStreak').textContent=streakNow;$('sStreakMini').textContent=streakNow;
+ const testedWords=Object.entries(S.words).filter(([,p])=>p.attempts>0);
+ const secureWordsList=testedWords.filter(([w])=>wordInBrain(w));
+ const brainFluencyPct=testedWords.length?Math.round((secureWordsList.length/testedWords.length)*100):0;
+ const overallAccuracy=S.tot?Math.round(100*S.ok/S.tot):null;
+ const setRing=(id,pct,labelId,label)=>{const node=$(id);if(node)node.style.setProperty('--value',Math.max(0,Math.min(100,pct||0))+'%');if(labelId&&$(labelId))$(labelId).textContent=label};
+ setRing('coverageRing',Math.floor(100*c.covered/Math.max(1,c.total)),'coverageRingPct',Math.floor(100*c.covered/Math.max(1,c.total))+'%');
+ $('coverageRingLabel').textContent=c.covered+' / '+c.total+' words';
+ setRing('accuracyRing',overallAccuracy,'accuracyRingPct',overallAccuracy===null?'–':overallAccuracy+'%');
+ setRing('fluencyRing',testedWords.length?brainFluencyPct:0,'fluencyRingPct',testedWords.length?brainFluencyPct+'%':'–');
+ const attemptBox=$('attemptBars');attemptBox.replaceChildren();
+ const recentAttempts=S.recent.slice(-20);
+ $('attemptChartLabel').textContent=recentAttempts.length+' / 20';
+ if(!recentAttempts.length){const empty=document.createElement('span');empty.className='attempt-empty';empty.textContent='Your attempts will appear here';attemptBox.appendChild(empty)}
+ else recentAttempts.forEach((ok,i)=>{const bar=document.createElement('span');bar.className='attempt-bar '+(ok?'correct':'incorrect');bar.style.height=(ok?42:17)+'px';bar.title='Attempt '+(i+1)+': '+(ok?'correct':'needs review');attemptBox.appendChild(bar)});
+ if($('sFluency'))$('sFluency').textContent=testedWords.length?brainFluencyPct+'%':'–';
+ if($('brainFluencyBadge'))$('brainFluencyBadge').textContent='Fluency: '+(testedWords.length?brainFluencyPct+'%':'–');
+ const secureBox=$('brainSecureWords');
+ if(secureBox){
+  secureBox.replaceChildren();
+  if(!secureWordsList.length){secureBox.textContent='None yet.'}
+  else{
+   secureWordsList.slice(0,14).forEach(([w,p])=>{
+    const tag=document.createElement('span');tag.className='tag';
+    const speedText=p.typingSpeed!=null?' · '+p.typingSpeed.toFixed(1)+'s':'';
+    tag.textContent='⚡ '+w+speedText;
+    tag.title='In brain: '+(p.typingSpeed?p.typingSpeed.toFixed(1)+'s avg latency':'accurate recall');
+    secureBox.appendChild(tag);
+   });
+  }
+ }
+ const primedBox=$('brainPrimedWords');
+ if(primedBox){
+  primedBox.replaceChildren();
+  const primed=getPrimedWords(10);
+  if(!primed.length){primedBox.textContent='No suggested words yet.'}
+  else{
+   primed.forEach(item=>{
+    const tag=document.createElement('span');tag.className='tag';
+    tag.textContent='🌱 '+item.word+' (via '+item.via+')';
+    tag.title='Primed by your known word "'+item.via+'"';
+    primedBox.appendChild(tag);
+   });
+  }
+ }
+ if($('brainSpeedSummary')){
+  const withSpeed=testedWords.filter(([,p])=>p.typingSpeed!=null);
+  if(withSpeed.length){
+   const avgSpeed=(withSpeed.reduce((sum,[,p])=>sum+p.typingSpeed,0)/withSpeed.length).toFixed(1);
+   $('brainSpeedSummary').textContent=avgSpeed+'s average · '+secureWordsList.length+' secure words';
+  }else{
+   $('brainSpeedSummary').textContent='More practice needed';
+  }
+ }
+ const pct=Math.floor(100*c.covered/Math.max(1,c.total));$('coveragePct').textContent=pct+'%';$('progressSummaryShort').textContent=c.covered+' / '+c.total+' tested';renderCompletionEstimate(c);
+ $('progressSummary').textContent=c.covered+' / '+c.total+' words tested';
+ $('learnedBar').style.width=100*c.mastered/Math.max(1,c.total)+'%';$('readyBar').style.width=100*c.prepared/Math.max(1,c.total)+'%';$('learningBar').style.width=100*(c.covered-c.mastered-c.prepared)/Math.max(1,c.total)+'%';
+ $('coverageBar').setAttribute('aria-label',c.mastered+' retained, '+c.prepared+' ready today, '+(c.covered-c.mastered-c.prepared)+' practising, '+(c.total-c.covered)+' untested words');
+ $('learnedCount').textContent=c.mastered+' retained';$('readyCount').textContent=c.prepared+' ready today';$('learningCount').textContent=(c.covered-c.mastered-c.prepared)+' practising';$('unseenCount').textContent=(c.total-c.covered)+' untested';
+ const speed=h.seconds?Math.round(h.typed/h.seconds*60):0;
+ $('todaySummary').textContent=h.attempts?'Today · '+h.attempts+' attempts · '+Math.round(100*h.correct/h.attempts)+'% accuracy':'No attempts today yet.';
+ if(S.listening.attempts)$('todaySummary').textContent+=' · First listen '+Math.round(100*S.listening.correct/S.listening.attempts)+'%';
+ const retained=Object.values(S.cards).filter(c=>c.box>=3&&(!S.intensive||c.fastLevel>=4)).length;
+ const misses=Object.entries(S.miss).filter(([,n])=>n>0).sort((a,b)=>b[1]-a[1]).slice(0,12);
+ const box=$('miss');box.replaceChildren();
+ if(!misses.length)box.textContent='No active trouble words. Future mistakes will appear here.';
+ misses.forEach(([w,n])=>{const tag=document.createElement('span');tag.className='tag';tag.textContent=w+' · '+n+' to repair';box.appendChild(tag)});
+ $('plan').textContent=misses.length?'Focus · '+misses.slice(0,3).map(x=>x[0]).join(', ')+' · '+dueNow+' reviews due':c.covered?'Next · recall after a gap · '+dueNow+' reviews due':'Start with a short sentence.';
+ renderPat();
+ $('progressChartTitle').textContent=S.intensive?'Vocabulary progress':'Daily vocabulary';$('accuracyChartTitle').textContent='Recall accuracy';
+ chart('progressChart',[{value:h=>h.covered,cls:'coverage-line',title:'tested'},{value:h=>h.ready||0,cls:'ready-line',title:'ready today'},{value:h=>h.learned,cls:'mastery-line',title:'retained'}],Math.max(5,c.covered,...Object.values(S.history).map(h=>h.covered)),c.covered+' tested, '+c.prepared+' ready today and '+c.mastered+' retained words.',S.intensive);
+ chart('accuracyChart',[{value:h=>S.intensive?h.accuracy:h.attempts?100*h.correct/h.attempts:null,cls:'accuracy-line',title:'accuracy'}],100,'Recall accuracy over '+(S.intensive?'your latest attempts today':'the last 30 days')+'.',S.intensive);
+ if(S.causes.hearing||S.causes.typing)$('pat').appendChild(Object.assign(document.createElement('p'),{textContent:'Your labels: '+S.causes.hearing+' misheard · '+S.causes.typing+' mistyped. '+(S.causes.hearing>S.causes.typing?'Replay the sentence and focus on the word you missed.':'Repair the missed spelling, then recall it after a gap.')}));
+ if(S.recent.length===20&&S.recent.slice(-10).reduce((n,x)=>n+x,0)+2<S.recent.slice(0,10).reduce((n,x)=>n+x,0))$('plan').textContent+=' Your recent accuracy has dropped. Replay the sentence or take a short break.';
+
+}
+// ── Speech: the browser's own voices, including Microsoft Online (Natural) voices in Microsoft Edge ──
+// No server, no script, no API key. Microsoft Online voices need internet; the browser sends the text to Microsoft.
+let voice=null,speechUtterance=null,speechTimer=null,pendingSpeech=null,speechGeneration=0,voicesSeen=false,speechWatchdog=null;
+let speechChoice='auto';
+try{speechChoice=localStorage.getItem('listen-type-voice')||'auto'}catch(e){}
+const synthOK=()=>!!(window.speechSynthesis&&window.SpeechSynthesisUtterance);
+const isEn=v=>/^en(?:[-_]|$)/i.test(v.lang||'');
+const isMS=v=>/microsoft/i.test(v.name)&&(v.localService===false||/online|natural/i.test(v.name));
+const enVoices=()=>synthOK()?window.speechSynthesis.getVoices().filter(isEn):[];
+const msVoices=()=>enVoices().filter(isMS);
+const localVoices=()=>enVoices().filter(v=>!isMS(v)&&v.localService===true);
+const otherVoices=()=>enVoices().filter(v=>!isMS(v)&&v.localService!==true);
+const MS_PREF=[/aria/i,/jenny/i,/sonia/i,/guy/i,/ryan/i];
+function setPlaybackStatus(state,message){
+ const box=$('playbackStatus');if(!box)return;
+ box.dataset.state=state;$('playbackText').textContent=message;
+ $('stopSpeak').disabled=!['warming','starting','playing','queued'].includes(state);
+ $('playbackBars').hidden=!['playing'].includes(state);
+}
+function bestAuto(){const ms=msVoices();for(const p of MS_PREF){const v=ms.find(v=>p.test(v.name));if(v)return v}return ms[0]||localVoices().find(v=>/^en-GB$/i.test(v.lang))||localVoices()[0]||otherVoices()[0]||null}
+function niceName(v){const m=/^Microsoft\s+(\S+)\s+Online \(Natural\)\s*-\s*(.*)$/i.exec(v?.name||'');return m?m[1]+' · '+m[2]:(v?.name||'')}
+function createSpeech(text){return window.SpeechSynthesisUtterance?new SpeechSynthesisUtterance(text):{text}}
+function buildVoiceSelect(){
+ const sel=$('speechVoice');if(!sel)return;
+ const groups=[['Microsoft Online (Natural) · internet required',msVoices()],['Installed device voices',localVoices()],['Other browser voices',otherVoices()]];
+ sel.replaceChildren();
+ const auto=document.createElement('option');auto.value='auto';auto.textContent='Auto · best available voice';sel.appendChild(auto);
+ groups.forEach(([label,list])=>{if(!list.length)return;const g=document.createElement('optgroup');g.label=label;
+  list.slice().sort((a,b)=>a.lang.localeCompare(b.lang)||a.name.localeCompare(b.name)).forEach(v=>{const o=document.createElement('option');o.value=v.name;o.textContent=niceName(v)+(v.lang?' ('+v.lang+')':'');g.appendChild(o)});sel.appendChild(g)});
+ sel.value=[...sel.options].some(o=>o.value===speechChoice)?speechChoice:'auto';
+}
+function pickVoice(){
+ const list=enVoices();voice=speechChoice==='auto'?bestAuto():(list.find(v=>v.name===speechChoice)||bestAuto());
+ let msg;
+ if(!synthOK())msg='Speech unavailable in this browser.';
+ else if(!list.length)msg=voicesSeen?'No English voices found.':'Loading voices…';
+ else if(voice&&isMS(voice))msg='Microsoft online · '+niceName(voice);
+ else msg=voice?'Using '+voice.name+'.':'No voice found.';
+ const status=$('speechStatus');if(status)status.textContent=msg;
+}
+function cancelSpeech(state='ready',message='Ready'){
+ speechGeneration++;stopKeepAlive();clearTimeout(speechTimer);clearTimeout(speechWatchdog);speechTimer=null;speechWatchdog=null;pendingSpeech=null;
+ const busy=speechUtterance||window.speechSynthesis?.speaking||window.speechSynthesis?.pending;
+ speechUtterance=null;if(busy&&window.speechSynthesis)window.speechSynthesis.cancel();
+ setPlaybackStatus(state,message);
+}
+function startSpeech(build){
+ const generation=speechGeneration;
+ const start=()=>{
+  if(generation!==speechGeneration)return;
+  clearTimeout(speechTimer);speechTimer=null;pendingSpeech=null;pickVoice();
+  let u;
+  try{u=build()}catch(e){setPlaybackStatus('error','Could not prepare audio');return}
+  speechUtterance=u;
+  for(const event of ['onstart','onend','onerror']){
+   const handler=u[event];
+   u[event]=e=>{
+    if(generation!==speechGeneration||speechUtterance!==u)return;
+    if(event==='onstart'){
+     clearTimeout(speechWatchdog);speechWatchdog=null;setPlaybackStatus('playing','Playing');
+    }else if(event==='onend'){
+     clearTimeout(speechWatchdog);speechWatchdog=null;speechUtterance=null;setPlaybackStatus('finished','Finished');
+    }else{
+     clearTimeout(speechWatchdog);speechWatchdog=null;speechUtterance=null;setPlaybackStatus('error','Audio error');
+    }
+    if(event==='onend')lastVoiceEnd=Date.now();
+    const node=keepAlive;if(event==='onstart')setTimeout(()=>{if(keepAlive===node)stopKeepAlive()},300);else stopKeepAlive();
+    if(handler)handler(e);
+   };
+  }
+  setPlaybackStatus(audioWarmupEnabled?'warming':'starting',audioWarmupEnabled?'Warming audio…':'Starting…');
+  const playNow=()=>{
+   if(generation!==speechGeneration||speechUtterance!==u)return;
+   setPlaybackStatus('starting','Starting…');
+   try{
+    window.speechSynthesis.speak(u);
+    speechWatchdog=setTimeout(()=>{
+     if(generation!==speechGeneration||speechUtterance!==u)return;
+     if(window.speechSynthesis.speaking)setPlaybackStatus('playing','Playing');
+     else setPlaybackStatus('error','No audio response · retry');
+    },2200);
+   }catch(e){setPlaybackStatus('error','Audio could not start');speechUtterance=null}
+  };
+  warmBluetoothOutput().then(playNow,playNow);
+ };
+ pickVoice();
+ if(voice||!synthOK()||voicesSeen){start();return}
+ setPlaybackStatus('queued','Loading voice…');pendingSpeech=start;speechTimer=setTimeout(start,1500);
+}
+function voicesChanged(){voicesSeen=voicesSeen||enVoices().length>0;buildVoiceSelect();pickVoice();if(voice&&pendingSpeech)pendingSpeech()}
+if(synthOK())window.speechSynthesis.onvoiceschanged=voicesChanged;
+voicesChanged();
+$('speechVoice').onchange=()=>{
+ cancelSpeech();speechChoice=$('speechVoice').value;
+ try{localStorage.setItem('listen-type-voice',speechChoice)}catch(e){}
+ pickVoice();
+};
+let warmupContext=null,lastWarmupAt=0;
+let audioWarmupEnabled=true;
+try{const storedWarmup=localStorage.getItem('listen-type-audio-warmup');if(storedWarmup!==null)audioWarmupEnabled=storedWarmup!=='0'}catch(e){}
+$('audioWarmup').checked=audioWarmupEnabled;
+$('audioWarmup').onchange=()=>{audioWarmupEnabled=$('audioWarmup').checked;if(audioWarmupEnabled)lastWarmupAt=0;try{localStorage.setItem('listen-type-audio-warmup',audioWarmupEnabled?'1':'0')}catch(e){}};
+let keepAlive=null,idleStop=null,leadMs=1500,lastVoiceEnd=0;
+try{leadMs=Number(localStorage.getItem('listen-type-lead'))||1500}catch(e){}
+$('audioLead').value=String(leadMs);
+$('audioLead').onchange=()=>{leadMs=Number($('audioLead').value);try{localStorage.setItem('listen-type-lead',leadMs)}catch(e){}};
+function stopKeepAlive(){clearTimeout(idleStop);try{keepAlive?.stop()}catch(e){}keepAlive=null}
+// A faint non-silent noise loop: many headsets ignore pure digital silence.
+function warmBluetoothOutput(){
+ stopKeepAlive();
+ if(!audioWarmupEnabled)return Promise.resolve();
+ const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return Promise.resolve();
+ if(Date.now()-lastVoiceEnd<6000)return Promise.resolve();
+ const generation=speechGeneration;
+ try{
+  if(!warmupContext||warmupContext.state==='closed')warmupContext=new AC();
+  const ctx=warmupContext;
+  return Promise.race([ctx.state==='running'?Promise.resolve():ctx.resume(),new Promise(r=>setTimeout(r,500))]).then(()=>{
+   if(ctx.state!=='running'||generation!==speechGeneration)return;
+   stopKeepAlive();
+   const buf=ctx.createBuffer(1,ctx.sampleRate,ctx.sampleRate),d=buf.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=(Math.random()*2-1)*.003;
+   keepAlive=ctx.createBufferSource();keepAlive.buffer=buf;keepAlive.loop=true;keepAlive.connect(ctx.destination);keepAlive.start();
+   idleStop=setTimeout(stopKeepAlive,leadMs+3000); // safety stop if speech never starts
+   return new Promise(r=>setTimeout(r,leadMs));
+  }).catch(()=>{});
+ }catch(e){return Promise.resolve()}
+}
+
+function currentAudio() {
+  if (drill) return drill.ws[drill.i];
+  if (prac) return prac.stage === 'word' ? prac.fix[prac.fi] : prac.t;
+  if (learn && learn.i < learn.ws.length) return learn.ws[learn.i];
+  return cur;
+}
+
+function speak(text, keep = false) {
+  const t = typeof text === 'string' ? text : currentAudio();
+  if (!t) return;
+  clearTimeout(audioTimer);
+  const testing = challengeActive() && prac?.isCheck && prac.stage === 'hidden';
+  if (testing && played >= 1) return;
+  if (!synthOK()) {
+    $('vname').textContent = 'Speech is not supported in this browser.';setPlaybackStatus('error','Speech unavailable');
+    return;
+  }
+  cancelSpeech();
+  played++;
+  usedSlow = usedSlow || (!testing && slow);
+  updateAudioButtons();
+  save();
+  const rate = 0.95;
+  $('vname').textContent = 'Loading voice…';setPlaybackStatus('queued','Preparing audio…');
+  startSpeech(() => {
+    const u = createSpeech(t);
+    const v = voice;
+    if (v) u.voice = v;
+    u.lang = v?.lang || 'en-US';
+    u.rate = rate;
+    u.pitch = 1;
+    $('vname').textContent = v ? niceName(v) : 'Default browser voice';
+    u.onerror = e => {
+      if (!['interrupted', 'canceled'].includes(e.error)) {
+        $('vname').textContent = e.error === 'network'
+          ? 'Online voice needs internet. Try an installed voice.'
+          : e.error === 'not-allowed'
+          ? 'Press Play to allow audio.'
+          : 'Audio could not play. Press Play to retry.';
+        if (testing) {
+          played = 0;
+          updateAudioButtons();
+          save();
+        }
+      }
+    };
+    return u;
+  });
+}
+
+function queueAudio(){clearTimeout(audioTimer);setPlaybackStatus('queued','Preparing audio…');if(window.navigator?.userActivation?.hasBeenActive===false){$('vname').textContent='Press Play to start audio.';setPlaybackStatus('ready','Press Play');return}audioTimer=setTimeout(()=>speak(),200)}
+function stopTimer(){clearInterval(tick);tick=null;clearTimeout(audioTimer);$('timer').textContent=''}
+function beginAttempt(){cancelSpeech('ready','Ready');played=0;usedSlow=false;t0=Date.now();$('ans').value='';$('ans').disabled=false;$('check').disabled=false;$('ans').focus();updateAudioButtons();queueAudio();}
+function show(){
+ cancelSpeech();
+ stopTimer();learn=null;drill=null;prac=null;answered=false;retype=false;lastError=null;$('errorKind').hidden=true;$('out').hidden=true;$('learn').hidden=true;$('reveal').hidden=false;$('reveal').disabled=false;$('next').disabled=false;$('lMsg').textContent='';
+ if(challengeActive()){cur=chooseCheck();$('quiz').hidden=false;$('empty').hidden=true;startPrac(1,false,cur);prac.isCheck=true;$('meta').textContent='One-listen check · '+(S.challenge.done+1)+' / 5';updateAudioButtons();snapshot();stats();save();return}
+ const only=newPending();
+ let bad=null;
+ if(only){
+  const fix=turn++%6===5;
+  const missed=fix?Object.entries(S.words).filter(([k,w])=>S.miss[k]>0&&Number.isFinite(w.nextDue)&&w.nextDue<=Date.now()).slice(0,5).map(e=>e[0]):[];
+  if(missed.length){startDrill(missed);$('meta').textContent='Quick fix · '+missed.length+' missed words';snapshot();stats();save();return}
+  bad=fix&&Object.keys(S.cards).find(t=>errorCard(S.cards[t])&&isDue(t,S.cards[t]));
+  if(!bad){
+   if(mode==='stage'){
+    const left=l=>[...l].filter(t=>!S.cards[t]);lesson=left(lesson);
+    if(!lesson.length){let l=left(PACK.modules?.[$('focus').value]||[]);if(!l.length)l=left(core());if(!l.length)l=left(practiceBank());lesson=l.slice(0,5)}
+    if(lesson.length){
+     const ws=[...new Set(lesson.flatMap(uniqueWords))].filter(w=>w.length>1&&/^[a-z]/i.test(w)&&!COMMON.has(w)&&!S.words[w]?.attempts).slice(0,10);
+     const done=[...core()].filter(t=>S.cards[t]).length,goal=done<150?150:done<250?250:core().size;
+     if(ws.length){startDrill(ws);$('meta').textContent='Step 1 · words for your next '+lesson.length+' sentences'}
+     else{cur=lesson[0];$('quiz').hidden=false;$('empty').hidden=true;startPrac(1,true);$('meta').textContent='Step 2 · use them in a sentence · '+done+' / '+goal}
+     snapshot();stats();save();return}
+   }
+   spellNew();snapshot();stats();save();return}
+ }
+ const newTurn=S.reviewStreak>=2&&freshPractice().length>0;
+   cur=bad||pick();if(cur)S.reviewStreak=S.cards[cur]?Math.min(2,S.reviewStreak+1):0;snapshot();stats();$('quiz').hidden=!cur;$('empty').hidden=!!cur;if(!cur)emptyCard();if(!cur){cancelSpeech();save();return}
+ if(!S.cards[cur]){startPrac(1,true);const k=Object.keys(PACK.modules||{}).find(k=>PACK.modules[k].includes(cur));if(k)$('meta').textContent=k+' · new sentence';save();return}
+ $('meta').textContent=S.intensive?(isDue(cur,S.cards[cur])?'Spaced review · check what stuck':'Mixed practice · your spaced review time stays unchanged'):'Spaced review · level '+S.cards[cur].box;
+ $('ans').placeholder='Type what you hear…';beginAttempt();tick=setInterval(()=>{$('timer').textContent=Math.round((Date.now()-t0)/1000)+'s'},1000);save();
+}
+function startLearn(){
+ const ws=uniqueWords(cur).filter(w=>w.length>1&&needsBlank(w));if(!ws.length){startPrac(1,true);return}learn={ws,i:ws.length,k:0};$('learn').hidden=false;$('reveal').hidden=true;
+ $('meta').textContent='New sentence · build the spelling, then recall it';renderLearn();
+}
+function renderLearn(){
+ renderWordHelp('lWordHelp',[],cur||'');
+ const L=learn;$('ans').placeholder='Type the word…';
+ if(L.i<L.ws.length){$('lStep').textContent='Look, listen and type · word '+(L.i+1)+' of '+L.ws.length;$('lText').textContent=L.ws[L.i]}
+ else if(L.k<L.ws.length){$('lStep').textContent='Recall the missing word · '+(L.k+1)+' of '+L.ws.length;$('lText').textContent=cur.split(/\s+/).map(w=>canonical(w)===L.ws[L.k]?'____':w).join(' ')}
+ else{$('lStep').textContent='Read it once, then type the whole sentence';$('lText').textContent=cur;$('ans').placeholder='Type the sentence…'}
+ beginAttempt();
+}
+function learnCheck(v){
+ const L=learn,w=L.i<L.ws.length?L.ws[L.i]:L.k<L.ws.length?L.ws[L.k]:null;
+ const r=w?diff(w,v):diff(cur,v);
+ if(!r.ok){if(!L.err){L.err=true;(w?[w]:r.missed).forEach(x=>x&&noteMiss(x));save()}$('lMsg').textContent='Check the spelling and try again'+(w?': '+w:'.');return}
+ if(L.i<L.ws.length){S.seen[L.ws[L.i]]=1;L.i++}else if(L.k<L.ws.length)L.k++;
+ if(L.i>=L.ws.length&&L.k>=L.ws.length){uniqueWords(cur).forEach(w=>S.seen[w]=1);save();startPrac(S.intensive?1:repetitions(cur),true);return}
+ L.err=false;$('lMsg').textContent='Correct. Keep going.';save();renderLearn();
+}
+function startPrac(need,isNew,text=cur,isTwin=false){
+ learn=null;stopTimer();prac={need,got:0,typos:0,isNew,isTwin,t:text,stage:'hidden'};$('learn').hidden=false;$('reveal').hidden=false;$('reveal').disabled=false;$('out').hidden=true;$('lMsg').textContent='';
+ $('meta').textContent=isTwin?'Transfer practice · a different sentence using familiar words':'Memory practice · '+need+' correct recalls in a row';renderPrac();
+}
+function getWordGuide(word,context=''){
+ const key=canonical(word), candidates=[key,key.replace(/ies$/,'y'),key.replace(/s$/,''),key.replace(/ed$/,''),key.replace(/ing$/,'')];
+ for(const candidate of candidates){
+  const row=WORD_LESSONS.find(x=>canonical(x[0])===candidate)||null;
+  if(row) return {meaning:row[1]||'',example:row[2]||row[3]||context};
+ }
+ return {meaning:'',example:context};
+}
+function renderWordHelp(id,wordsToExplain,context=''){
+ const box=$(id);if(!box)return;box.replaceChildren();
+ const list=[...new Set((wordsToExplain||[]).filter(Boolean))].filter(w=>getWordGuide(w).meaning).slice(0,5);
+ if(!list.length){box.hidden=true;return}
+ list.forEach(word=>{
+  const info=getWordGuide(word,context),item=document.createElement('div');item.className='word-help-item';
+  const title=document.createElement('strong');title.textContent=word;
+  const meaning=document.createElement('span');meaning.textContent=' — '+info.meaning;
+  const example=document.createElement('p');example.textContent='Example: '+(info.example||context||'Practise using this word in a short sentence.');
+  item.append(title,meaning,example);box.appendChild(item);
+ });
+ box.hidden=false;
+}
+function renderPrac(){
+ const P=prac;
+ if(P.stage==='word'){$('lStep').textContent='Repair the spelling · '+(P.fi+1)+' / '+P.fix.length;$('lText').textContent=P.fix[P.fi]+' ('+P.fix[P.fi].split('').join(' · ')+')';$('ans').placeholder='Type this word carefully…';renderWordHelp('lWordHelp',[P.fix[P.fi]],P.t)}
+ else{$('lStep').textContent=P.stage==='hidden'?'':'Copy it once';$('lText').textContent=P.stage==='hidden'?'':P.t;$('ans').placeholder=P.stage==='hidden'?'Type what you hear…':'Copy the correct sentence…';renderWordHelp('lWordHelp',P.fix||[],P.t)}beginAttempt();
+}
+function pracCheck(v,gave=false){
+ const P=prac,raw=gave?missingResult(P.t):diff(P.stage==='word'?P.fix[P.fi]:P.t,v),r=!gave&&P.stage==='hidden'?forgive(raw):raw;
+ if(P.stage==='word'){if(!r.ok){$('lMsg').textContent='Check the letters and copy this word.';return}P.fi++;if(P.fi<P.fix.length){renderPrac();return}if(P.isCheck||P.typos>=2||newPending()){finishPrac();return}P.stage='hidden';lastError=null;$('errorKind').hidden=true;$('lMsg').textContent='Now listen to the whole sentence again.';renderPrac();return}
+ if(P.stage==='copy'){if(r.ok){if(P.isCheck||P.typos>=2){finishPrac();return}P.stage='hidden';lastError=null;$('errorKind').hidden=true;$('lMsg').textContent='Now recall it without looking.';renderPrac()}else $('lMsg').textContent='Check the sentence and copy it carefully.';return}
+ recordRecall(P.t,r,(Date.now()-t0)/1000);if(r.slip)raw.missed.forEach(noteMiss);if(P.isCheck)completeCheck(r.ok);
+ if(r.ok){P.got++;if(P.got>=P.need){finishPrac();return}$('lMsg').textContent='Correct. One more recall strengthens the spelling.';renderPrac();return}
+ P.typos++;P.got=0;P.stage=!gave&&r.missed.length?'word':'copy';if(P.stage==='word'){P.fix=[...new Set(r.missed)];P.fi=0;P.need=1}
+ noteError(r);$('lMsg').textContent=gave?'The answer is shown. Copy it, then try from memory.':(r.pairs.length?r.pairs.map(p=>p.u+' → '+p.t).join(' · ')+'. ':'')+'Repair the spelling, then revisit it after a gap.';renderPrac();
+}
+
+function finishPrac(){
+ const P=prac;prac=null;
+ if(P.isCheck){if(!S.cards[P.t]){S.newDone++;scheduleCard(P.t,P.typos===0,true)}else scheduleCard(P.t,P.typos===0);sinceDrill++;show();return}
+ if(P.isNew){if(!P.isTwin){S.newDone++;S.sinceFix++}scheduleCard(P.t,P.typos===0,true);uniqueWords(P.t).forEach(w=>S.seen[w]=1);snapshot();save();stats();
+  const t=S.intensive||P.isTwin||newFirst?null:twin(cur);if(t&&!S.cards[t]){startPrac(Math.min(3,repetitions(t)),true,t,true);$('lMsg').textContent='';return}
+ }
+ sinceDrill++;show();
+}
+function startDrill(n=8){
+ const ws=Array.isArray(n)?n:Object.entries(S.miss).filter(([,n])=>n>0).sort((a,b)=>b[1]-a[1]).slice(0,typeof n==='number'?n:8).map(([w])=>w);
+ if(!ws.length){$('miss').textContent='No weak words yet. Try a sentence first.';return}
+ stopTimer();learn=null;prac=null;cur=null;answered=false;retype=false;drill={ws,i:0,show:false,again:Object.create(null)};
+ $('quiz').hidden=false;$('empty').hidden=true;$('out').hidden=true;$('learn').hidden=false;$('reveal').hidden=false;$('reveal').disabled=false;$('meta').textContent='Repair practice · your most missed words';$('lMsg').textContent='';renderDrill();window.scrollTo(0,0);
+}
+function renderDrill(){const D=drill;renderWordHelp('lWordHelp',[D.ws[D.i]],D.ws[D.i]);$('lStep').textContent='Word '+(D.i+1)+' of '+D.ws.length+(D.show?' · copy the spelling':' · listen and recall');$('lText').textContent=D.show?D.ws[D.i]+' ('+D.ws[D.i].split('').join(' · ')+')':'🔊 The word is hidden';$('ans').placeholder='Type the word…';beginAttempt()}
+function drillCheck(v,gave=false){
+ const D=drill,w=D.ws[D.i],r=gave?missingResult(w):diff(w,v);
+ if(D.show){if(!r.ok){$('lMsg').textContent='Copy the word exactly: '+w;return}D.show=false;lastError=null;$('errorKind').hidden=true;
+  D.i++;if(D.i>=D.ws.length){drill=null;show();return}renderDrill();return}
+ const first=!S.words[w]?.attempts;recordRecall(w,r,(Date.now()-t0)/1000);
+ if(first&&r.ok&&w.length>=8){const p=S.words[canonical(w)];if(p){p.reviewLevel=5;p.nextDue=Date.now()+FAST[5]*MIN}}
+ if(r.ok){$('lMsg').textContent='Correct. Your recall is improving.';D.i++;if(D.i>=D.ws.length){drill=null;show()}else renderDrill();return}
+ noteError(r);D.show=true;if(!D.again[w]){D.again[w]=true;D.ws.splice(Math.min(D.ws.length,D.i+4),0,w)}$('lMsg').textContent='The spelling is '+w+'. Copy it, then recall it again.';renderDrill();
+}
+function missingResult(t){return{out:[],missed:uniqueWords(t),pairs:[],extra:0,ok:false}}
+function errorMessage(r){return(r.pairs.length?r.pairs.map(p=>'“'+p.u+'” → “'+p.t+'”').join(' · '):r.extra?'Check the extra or missing words.':'A word is missing. Compare with the correction.')+' Copy the correction, then recall it again.'}
+function finish(v,gave=false){
+ if(answered)return;answered=true;stopTimer();const raw=gave?missingResult(cur):diff(cur,v),r=gave?raw:forgive(raw),secs=(Date.now()-t0)/1000;
+ recordRecall(cur,r,secs);if(r.slip)raw.missed.forEach(noteMiss);const c=scheduleCard(cur,r.ok);save();stats();
+ $('diff').replaceChildren();if(gave)$('diff').textContent=cur;else r.out.forEach(s=>$('diff').appendChild(s));renderWordHelp('wordHelp',r.missed,cur);$('out').hidden=false;
+ 
+ if(r.ok){$('fb').textContent=(r.slip?'Small-word slip only, counted as correct':'Correct')+' · next spaced review in '+reviewLabel(c);$('check').disabled=true;$('reveal').disabled=true;$('ans').disabled=true;$('next').disabled=false;$('next').focus()}
+ else{answered=false;startPrac(1,false);prac.typos=1;prac.stage=!gave&&r.missed.length?'word':'copy';if(prac.stage==='word'){prac.fix=[...new Set(r.missed)];prac.fi=0}noteError(r);$('lMsg').textContent=gave?'Read the answer, then type it once.':errorMessage(r);renderPrac()}
+}
+function doCheck(){try{checkAnswer()}finally{checkpoint()}}
+function checkAnswer(){const v=$('ans').value;if(!v.trim())return;
+ if(prac){pracCheck(v);return}if(drill){drillCheck(v);return}if(learn){learnCheck(v);return}
+ if(retype){if(diff(cur,v).ok){retype=false;startPrac(2,false)}else $('fb').textContent='Check the correction above and copy it carefully.';return}
+ if(cur)finish(v);
+}
+function reveal(){try{revealAnswer()}finally{checkpoint()}}
+function revealAnswer(){if(prac)pracCheck('',true);else if(drill)drillCheck('',true);else if(cur&&!learn&&!retype)finish('',true)}
+// Align insertions and omissions before substitutions so one skipped word does not shift the whole answer.
+function diff(t,u){
+ const a=t.trim().split(/\s+/).filter(w=>canonical(w)),b=u.trim().split(/\s+/).filter(w=>canonical(w)),A=a.map(canonical),B=b.map(canonical),n=a.length,m=b.length;
+ const dp=Array.from({length:n+1},()=>Array(m+1).fill(0));
+ for(let i=0;i<=n;i++)dp[i][m]=n-i;for(let j=0;j<=m;j++)dp[n][j]=m-j;
+ for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)dp[i][j]=A[i]===B[j]?dp[i+1][j+1]:1+Math.min(dp[i+1][j+1],dp[i+1][j],dp[i][j+1]);
+ const out=[],missed=[],pairs=[];let i=0,j=0,extra=0;
+ const add=(cls,w)=>{const s=document.createElement('span');s.className=cls;s.textContent=w+' ';out.push(s)};
+ while(i<n||j<m){
+  if(i<n&&j<m&&A[i]===B[j]){add('w-ok',a[i]);i++;j++}
+  else if(i<n&&(j===m||dp[i+1][j]<dp[i+1][j+1]&&dp[i+1][j]<=dp[i][j+1])){add('w-miss',a[i]);missed.push(A[i++])}
+  else if(j<m&&(i===n||dp[i][j+1]<dp[i+1][j+1]&&dp[i][j+1]<dp[i+1][j])){add('w-extra',b[j++]);extra++}
+  else if(i<n&&j<m){add('w-extra',b[j]);add('w-miss',a[i]);missed.push(A[i]);pairs.push({t:A[i++],u:B[j++]})}
+  else if(i<n){add('w-miss',a[i]);missed.push(A[i++])}
+  else{add('w-extra',b[j++]);extra++}
+ }
+ return{out,missed,pairs,extra,ok:dp[0][0]===0};
+}
+function lev(a,b){const d=Array.from({length:a.length+1},(_,i)=>[i]);for(let j=1;j<=b.length;j++)d[0][j]=j;for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[a.length][b.length]}
+function classify(t,u){if(lev(t,u)>Math.max(2,t.length/2))return'different word';if(u.length<t.length)return'missing letter';if(u.length>t.length)return'extra letter';for(let i=0;i<t.length-1;i++)if(t[i]===u[i+1]&&t[i+1]===u[i]&&t.slice(0,i)===u.slice(0,i)&&t.slice(i+2)===u.slice(i+2))return'swapped letters';return'wrong letter'}
+const TIPS={'missing letter':'Slow down on long words and say each syllable.','extra letter':'Check doubled letters before submitting.','swapped letters':'Type slowly enough to keep letters in order.','wrong letter':'Listen to the word, then check the vowel sounds.','skipped word':'Replay and listen for small words such as a, the and to.','extra word':'Replay the sentence and type only what you hear.','different word':'Replay the audio and focus on the word clearly.'};
+function renderPat(){
+ const pt=$('pat');pt.replaceChildren();const ty=Object.entries(S.ety).sort((a,b)=>b[1]-a[1]),pairs=Object.entries(S.pairs).sort((a,b)=>b[1]-a[1]).slice(0,5);
+ if(!ty.length){pt.textContent='Your first mistakes will reveal what to practise.';return}
+ [ty.map(([k,n])=>k+' ×'+n).join(' · '),...pairs.map(([k,n])=>k.replace('>',' → ')+' ×'+n),'Tip: '+(TIPS[ty[0][0]]||'Practise your weak words in short sentences.')].forEach(t=>{const e=document.createElement('div');e.textContent=t;pt.appendChild(e)});
+}
+$('check').onclick=doCheck;$('reveal').onclick=reveal;$('next').onclick=()=>{if(!$('next').disabled){sinceDrill++;show()}};
+$('speak').onclick=()=>speak(undefined,true);$('stopSpeak').onclick=()=>{cancelSpeech('stopped','Stopped')};
+$('more').onclick=()=>{extra+=5;show()};
+$('heardWrong').onclick=()=>tagError('hearing');$('typedWrong').onclick=()=>tagError('typing');
+let typingSave=0;$('ans').addEventListener('input',()=>{clearTimeout(typingSave);typingSave=setTimeout(checkpoint,600)});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){checkpoint();stopTimer();cancelSpeech()}});window.addEventListener('pagehide',checkpoint);setInterval(updateDueCount,15000);
+// Keep Enter local to the answer field so multiline input and other controls remain usable.
+$('ans').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();if(!e.repeat)doCheck()}});
+document.addEventListener('keydown',e=>{
+ if(e.code==='KeyL'&&e.altKey&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.isComposing){e.preventDefault();if(!e.repeat&&!$('speak').disabled)$('speak').click();return}
+ if(e.key==='Enter'&&!e.shiftKey&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&!e.isComposing){if(!$('practicePanel').hidden&&!$('out').hidden&&!$('next').disabled&&document.activeElement!==$('ans')){e.preventDefault();if(!e.repeat)$('next').click()}}
+});
+$('add').onclick=()=>{
+ const added=[];$('custom').value.split('\n').forEach(line=>{const [raw,second]=line.split('|'),s=raw.trim(),t=(second||'').trim();if(!words(s).length||all().includes(s)||added.includes(s))return;added.push(s);if(t&&words(t).length)S.tw[s]=t});
+ S.custom.push(...added);snapshot();save();$('custom').value='';$('addmsg').textContent=added.length+' sentence(s) added.';if(!cur&&!drill&&!prac)show();else stats();
+};
+function download(data,name){if(window.AndroidApp){AndroidApp.saveFile(name,data);return}const a=document.createElement('a'),url=URL.createObjectURL(new Blob([data],{type:'application/json'}));a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+$('export').onclick=()=>{if(storageBlocked){try{download(localStorage.getItem(K)||'{}','listen-type-recovery.json')}catch(e){$('addmsg').textContent='Stored data could not be accessed.'}return}snapshot();save();download(JSON.stringify({format:'listen-type-backup',version:2,state:S},null,2),'listen-type-progress.json');$('addmsg').textContent='Backup downloaded. Keep it to protect your progress.'};
+$('import').onclick=()=>{$('importFile').click()};$('importFile').onchange=async e=>{
+ const file=e.target.files[0];if(!file)return;
+ try{const data=JSON.parse(await file.text());if(data.format!=='listen-type-backup'||data.version!==2)throw new Error('Choose a Listen & Type progress backup.');const restored=validateState(data.state);
+  if(!confirm('Replace current progress and custom sentences with this backup?'))return;
+  S=restored;S.intensive=false;S.challenge=null;if(S.active&&(S.active.learn||S.active.drill||S.active.prac?.isCheck))S.active=null;mode='review';newFirst=false;storageBlocked=false;extra=0;sinceDrill=0;if(!restoreSession())show();save();$('addmsg').textContent='Progress restored.';
+ }catch(err){$('addmsg').textContent='Backup not restored: '+err.message}finally{e.target.value=''}
+};
+$('reset').onclick=()=>{if(confirm('Delete all progress and custom sentences? Download a backup first if you want to keep them.')){S=emptyState();S.intensive=false;mode='review';newFirst=false;storageBlocked=false;extra=0;sinceDrill=0;show();$('addmsg').textContent='Progress reset.'}};
+// One speech owner prevents stale completion events from restarting a stopped playlist.
+const SMALL_WORDS=new Set('a an the i me my mine we us our ours you your yours he him his she her hers it its they them their theirs am is are was were be been being do does did have has had will would shall should can could may might must to of in on at by for from with and or but if as than that this these those there here not so very'.split(' '));
+function usefulVocabulary(){return vocabulary().filter(w=>!SMALL_WORDS.has(w)&&!/^\d+$/.test(w)).sort()}
+
+function wordEvidence(word){
+ const p=S.words[word],r=S.study.reviews[word],attempts=p?.attempts||0,errors=Math.max(0,attempts-(p?.correct||0));
+ const recentFailures=r?.recent?.reduce((n,x)=>n+(x===0),0)||0;
+ const reliable=attempts>=5&&(p.correct/attempts)>=.95&&p.run>=5;
+ const score=Math.max(0,(S.miss[word]||0)*5/(1+(r?.independentRun||0))+Math.min(6,errors)*.7+(attempts?errors/attempts*8:0)-Math.min(5,(p?.run||0)/3)-Math.min(3,r?.independentRun||0)+recentFailures*2);
+ return{word,attempts,errors,run:p?.run||0,reliable,score};
+}
+function sentenceRepairPriority(text){return S.tot>=20?uniqueWords(text).reduce((n,w)=>n+wordEvidence(w).score,0)/Math.max(1,words(text).length):0}
+// ── Content & profile: uploads, downloads, empty states ──
+// ── Content & profile: uploads, downloads, empty states ──
+function emptyCard(){const none=!all().length;$('emptyTitle').textContent=none?'No practice content yet.':'Scheduled practice is up to date.';$('emptyText').textContent=none?'Load a content pack or add your own words and sentences in “Your content & profile” below.':'Continue with extra practice or add your own sentences.';$('more').hidden=none;$('emptyIcon').textContent=none?'📥':'🎉'}
+function dataMsg(t){$('dataMsg').textContent=t}
+function renderContentSummary(){
+ $('contentSummary').textContent=contentCount()?BASE.length+' practice sentences · '+WORD_LESSONS.length+' word entries. Stored in this browser.':'No content loaded. Load a content pack, add words, or add your own sentences.';
+ $('contentWarn').hidden=!contentBlocked;
+ $('wordsClear').disabled=!WORD_LESSONS.some(w=>w[4]==='mine');
+}
+function refreshAfterContent(){
+ if(!cur&&!drill&&!prac&&!learn)show();else{snapshot();stats()}
+ renderContentSummary();
+}
+function commitContent(next,okText){
+ const previous=PACK;applyContent(next);
+ if(!saveContent()){applyContent(previous);dataMsg('Not saved: this browser blocked storage or it is full. Nothing was changed.');return false}
+ save();refreshAfterContent();dataMsg(okText);return true;
+}
+let packMerge=false;
+$('packReplace').onclick=()=>{packMerge=false;$('packFile').click()};
+$('packMerge').onclick=()=>{packMerge=true;$('packFile').click()};
+$('packFile').onchange=async e=>{
+ const file=e.target.files[0];if(!file)return;
+ try{
+  const incoming=normalizePack(JSON.parse(await file.text()));
+  if(!packMerge&&contentCount()&&!confirm('Replace all current content with this pack? Your progress is kept.'))return;
+  commitContent(packMerge?mergePacks(PACK,incoming):incoming,(packMerge?'Content added: ':'Content loaded: ')+incoming.sentences.length+' sentences and '+incoming.words.length+' words.');
+ }catch(err){dataMsg('Pack not loaded: '+(err.message||'invalid file')+'.')}
+ finally{e.target.value=''}
+};
+$('packExport').onclick=()=>{if(!contentCount()){dataMsg('There is no content to download yet.');return}download(JSON.stringify(PACK),'listen-type-content.json');dataMsg('Content pack downloaded.')};
+$('packClear').onclick=()=>{if(!contentCount())return;if(confirm('Remove all content from this browser? Download the content pack first if you want to keep it. Your progress and custom sentences stay.')){commitContent(emptyPack(),'Content removed.');try{localStorage.removeItem(CK)}catch(e){}}};
+function parseWords(text){
+ const out=[],skipped=[];
+ text.split(/\r?\n/).forEach(line=>{const l=line.trim();if(!l||l.startsWith('#'))return;const parts=(l.includes('|')?l.split('|'):l.split('\t')).map(x=>x.trim()),w=(parts[0]||'').toLowerCase();if(!WORD_RE.test(w)){skipped.push(parts[0]);return}out.push([w,parts[1]||'',parts[2]||'',parts[3]||'','mine'])});
+ return{out,skipped};
+}
+$('wordsAdd').onclick=()=>{
+ const {out,skipped}=parseWords($('wordsText').value);
+ if(!out.length){dataMsg(skipped.length?'No words added. Use single words (letters and apostrophes): '+skipped.slice(0,3).join(', ')+'.':'Type or paste some words first.');return}
+ const next=mergePacks(PACK,Object.assign(emptyPack(),{words:out}));
+ if(commitContent(next,out.length+' word(s) added'+(skipped.length?'; skipped '+skipped.length+' that are not single words.':'.')))$('wordsText').value='';
+};
+let fileTarget=null;
+$('wordsFile').onclick=()=>{fileTarget='words';$('textFile').click()};
+$('sentFile').onclick=()=>{fileTarget='sentences';$('textFile').click()};
+$('textFile').onchange=async e=>{
+ const file=e.target.files[0];if(!file)return;
+ try{const text=await file.text();if(text.length>2000000)throw new Error('File is too large');const box=fileTarget==='words'?$('wordsText'):$('custom');box.value=(box.value?box.value.replace(/\s*$/,'\n'):'')+text;dataMsg('File loaded into the box. Review it, then press '+(fileTarget==='words'?'Add words.':'Add.'))}
+ catch(err){dataMsg('File not loaded: '+err.message+'.')}
+ finally{e.target.value=''}
+};
+$('wordsClear').onclick=()=>{if(!WORD_LESSONS.some(w=>w[4]==='mine'))return;if(confirm('Remove the words you added? Built-in pack words stay.')){const next=mergePacks(emptyPack(),PACK);next.words=PACK.words.filter(w=>w[4]!=='mine');commitContent(next,'Your added words were removed.')}};
+renderContentSummary();
+
+function initSectionReorder(){
+ const host=$('practicePanel');if(!host)return;
+ const sectionCards=()=>[...host.querySelectorAll(':scope > details.card')];
+ const saveOrder=()=>{try{localStorage.setItem('listen-type-section-order',JSON.stringify(sectionCards().map(card=>card.id)))}catch(e){}};
+ try{
+  const saved=JSON.parse(localStorage.getItem('listen-type-section-order')||'[]');
+  if(Array.isArray(saved)&&saved.length){
+   const byId=new Map(sectionCards().map(card=>[card.id,card]));
+   saved.forEach(id=>{const card=byId.get(id);if(card){host.appendChild(card);byId.delete(id)}});
+   sectionCards().forEach(card=>{if(byId.has(card.id))host.appendChild(card)});
+  }
+ }catch(e){}
+ let drag=null;
+ const finishDrag=(e)=>{
+  if(!drag)return;
+  if(e&&e.pointerId!==undefined&&e.pointerId!==drag.pointerId)return;
+  const moved=drag.moved,card=drag.card,handle=drag.handle;
+  card.classList.remove('dragging');handle.setAttribute('aria-grabbed','false');drag=null;
+  document.removeEventListener('pointermove',moveDrag,true);
+  document.removeEventListener('pointerup',finishDrag,true);
+  document.removeEventListener('pointercancel',finishDrag,true);
+  if(moved)saveOrder();
+  try{handle.focus({preventScroll:true})}catch(err){try{handle.focus()}catch(ignore){}}
+ };
+ const moveDrag=(e)=>{
+  if(!drag||e.pointerId!==drag.pointerId)return;
+  if(!drag.moved&&Math.abs(e.clientY-drag.startY)<6)return;
+  e.preventDefault();drag.moved=true;
+  const others=sectionCards().filter(item=>item!==drag.card);
+  const before=others.find(item=>{const r=item.getBoundingClientRect();return e.clientY<r.top+r.height/2});
+  if(before)host.insertBefore(drag.card,before);else host.appendChild(drag.card);
+ };
+ sectionCards().forEach(card=>{
+  const summary=card.querySelector(':scope > summary');if(!summary)return;
+  const handle=document.createElement('span');handle.className='drag-handle';handle.textContent='⠿';handle.title='Drag to reorder this section';handle.setAttribute('role','button');handle.setAttribute('tabindex','0');handle.setAttribute('aria-label','Reorder '+summary.textContent.trim());handle.setAttribute('aria-grabbed','false');
+  summary.appendChild(handle);
+  // The handle lives inside <summary>; suppress its native details-toggle activation.
+  summary.addEventListener('click',e=>{if(e.target.closest('.drag-handle')){e.preventDefault();e.stopPropagation()}},true);
+  handle.addEventListener('pointerdown',e=>{
+   if(e.pointerType==='mouse'&&e.button!==0)return;
+   if(drag)return;
+   e.preventDefault();e.stopPropagation();
+   drag={card,handle,pointerId:e.pointerId,startY:e.clientY,moved:false};
+   handle.setAttribute('aria-grabbed','true');card.classList.add('dragging');
+   document.addEventListener('pointermove',moveDrag,true);
+   document.addEventListener('pointerup',finishDrag,true);
+   document.addEventListener('pointercancel',finishDrag,true);
+  });
+  handle.addEventListener('click',e=>{e.preventDefault();e.stopPropagation()});
+  handle.addEventListener('keydown',e=>{
+   if(e.key!=='ArrowUp'&&e.key!=='ArrowDown')return;
+   e.preventDefault();e.stopPropagation();const prev=card.previousElementSibling,next=card.nextElementSibling;
+   if(e.key==='ArrowUp'&&prev?.matches('details.card'))host.insertBefore(card,prev);
+   if(e.key==='ArrowDown'&&next?.matches('details.card'))host.insertBefore(next,card);
+   saveOrder();try{handle.focus({preventScroll:true})}catch(err){handle.focus()}
+  });
+ });
+}
+sessionReady=true;initSectionReorder();if(!restoreSession())show();
+
+
+
+
+</script>
+<script src="ui.js"></script>
+</body></html>

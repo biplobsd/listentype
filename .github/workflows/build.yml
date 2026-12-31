@@ -1,0 +1,47 @@
+name: Build
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends aapt apksigner zipalign dalvik-exchange libandroid-23-java openjdk-21-jdk-headless
+          curl -sfL -o bt.jar https://github.com/google/bundletool/releases/download/1.17.2/bundletool-all-1.17.2.jar
+          for v in 36 34; do curl -sfL -o a$v.jar https://raw.githubusercontent.com/Sable/android-platforms/master/android-$v/android.jar; done
+      - name: Build AAB and APK
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KSPASS: ${{ secrets.KEYSTORE_PASSWORD }}
+        run: |
+          export KS="$RUNNER_TEMP/key.keystore" AJAR=a36.jar RJAR=a34.jar BT=bt.jar
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            echo "$KEYSTORE_BASE64" | base64 -d > "$KS"
+          elif [[ "$GITHUB_REF" == refs/tags/* ]]; then
+            echo "Release tags need the signing secrets" && exit 1
+          else
+            echo "::warning::No signing secrets, using a temporary test key. Do not upload this build to Play."
+            export KSPASS=testonly
+            keytool -genkeypair -keystore "$KS" -storepass "$KSPASS" -keypass "$KSPASS" -alias upload -keyalg RSA -keysize 2048 -validity 30 -dname CN=CI
+          fi
+          bash build_release.sh .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ListenType
+          path: |
+            ListenType.apk
+            ListenType.aab
+      - name: Publish GitHub release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" ListenType.apk ListenType.aab --generate-notes
