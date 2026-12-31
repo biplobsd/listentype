@@ -54,6 +54,68 @@ Output: `ListenType.aab` (Play), `ListenType.apk` (phone test). Key alias: `uplo
 Never create a new keystore, print the password, or put the keystore in the source zip. If the key is missing, stop and ask me.
 (`build_apk.sh` is the old debug-only script. Don't use it for release.)
 
+## Local release build (CachyOS / this machine)
+Signing files live inside the repo, gitignored via `signing*` in `.gitignore`:
+- `signing/release.keystore` — PKCS12 key, alias `upload`
+- `signing/keystore.properties` — `storePassword` / `keyPassword`
+
+Verify they are ignored with `git check-ignore -v signing/release.keystore`. Never commit them or print the password.
+Backup of the signing bundle: `~/Downloads/signing-KEEP-PRIVATE.zip`.
+Upload certificate SHA-256: `C6:3E:56:20:3D:94:89:3D:87:83:25:46:5D:25:30:DE:BC:4F:0E:FC:E0:DF:DB:5F:84:34:CD:3B:67:FD:B6:89`.
+
+Local tools already set up:
+- JDK 17 (`java`, `javac`, `keytool`, `jarsigner`)
+- Android SDK at `~/Android/Sdk` — build-tools `36.0.0` (`aapt2`, `d8`, `apksigner`), platforms `android-36` (javac) and `android-34` (aapt2 resources)
+- bundletool 1.17.2 at `~/Android/bt.jar`
+- `dalvik-exchange` shim at `~/Android/lt-bin/dalvik-exchange` (wraps SDK `d8`; CachyOS has no `dalvik-exchange` package)
+
+Build (run from repo root):
+```bash
+cd ~/Projects/listentype
+PASS=$(grep '^storePassword=' signing/keystore.properties | cut -d= -f2-)
+export PATH="$HOME/Android/Sdk/build-tools/36.0.0:$HOME/Android/lt-bin:$PATH"
+AJAR="$HOME/Android/Sdk/platforms/android-36/android.jar" \
+RJAR="$HOME/Android/Sdk/platforms/android-34/android.jar" \
+BT="$HOME/Android/bt.jar" \
+KS="signing/release.keystore" KSPASS="$PASS" \
+bash build_release.sh .
+```
+Outputs in repo root (both gitignored): `ListenType.aab` (Play) and `ListenType.apk` (phone test).
+Bump `versionCode`/`versionName` in `app/build.gradle` before every Play upload.
+Verify signature: `apksigner verify --print-certs ListenType.apk`.
+
+Fresh-machine setup if tools are missing:
+```bash
+mkdir -p ~/Android/lt-bin
+curl -fsSL -o ~/Android/bt.jar https://github.com/google/bundletool/releases/download/1.17.2/bundletool-all-1.17.2.jar
+cat > ~/Android/lt-bin/dalvik-exchange <<'EOF'
+#!/usr/bin/env bash
+set -euo pipefail
+out=""; min=24; inputs=()
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --dex) shift ;;
+    --min-sdk-version=*) min="${1#*=}"; shift ;;
+    --output=*) out="${1#*=}"; shift ;;
+    --output) out="$2"; shift 2 ;;
+    --min-sdk-version) min="$2"; shift 2 ;;
+    *) inputs+=("$1"); shift ;;
+  esac
+done
+outdir=$(dirname "$out"); base=$(basename "$out")
+mapfile -t classes < <(find "${inputs[@]}" -name '*.class' -type f)
+args=(--min-api "$min" --output "$outdir")
+[ -n "${AJAR:-}" ] && args+=(--lib "$AJAR")
+d8 "${args[@]}" "${classes[@]}"
+if [ "$base" != "classes.dex" ] && [ -f "$outdir/classes.dex" ]; then
+  mv "$outdir/classes.dex" "$out"
+fi
+EOF
+chmod +x ~/Android/lt-bin/dalvik-exchange
+```
+
+CI also builds signed artifacts on push/workflow_dispatch via GitHub Actions secrets `KEYSTORE_BASE64` and `KEYSTORE_PASSWORD` (same upload key).
+
 ## Test
 - No device or emulator here. Test the page with Playwright and a mocked `window.AndroidApp`
 - `ListenTypeApp/tools/shots.py` has the mock and regenerates store screenshots (first `mkdir -p store/screenshots`)
