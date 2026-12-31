@@ -117,7 +117,7 @@ chmod +x ~/Android/lt-bin/dalvik-exchange
 CI also builds signed artifacts on push/workflow_dispatch via GitHub Actions secrets `KEYSTORE_BASE64` and `KEYSTORE_PASSWORD` (same upload key).
 
 ## GitHub Pages & releases (added CI/CD)
-- Live web app: https://biplobsd.me/apps/listentype/ (GitHub Pages; `biplobsd.github.io` redirects there).
+- Live web app: https://biplobsd.me/listentype/ (GitHub Pages; `biplobsd.github.io` redirects there).
 - `app/src/main/assets/` is the single source of truth for Android and web. `bash build_web.sh _site` stages the static site (strips `android-bridge.js`, injects `<meta name="lt-version">`, copies `voice/`, writes `.nojekyll`, and renders `store/privacy-policy.md` to `_site/privacy.html`). `_site/` is gitignored.
 - Workflows: `.github/workflows/pages.yml` deploys Pages on every push to `main`; `.github/workflows/build.yml` builds/tests APK+AAB and runs `tools/test_web.py` on pushes/PRs; `.github/workflows/release.yml` runs only for `v*` tags (or manual dispatch).
 - Pages must be enabled in **Settings → Pages → Source: GitHub Actions**. A private repo needs GitHub Pro/Team/Enterprise (or make the repo public).

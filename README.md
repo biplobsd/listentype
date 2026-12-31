@@ -2,7 +2,7 @@
 
 Offline Android app for listening and spelling practice. Java WebView, package `me.biplobsd.listentype`.
 
-The same shared HTML/JS/CSS app in `app/src/main/assets/` is also published as a live web app at <https://biplobsd.me/apps/listentype/>.
+The same shared HTML/JS/CSS app in `app/src/main/assets/` is also published as a live web app at <https://biplobsd.me/listentype/>.
 
 ## Web (GitHub Pages)
 - Every push to `main` deploys the site via `.github/workflows/pages.yml`.

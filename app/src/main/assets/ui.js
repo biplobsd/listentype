@@ -103,7 +103,7 @@
  setInterval(refresh,1500);refresh();
 })();
 (function(){
- var A=window.AndroidApp,play='https://play.google.com/store/apps/details?id=me.biplobsd.listentype',mail='mailto:biplobsd11@gmail.com?subject=Listen%20%26%20Type',web='https://biplobsd.me/apps/listentype/';
+ var A=window.AndroidApp,play='https://play.google.com/store/apps/details?id=me.biplobsd.listentype',mail='mailto:biplobsd11@gmail.com?subject=Listen%20%26%20Type',web='https://biplobsd.me/listentype/';
  var svg=function(p){return'<svg viewBox="0 0 24 24" aria-hidden="true">'+p+'</svg>'};
  var link=function(href,label,p){return'<a href="'+href+'" aria-label="'+label+'" title="'+label+'">'+svg(p)+'</a>'};
  var meta=document.querySelector('meta[name="lt-version"]'),version=A?A.version():(meta&&meta.getAttribute('content'))||'';
