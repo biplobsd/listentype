@@ -1,6 +1,6 @@
 # Listen & Type
 
-[![Google Play](https://img.shields.io/badge/Google_Play-Download-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=me.biplobsd.listentype)
+<a href="https://play.google.com/store/apps/details?id=me.biplobsd.listentype"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="64"></a>
 [![Live Web App](https://img.shields.io/badge/Live_Web_App-Listen_%26_Type-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://biplobsd.me/listentype/)
 
 Offline Android app for listening and spelling practice. Java WebView, package `me.biplobsd.listentype`.
