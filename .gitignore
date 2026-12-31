@@ -13,3 +13,4 @@ build/
 .gradle/
 local.properties
 __pycache__/
+_site/

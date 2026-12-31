@@ -5,7 +5,7 @@
 set -e
 APP=$1/app; SRC=$APP/src/main; B=$(mktemp -d)
 g() { grep -oP "$1"'\s*\K[^\s]+' "$APP/build.gradle" | head -1 | tr -d '"'; }
-PKG=$(g namespace); VC=$(g versionCode); VN=$(g versionName); MIN=$(g minSdk); TGT=$(g targetSdk)
+PKG=$(g namespace); VC=${VERSION_CODE:-$(g versionCode)}; VN=${VERSION_NAME:-$(g versionName)}; MIN=$(g minSdk); TGT=$(g targetSdk)
 cp $SRC/AndroidManifest.xml $B/; grep -q 'package=' $B/AndroidManifest.xml || sed -i "0,/<manifest /s//<manifest package=\"$PKG\" /" $B/AndroidManifest.xml
 mkdir -p $B/gen $B/classes $B/module/manifest $B/module/dex
 aapt2 compile --dir $SRC/res -o $B/res.zip

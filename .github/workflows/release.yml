@@ -1,0 +1,175 @@
+name: Release
+on:
+  push:
+    tags:
+      - 'v[0-9]+.[0-9]+'
+      - 'v[0-9]+.[0-9]+.[0-9]+'
+      - 'v[0-9]+.[0-9]+\+[0-9]+'
+      - 'v[0-9]+.[0-9]+.[0-9]+\+[0-9]+'
+  workflow_dispatch:
+    inputs:
+      track:
+        description: 'Google Play track'
+        type: choice
+        options:
+          - production
+          - internal
+        default: production
+permissions:
+  contents: read
+jobs:
+  build-android:
+    runs-on: ubuntu-24.04
+    name: Build signed Android release
+    outputs:
+      version: ${{ steps.version_info.outputs.version }}
+      build_number: ${{ steps.version_info.outputs.build_number }}
+      app_files: ${{ steps.version_info.outputs.app_files }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends aapt apksigner zipalign dalvik-exchange libandroid-23-java openjdk-21-jdk-headless
+          curl -sfL -o bt.jar https://github.com/google/bundletool/releases/download/1.17.2/bundletool-all-1.17.2.jar
+          for v in 36 34; do curl -sfL -o a$v.jar https://raw.githubusercontent.com/Sable/android-platforms/master/android-$v/android.jar; done
+      - name: Extract version and build number
+        id: version_info
+        shell: bash
+        run: |
+          APP_VERSION_NAME=$(grep -oP 'versionName\s*\K[^\s]+' app/build.gradle | head -1 | tr -d '"')
+          APP_VERSION_CODE=$(grep -oP 'versionCode\s*\K[^\s]+' app/build.gradle | head -1 | tr -d '"')
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then
+            TAG="${GITHUB_REF_NAME}"
+            REF="${TAG#v}"
+            if [[ "$REF" == *"+"* ]]; then
+              VERSION="${REF%%+*}"
+              BUILD_NUMBER="${REF##*+}"
+            else
+              VERSION="$REF"
+              BUILD_NUMBER="$APP_VERSION_CODE"
+              if [[ "$APP_VERSION_NAME" != "$VERSION" ]]; then
+                echo "::error::Tag $TAG does not match app/build.gradle versionName $APP_VERSION_NAME; use v${VERSION}+${APP_VERSION_CODE} or bump app/build.gradle."
+                exit 1
+              fi
+            fi
+          else
+            VERSION="$APP_VERSION_NAME"
+            BUILD_NUMBER="$APP_VERSION_CODE"
+            echo "::notice::Manual run using app/build.gradle version $VERSION ($BUILD_NUMBER)"
+          fi
+          if [[ ! "$VERSION" =~ ^[0-9]+(\.[0-9]+)+$ ]]; then
+            echo "::error::Invalid version name: $VERSION"
+            exit 1
+          fi
+          if [[ ! "$BUILD_NUMBER" =~ ^[0-9]+$ ]] || [[ "$BUILD_NUMBER" -lt 1 ]]; then
+            echo "::error::Invalid build number: $BUILD_NUMBER"
+            exit 1
+          fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "build_number=$BUILD_NUMBER" >> "$GITHUB_OUTPUT"
+          {
+            echo "app_files<<EOF"
+            echo "app_build/listentype_v${VERSION}+${BUILD_NUMBER}.apk"
+            echo "app_build/listentype_v${VERSION}+${BUILD_NUMBER}.aab"
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
+          echo "Release version: $VERSION ($BUILD_NUMBER)"
+      - name: Decode signing keystore
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+        run: |
+          if [ -z "$KEYSTORE_BASE64" ]; then
+            echo "::error::KEYSTORE_BASE64 secret is required for releases."
+            exit 1
+          fi
+          echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/key.keystore"
+      - name: Build signed AAB and APK
+        env:
+          KSPASS: ${{ secrets.KEYSTORE_PASSWORD }}
+          VERSION_NAME: ${{ steps.version_info.outputs.version }}
+          VERSION_CODE: ${{ steps.version_info.outputs.build_number }}
+        run: |
+          if [ -z "$KSPASS" ]; then
+            echo "::error::KEYSTORE_PASSWORD secret is required for releases."
+            exit 1
+          fi
+          export KS="$RUNNER_TEMP/key.keystore" AJAR=a36.jar RJAR=a34.jar BT=bt.jar
+          bash build_release.sh .
+      - name: Verify APK signature
+        run: apksigner verify --print-certs ListenType.apk
+      - name: Prepare release files
+        run: |
+          VERSION="${{ steps.version_info.outputs.version }}"
+          BUILD_NUMBER="${{ steps.version_info.outputs.build_number }}"
+          mkdir -p app_build
+          cp ListenType.apk "app_build/listentype_v${VERSION}+${BUILD_NUMBER}.apk"
+          cp ListenType.aab "app_build/listentype_v${VERSION}+${BUILD_NUMBER}.aab"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: app_artifacts
+          path: app_build/
+          retention-days: 30
+
+  create-release:
+    runs-on: ubuntu-24.04
+    needs: [build-android]
+    if: startsWith(github.ref, 'refs/tags/v') && needs.build-android.result == 'success'
+    permissions:
+      contents: write
+    name: Create GitHub Release
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: app_artifacts
+          path: release_files/
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            release_files/*.apk
+            release_files/*.aab
+          generate_release_notes: true
+
+  deploy-google-play:
+    runs-on: ubuntu-24.04
+    needs: [build-android, create-release]
+    if: always() && needs.build-android.result == 'success' && (needs.create-release.result == 'success' || needs.create-release.result == 'skipped')
+    permissions:
+      contents: read
+    name: Deploy to Google Play
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: app_artifacts
+          path: release_files/
+      - name: Prepare Play Store release notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p whatsnew
+          NOTES=""
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then
+            NOTES=$(gh release view "$GITHUB_REF_NAME" --json body --jq '.body' 2>/dev/null | tail -n +2 || true)
+          fi
+          if [ -z "$NOTES" ]; then
+            NOTES="Bug fixes and performance improvements."
+          fi
+          NOTES="$NOTES" python3 - <<'PY' > whatsnew/whatsnew-en-US
+          import os
+          notes = os.environ.get('NOTES', '').strip() or 'Bug fixes and performance improvements.'
+          print(notes[:500])
+          PY
+          echo "Release notes:"
+          cat whatsnew/whatsnew-en-US
+      - name: Upload AAB to Google Play
+        uses: r0adkll/upload-google-play@v1
+        with:
+          serviceAccountJsonPlainText: ${{ secrets.SERVICE_ACCOUNT_JSON }}
+          packageName: me.biplobsd.listentype
+          releaseFiles: release_files/*.aab
+          track: ${{ inputs.track || 'production' }}
+          status: completed
+          whatsNewDirectory: whatsnew

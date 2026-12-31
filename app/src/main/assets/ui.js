@@ -6,8 +6,15 @@
   system:'<circle cx="12" cy="12" r="9" fill="none"/><path d="M12 3a9 9 0 0 1 0 18z"/>'};
  function mode(){try{return localStorage.getItem(K)||'system'}catch(e){return'system'}}
  function draw(){var m=mode();btn.innerHTML='<svg viewBox="0 0 24 24">'+icons[m]+'</svg>';btn.setAttribute('aria-label','Theme: '+m);btn.title='Theme: '+m}
- btn.onclick=function(){var m=modes[(modes.indexOf(mode())+1)%3];try{localStorage.setItem(K,m)}catch(e){}
-  if(window.__theme)__theme();else if(m==='system')document.documentElement.removeAttribute('data-theme');else document.documentElement.setAttribute('data-theme',m);draw()};
+ function applyTheme(){
+  if(window.__theme){window.__theme();return}
+  var m=mode(),r=document.documentElement,dark=m==='dark'||(m==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);
+  if(m==='system')r.removeAttribute('data-theme');else r.setAttribute('data-theme',m);
+  r.style.colorScheme=dark?'dark':'light';
+ }
+ btn.onclick=function(){var m=modes[(modes.indexOf(mode())+1)%3];try{localStorage.setItem(K,m)}catch(e){}applyTheme();draw()};
+ if(window.matchMedia){var mq=window.matchMedia('(prefers-color-scheme: dark)'),onSystemTheme=function(){if(mode()==='system')applyTheme()};if(mq.addEventListener)mq.addEventListener('change',onSystemTheme);else if(mq.addListener)mq.addListener(onSystemTheme)}
+ applyTheme();
  draw();
  // last 7 days: practice minutes and accuracy
  var box=document.createElement('div');box.className='week';
@@ -96,19 +103,48 @@
  setInterval(refresh,1500);refresh();
 })();
 (function(){
- var A=window.AndroidApp,play='https://play.google.com/store/apps/details?id=me.biplobsd.listentype',mail='mailto:biplobsd11@gmail.com?subject=Listen%20%26%20Type';
+ var A=window.AndroidApp,play='https://play.google.com/store/apps/details?id=me.biplobsd.listentype',mail='mailto:biplobsd11@gmail.com?subject=Listen%20%26%20Type',web='https://biplobsd.me/apps/listentype/';
  var svg=function(p){return'<svg viewBox="0 0 24 24" aria-hidden="true">'+p+'</svg>'};
  var link=function(href,label,p){return'<a href="'+href+'" aria-label="'+label+'" title="'+label+'">'+svg(p)+'</a>'};
+ var meta=document.querySelector('meta[name="lt-version"]'),version=A?A.version():(meta&&meta.getAttribute('content'))||'';
+ var who=(version?'v'+version+' · ':'')+(A?'':'Web · ')+'Biplob Sutradhar · SpeedOut Lab';
  var s=document.createElement('details');s.className='card about';
- s.innerHTML='<summary class="section-summary">About</summary><div class="who"><img src="icon.png" alt=""><span><b>Listen &amp; Type</b><small>v'+(A?A.version():'')+' · Biplob Sutradhar · SpeedOut Lab</small></span></div><nav>'+
+ s.innerHTML='<summary class="section-summary">About</summary><div class="who"><img src="icon.png" alt=""><span><b>Listen &amp; Type</b><small>'+who+'</small></span></div><nav>'+
   link(mail,'Email','<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>')+
   link('https://github.com/biplobsd','GitHub','<path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/>')+
   link(play,'Rate us','<path d="M12 3l2.800 5.700 6.200.9-4.500 4.400 1.100 6.200L12 17.300l-5.600 2.900 1.100-6.200L3 9.600l6.200-.9z"/>')+
   link(mail+'%20bug','Report a problem','<rect x="8" y="7" width="8" height="13" rx="4"/><path d="M9 4l2 3M15 4l-2 3M8 11H4M8 16H4M16 11h4M16 16h4"/>')+
   link('https://biplobsd.me/privacy','Privacy policy','<path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/>')+
-  '<button type="button" aria-label="Share app" title="Share app">'+svg('<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.600 10.500l6.800-4M8.600 13.500l6.800 4"/>')+'</button></nav>';
+  '<button type="button" aria-label="Share app" title="Share app">'+svg('<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.600 10.500l6.800-4M8.600 13.500l6.800 4"/>')+'</button></nav><div class="mu small share-msg" role="status" aria-live="polite"></div>';
  document.getElementById('practicePanel').after(s);
- s.querySelector('button').onclick=function(){var t='Listen & Type: '+play;if(A)A.share(t);else if(navigator.share)navigator.share({text:t})};
+ var shareBtn=s.querySelector('button'),shareMsg=s.querySelector('.share-msg'),shareTimer;
+ function flash(msg){clearTimeout(shareTimer);shareBtn.title=msg;shareBtn.setAttribute('aria-label',msg);shareMsg.textContent=msg;shareTimer=setTimeout(function(){shareBtn.title='Share app';shareBtn.setAttribute('aria-label','Share app');shareMsg.textContent=''},2400)}
+ function legacyCopy(text){
+  try{var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}ta.remove();return ok?Promise.resolve():Promise.reject(new Error('copy failed'))}catch(e){return Promise.reject(e)}
+ }
+ function copyText(text){if(navigator.clipboard&&navigator.clipboard.writeText){try{return navigator.clipboard.writeText(text).catch(function(){return legacyCopy(text)})}catch(e){}}return legacyCopy(text)}
+ shareBtn.onclick=function(){var t='Listen & Type: '+play;if(A){A.share(t);return}
+  if(navigator.share){try{var p=navigator.share({title:'Listen & Type',text:t,url:web});if(p&&p.catch)p.catch(function(){});return}catch(e){}}
+  copyText(web).then(function(){flash('Link copied')}).catch(function(){flash('Copy this link: '+web)})};
+})();
+(function(){
+ // On the web, seed the bundled content pack and remember an intentional clear.
+ var A=window.AndroidApp;if(A)return;
+ var CK='listen-type-content-v1',CLEARED='listen-type-web-cleared';
+ function cleared(){try{return localStorage.getItem(CLEARED)==='1'}catch(e){return false}}
+ function markCleared(v){try{if(v)localStorage.setItem(CLEARED,'1');else localStorage.removeItem(CLEARED)}catch(e){}}
+ function hasContent(){try{return !!localStorage.getItem(CK)}catch(e){return false}}
+ if(!hasContent()&&!cleared()){
+  fetch('./content.json').then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(function(raw){
+   if(hasContent()||cleared())return;
+   var pack=normalizePack(raw);applyContent(pack);saveContent();refreshAfterContent();
+  }).catch(function(e){if(window.console&&console.warn)console.warn('Content pack not loaded:',e&&e.message||e)});
+ }
+ function wrap(id,after){var el=document.getElementById(id);if(!el||typeof el.onclick!=='function')return;var old=el.onclick;el.onclick=function(ev){var res=old.call(this,ev);if(after)after.call(this,res);return res}}
+ wrap('packClear',function(){if(contentCount()===0)markCleared(true)});
+ wrap('packReplace',function(){markCleared(false)});
+ wrap('packMerge',function(){markCleared(false)});
+ wrap('wordsAdd',function(){if(hasContent())markCleared(false)});
 })();
 (function(){
  var bar=document.getElementById('goalBar'),b=document.createElement('button');b.type='button';b.id='timerBtn';

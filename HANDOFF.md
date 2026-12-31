@@ -116,6 +116,16 @@ chmod +x ~/Android/lt-bin/dalvik-exchange
 
 CI also builds signed artifacts on push/workflow_dispatch via GitHub Actions secrets `KEYSTORE_BASE64` and `KEYSTORE_PASSWORD` (same upload key).
 
+## GitHub Pages & releases (added CI/CD)
+- Live web app: https://biplobsd.me/apps/listentype/ (GitHub Pages; `biplobsd.github.io` redirects there).
+- `app/src/main/assets/` is the single source of truth for Android and web. `bash build_web.sh _site` stages the static site (strips `android-bridge.js`, injects `<meta name="lt-version">`, copies `voice/`, writes `.nojekyll`, and renders `store/privacy-policy.md` to `_site/privacy.html`). `_site/` is gitignored.
+- Workflows: `.github/workflows/pages.yml` deploys Pages on every push to `main`; `.github/workflows/build.yml` builds/tests APK+AAB and runs `tools/test_web.py` on pushes/PRs; `.github/workflows/release.yml` runs only for `v*` tags (or manual dispatch).
+- Pages must be enabled in **Settings → Pages → Source: GitHub Actions**. A private repo needs GitHub Pro/Team/Enterprise (or make the repo public).
+- Release tags: use `v<versionName>+<versionCode>` (e.g. `v1.0.1+2`) to override `VERSION_NAME`/`VERSION_CODE` in `build_release.sh`. If `+N` is omitted, `versionCode` comes from `app/build.gradle` and the tag's version must match its `versionName`.
+- `release.yml` creates the GitHub Release with the APK and AAB, then uploads the `.aab` to Play (`track: production` by default; `workflow_dispatch` can choose `internal`). It needs the `SERVICE_ACCOUNT_JSON` repo secret (service account with Play Console Release Manager access) in addition to the keystore secrets.
+- Play API cannot create an app or upload the first `.aab`, and `status: completed` needs the app initialized. If `me.biplobsd.listentype` is not initialized yet, upload versionCode 1 manually once and complete Data Safety, Content Rating, Store Listing and the non-empty privacy policy URL (https://biplobsd.me/privacy).
+- Web smoke test locally: `bash build_web.sh _site && python3 tools/test_web.py _site` (Playwright + Chromium).
+
 ## Test
 - No device or emulator here. Test the page with Playwright and a mocked `window.AndroidApp`
 - `ListenTypeApp/tools/shots.py` has the mock and regenerates store screenshots (first `mkdir -p store/screenshots`)
@@ -127,7 +137,7 @@ Copy to `/mnt/user-data/outputs`: the AAB, the APK and an updated source zip (in
 ## Open items
 - Privacy page looked empty to the fetcher; policy text must be added there
 - Check on phone: TTS, keyboard, navigation bar, back gesture, backup/restore
-- Repo: github.com/biplobsd/listentype. CI is `.github/workflows/build.yml`; the app now sits at the repo root (`bash build_release.sh .`)
+- Repo: github.com/biplobsd/listentype. CI workflows are `.github/workflows/build.yml` (verify), `pages.yml` (GitHub Pages), and `release.yml` (tags/Play); the app now sits at the repo root (`bash build_release.sh .`)
 - Rate/Share links work only after publishing
 
 ## Task
