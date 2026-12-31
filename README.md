@@ -1,8 +1,14 @@
 # Listen & Type
 
+[![Google Play](https://img.shields.io/badge/Google_Play-Download-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=me.biplobsd.listentype)
+[![Live Web App](https://img.shields.io/badge/Live_Web_App-Listen_%26_Type-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://biplobsd.me/listentype/)
+
 Offline Android app for listening and spelling practice. Java WebView, package `me.biplobsd.listentype`.
 
-The same shared HTML/JS/CSS app in `app/src/main/assets/` is also published as a live web app at <https://biplobsd.me/listentype/>.
+- **Google Play:** <https://play.google.com/store/apps/details?id=me.biplobsd.listentype>
+- **Live web app:** <https://biplobsd.me/listentype/>
+
+The same shared HTML/JS/CSS app in `app/src/main/assets/` also powers the live web app.
 
 ## Web (GitHub Pages)
 - Every push to `main` deploys the site via `.github/workflows/pages.yml`.

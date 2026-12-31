@@ -118,6 +118,7 @@ CI also builds signed artifacts on push/workflow_dispatch via GitHub Actions sec
 
 ## GitHub Pages & releases (added CI/CD)
 - Live web app: https://biplobsd.me/listentype/ (GitHub Pages; `biplobsd.github.io` redirects there).
+- Google Play: https://play.google.com/store/apps/details?id=me.biplobsd.listentype
 - `app/src/main/assets/` is the single source of truth for Android and web. `bash build_web.sh _site` stages the static site (strips `android-bridge.js`, injects `<meta name="lt-version">`, copies `voice/`, writes `.nojekyll`, and renders `store/privacy-policy.md` to `_site/privacy.html`). `_site/` is gitignored.
 - Workflows: `.github/workflows/pages.yml` deploys Pages on every push to `main`; `.github/workflows/build.yml` builds/tests APK+AAB and runs `tools/test_web.py` on pushes/PRs; `.github/workflows/release.yml` runs only for `v*` tags (or manual dispatch).
 - Pages must be enabled in **Settings → Pages → Source: GitHub Actions**. A private repo needs GitHub Pro/Team/Enterprise (or make the repo public).
@@ -138,7 +139,6 @@ Copy to `/mnt/user-data/outputs`: the AAB, the APK and an updated source zip (in
 - Privacy page looked empty to the fetcher; policy text must be added there
 - Check on phone: TTS, keyboard, navigation bar, back gesture, backup/restore
 - Repo: github.com/biplobsd/listentype. CI workflows are `.github/workflows/build.yml` (verify), `pages.yml` (GitHub Pages), and `release.yml` (tags/Play); the app now sits at the repo root (`bash build_release.sh .`)
-- Rate/Share links work only after publishing
 
 ## Task
 <write what you want here>
